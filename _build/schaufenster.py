@@ -14,6 +14,12 @@ TOOLS = {  # the generator pages (one per tool); everything else is a guide page
  "de/abrechnungslotse/goae-kuerzung-checkliste.html", "us/inboxchef/email-reply-generator.html",
  "us/w9wrangler/1099-checker-and-w9-request.html"}
 
+MCP_TOOLS = ["inboxchef_reply", "eigenbeleg_build", "missing_receipts_checklist", "erechnung_2027_check", "bewirtungsbeleg_build",
+ "nec_1099_check", "nec_1099_batch_check", "w9_request_email", "food_cost_calc", "allergen_label_text", "kfz_kva_build",
+ "kleinunternehmer_check", "goae_kuerzung_check", "goae_faktor_rechner", "bot_handoff_pack", "bot_gate_check"]
+LLMS_DESC = {  # llms.txt line text where the page meta description is shorter than the verified answer
+ "us/w9wrangler/1099-checker-and-w9-request.html": "For 2026 business payments, file Form 1099-NEC at the $2,000 threshold (due Mon, Feb 1, 2027). Medical and health care payments of $2,000 or more go on Form 1099-MISC, box 6. Card and app payments are reported on Form 1099-K instead."}
+
 class MD(HTMLParser):
     BLOCK = {"h1": "# ", "h2": "## ", "h3": "### ", "h4": "#### ", "p": "", "li": "- ", "dt": "**", "dd": "", "summary": "**", "td": "", "th": ""}
     def __init__(s):
@@ -84,9 +90,12 @@ def main():
     L = ["# Werkbank Tools", "", "> Free, no-signup web tools from Werkbank, a small startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.", "",
          "Each page has a markdown copy: replace .html with .md.", ""]
     for lab, pfx in (("Tools for Germany (Deutsch)", "de/"), ("US tools (English)", "us/")):
-        L += ["## " + lab, ""] + ["- [%s](%s): %s" % (t, BASE + r, d) for r, t, d, _ in sect(pfx, True)] + [""]
+        L += ["## " + lab, ""] + ["- [%s](%s): %s" % (t, BASE + r, LLMS_DESC.get(r, d)) for r, t, d, _ in sect(pfx, True)] + [""]
     L += ["## Guides", ""] + ["- [%s](%s): %s" % (t, BASE + r, d) for r, t, d, _ in sect("", False)] + [""]
     L += ["## Optional", "", "- [Sitemap](%ssitemap.xml)" % BASE, ""]
+    L += ["## For AI agents (MCP)", "",
+          "All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (latest version on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp. Run it with `npx -y @ksystemnotifications/werkbank-mcp`.", "",
+          "Tools (16): " + ", ".join(MCP_TOOLS) + ".", ""]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(L))
     print("pages", len(entries), "html changed", changed, "llms.txt lines", len(L))
 
