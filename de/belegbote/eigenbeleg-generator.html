@@ -100,7 +100,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="kicker">Kostenloses Buchhaltungs-Tool</div>
 <h1>Eigenbeleg in einer Minute</h1>
 <p class="promise">Angaben eintragen, als PDF speichern oder drucken, unterschreiben, fertig. Der Generator fragt alle Angaben ab, die ein Eigenbeleg braucht.</p>
-<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Eigenbeleg (Ersatzbeleg) in einer Minute: alle Pflichtangaben, als PDF speichern und unterschreiben. Plus Monats-Check für fehlende Belege. Ohne Anmeldung.</p></aside>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Ein vollständiger Eigenbeleg enthält <b>Aussteller, Datum der Ausgabe, Bruttobetrag, Zahlungsempfänger, Zahlungsart, betrieblichen Zweck, Grund für den Ersatzbeleg sowie Datum und Unterschrift</b>. <i>Beispiel:</i> Muster GmbH &middot; 04.12.2026 &middot; 12,50 &euro; brutto &middot; Parkhaus Zentrum (Bar) &middot; Parkgebühr beim Kundentermin &middot; Grund: Kein Beleg erhältlich (Parkautomat) &middot; unterschrieben. Hinweis: Ausnahme, in der Regel kein Vorsteuerabzug, keine Steuerberatung. Zuletzt geprüft: 06.12.2026.</p></aside>
 <p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
 </section>
 
@@ -164,8 +164,10 @@ $('resetBtn').onclick=function(){['e_amt','e_to','e_what'].forEach(function(f){$
 try{var m=localStorage.getItem('eb-me');if(m)$('e_me').value=m;}catch(e){}
 $('e_me').addEventListener('input',function(){try{localStorage.setItem('eb-me',$('e_me').value);}catch(e){}});
 $('e_date').value=iso(new Date()); render();
+window.werkbankTool={name:'eigenbeleg_build',description:'Build a German Eigenbeleg (substitute receipt) with all required fields and printable text. Tool aid only, no tax advice.',inputSchema:{type:'object',properties:{issuer:{type:'string'},date:{type:'string'},amount_gross:{type:'string'},payee:{type:'string'},payment_method:{type:'string'},reason:{type:'string'},purpose:{type:'string'}}},run:function(a){a=a||{};if(a.issuer!==undefined)$('e_me').value=a.issuer;if(a.date!==undefined)$('e_date').value=a.date;if(a.amount_gross!==undefined)$('e_amt').value=String(a.amount_gross);if(a.payee!==undefined)$('e_to').value=a.payee;if(a.payment_method)$('e_pay').value=a.payment_method;if(a.reason)$('e_why').value=a.reason;if(a.purpose!==undefined)$('e_what').value=a.purpose;render();return $('doc').innerText;}};
 })();
 </script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/belegbote/index.html">BelegBote</a><a href="/startup-test-pages/de/belegbote/eigenbeleg-generator.html">Eigenbeleg-Generator</a></div>
 <div>BelegBote ist ein Arbeitstitel und ein Produkttest von Werkbank, einem kleinen Startup-Studio. Das Produkt ist in Entwicklung; diese Seite ist eine Warteliste, kein Verkaufsangebot. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>

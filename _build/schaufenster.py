@@ -49,7 +49,7 @@ def main():
     entries = []; changed = 0
     for rel in pages:
         p = os.path.join(ROOT, rel)
-        if not os.path.exists(p): continue
+        if not rel or not os.path.isfile(p): continue
         h = open(p, encoding="utf-8").read(); h0 = h
         de = rel.startswith("de/"); t = title(h); d = meta(h, "description"); url = BASE + rel
         mdrel = rel[:-5] + ".md"; mdurl = BASE + mdrel

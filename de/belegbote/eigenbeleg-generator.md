@@ -9,6 +9,8 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Angaben eintragen, als PDF speichern oder drucken, unterschreiben, fertig. Der Generator fragt alle Angaben ab, die ein Eigenbeleg braucht.
 
+Kurz erklärt: Ein vollständiger Eigenbeleg enthält Aussteller, Datum der Ausgabe, Bruttobetrag, Zahlungsempfänger, Zahlungsart, betrieblichen Zweck, Grund für den Ersatzbeleg sowie Datum und Unterschrift. Beispiel: Muster GmbH · 04.12.2026 · 12,50 € brutto · Parkhaus Zentrum (Bar) · Parkgebühr beim Kundentermin · Grund: Kein Beleg erhältlich (Parkautomat) · unterschrieben. Hinweis: Ausnahme, in der Regel kein Vorsteuerabzug, keine Steuerberatung. Zuletzt geprüft: 06.12.2026.
+
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.
 
 ## Angaben zur Ausgabe

@@ -102,7 +102,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="kicker">Kostenloses Küchen-Tool</div>
 <h1>Allergen-Etikett und Food Cost in einem Schritt</h1>
 <p class="promise">Zutaten mit Menge und Einkaufspreis eintragen, Allergene anhaken. Der Rechner zeigt den Wareneinsatz pro Portion und baut das Etikett mit hervorgehobenen Allergenen.</p>
-<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Kostenloser Rechner: Wareneinsatz pro Portion, Food-Cost-Quote und druckfertiges Etikett mit hervorgehobenen Allergenen nach LMIV. Ohne Anmeldung.</p></aside>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Wareneinsatz pro Portion = <b>Gesamtkosten der Zutaten &divide; Portionen</b>; Food-Cost-Quote = <b>Wareneinsatz &divide; Netto-Verkaufspreis &times; 100</b>. <i>Rechenbeispiel:</i> 10 Portionen Hähnchen-Curry mit 18,50 &euro; Zutatenkosten &rarr; 1,85 &euro; Wareneinsatz/Portion; bei 9,90 &euro; brutto (7 % USt. = 9,25 &euro; netto) ergibt das <b>20,0 % Food Cost</b>. Im Etikett werden die 14 LMIV-Allergene im Zutatenverzeichnis hervorgehoben (Hilfsmittel, ersetzt keine rechtliche Prüfung). Zuletzt geprüft: 06.12.2026.</p></aside>
 <p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
 </section>
 
@@ -190,8 +190,10 @@ $('addIng').onclick=function(){add();};
 $('printBtn').onclick=function(){render();window.print();};
 $('resetBtn').onclick=function(){ings=[];$('g_name').value='';add();};
 add(); add();
+window.werkbankTool={name:'food_cost_calc',description:'Calculate German meal-prep cost per portion, food-cost %, and LMIV allergen label text. Pure math, nothing stored.',inputSchema:{type:'object',properties:{dish_name:{type:'string'},portions:{type:'number'},selling_price_gross_eur:{type:'number'},vat_percent:{type:'number',enum:[7,19]},ingredients:{type:'array',items:{type:'object',properties:{name:{type:'string'},grams:{type:'number'},price_per_kg_eur:{type:'number'},allergens:{type:'array',items:{type:'number'}}}}}}},run:function(a){a=a||{};if(a.dish_name!==undefined)$('g_name').value=a.dish_name;if(a.portions!==undefined)$('g_port').value=String(a.portions);if(a.selling_price_gross_eur!==undefined)$('g_price').value=String(a.selling_price_gross_eur);if(a.vat_percent!==undefined)$('g_vat').value=String(a.vat_percent);if(Array.isArray(a.ingredients)&&a.ingredients.length){ings=a.ingredients.map(function(x){return {name:x.name||'',g:String(x.grams||''),p:String(x.price_per_kg_eur||''),al:Array.isArray(x.allergens)?x.allergens:[]};});draw();}else{render();}return $('calc').innerText+'\n\n'+$('label').innerText;}};
 })();
 </script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/01-preppilot.html">PrepPilot</a><a href="/startup-test-pages/de/preppilot/allergen-etikett-food-cost-rechner.html">Etikett &amp; Food Cost</a></div>
 <div>PrepPilot ist ein Arbeitstitel und ein Produkttest von Werkbank, einem kleinen Startup-Studio. Das Produkt ist in Entwicklung; diese Seite ist eine Warteliste, kein Verkaufsangebot. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>

@@ -9,6 +9,8 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 Answer five quick questions per contractor. You'll see whether a 1099-NEC is likely needed for 2026 payments, your deadlines, and a W-9 request email you can copy.
 
+In short: For 2026 business payments, you generally file Form 1099-NEC if you paid an unincorporated contractor $2,000 or more for services by check, ACH, wire, or cash (card and payment-app payments are generally reported on Form 1099-K instead). Both the contractor copy and IRS filing are due Monday, February 1, 2027. Example: $2,400 paid by ACH to a sole-proprietor designer for business services → Likely yes (file by Feb 1, 2027). Last verified: Dec 6, 2026 (IRS Instructions for Forms 1099-MISC and 1099-NEC; general information, not tax advice).
+
 Everything stays in your browser. The tool stores nothing on a server and sends nothing to us.
 
 ## 1. Does this contractor need a 1099-NEC for 2026?

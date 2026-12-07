@@ -9,6 +9,8 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Grund aus dem Kürzungsschreiben wählen, Punkt für Punkt prüfen, dann den Baustein für das Begleitschreiben anpassen. Keine Patientendaten nötig.
 
+Kurz erklärt: Wenn die PKV eine GOÄ-Rechnung kürzt, prüfen Praxen vier Punkte: (1) Begründung über dem Schwellenwert (§ 12 Abs. 3 / § 5 Abs. 2 GOÄ), (2) Analogbewertung (§ 6 Abs. 2 / § 12 Abs. 4 GOÄ), (3) Abrechnungsausschlüsse & Zielleistungsprinzip (§ 4 Abs. 2a GOÄ) und (4) formale Pflichtangaben (§ 12 GOÄ). Beispiel: Bei einem persönlichen Steigerungsfaktor > 2,3 (bis 3,5) muss eine patientenbezogene Begründung auf der Rechnung stehen. Hilfsmittel ohne Patientendaten, keine Rechtsberatung. Zuletzt geprüft: 06.12.2026.
+
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.
 
 ## Was steht im Kürzungsschreiben?

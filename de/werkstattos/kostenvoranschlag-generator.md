@@ -9,6 +9,8 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Mit Job-Vorlagen in 2 Minuten fertig: Umsatzsteuer automatisch oder nach § 19 UStG. Als PDF speichern oder direkt in WhatsApp öffnen. Vorlagenpreise sind Beispielwerte zum Anpassen.
 
+Kurz erklärt: In einen Kfz-Kostenvoranschlag gehören Werkstatt- und Kundendaten, Fahrzeug/Kennzeichen, getrennte Teile- und Arbeitspositionen, Netto/19 % USt./Brutto (oder Hinweis nach § 19 UStG für Kleinunternehmer), Gültigkeit sowie unverbindlich/verbindlich. Beispiel (Bremsen vorne, Beispielwerte): 138,00 € Teile + 142,50 € Arbeit (1,5 Std. × 95 €) = 280,50 € netto / 333,80 € brutto inkl. 19 % USt. Alle Vorlagenpreise sind Beispielwerte zum Anpassen. Zuletzt geprüft: 06.12.2026.
+
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.
 
 ## 1. Werkstatt & Kunde

@@ -102,7 +102,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="kicker">Kostenloses Werkstatt-Tool</div>
 <h1>Kfz-Kostenvoranschlag in 2 Minuten</h1>
 <p class="promise">Mit Job-Vorlagen in 2 Minuten fertig: Umsatzsteuer automatisch oder nach § 19 UStG. Als PDF speichern oder direkt in WhatsApp öffnen. Vorlagenpreise sind Beispielwerte zum Anpassen.</p>
-<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> KVA in 2 Minuten: Job-Vorlagen, PDF oder WhatsApp. USt. automatisch oder nach § 19 UStG. Preise sind Beispielwerte. Ohne Anmeldung.</p></aside>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> In einen Kfz-Kostenvoranschlag gehören <b>Werkstatt- und Kundendaten, Fahrzeug/Kennzeichen, getrennte Teile- und Arbeitspositionen, Netto/19 % USt./Brutto (oder Hinweis nach &sect; 19 UStG für Kleinunternehmer), Gültigkeit sowie unverbindlich/verbindlich</b>. <i>Beispiel (Bremsen vorne, Beispielwerte):</i> 138,00 &euro; Teile + 142,50 &euro; Arbeit (1,5 Std. &times; 95 &euro;) = 280,50 &euro; netto / <b>333,80 &euro; brutto</b> inkl. 19 % USt. Alle Vorlagenpreise sind Beispielwerte zum Anpassen. Zuletzt geprüft: 06.12.2026.</p></aside>
 <p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
 </section>
 
@@ -320,6 +320,7 @@ var iso=function(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2
 var today=new Date(); $('kva_date').value=iso(today);
 var in14=new Date(today.getFullYear(),today.getMonth(),today.getDate()+14); $('kva_valid').value=iso(in14);
 load(); addRow('Teil'); addRow('Arbeit');
+window.werkbankTool={name:'kfz_kva_build',description:'Build a German car-workshop cost estimate (Kfz-Kostenvoranschlag) with 19% VAT or § 19 UStG and WhatsApp approval text. Preset prices are example values.',inputSchema:{type:'object',properties:{workshop_name:{type:'string'},customer_name:{type:'string'},vehicle:{type:'string'},license_plate:{type:'string'},preset:{type:'string',enum:['bremsen','inspektion','reifen','huau','batterie','fehler']},kleinunternehmer_19:{type:'boolean'}}},run:function(a){a=a||{};if(a.workshop_name!==undefined)$('w_name').value=a.workshop_name;if(a.customer_name!==undefined)$('k_name').value=a.customer_name;if(a.vehicle!==undefined)$('f_mod').value=a.vehicle;if(a.license_plate!==undefined)$('f_kz').value=a.license_plate;if(a.kleinunternehmer_19!==undefined)$('klein19').checked=!!a.kleinunternehmer_19;if(a.preset&&PRESETS[a.preset])applyPreset(a.preset);else render();return $('doc').innerText+'\n\nWhatsApp:\n'+waText();}};
 
 var CAPTURE_URL="https://formsubmit.co/ajax/ksystemnotifications@gmail.com";
 var IDEA='werkstattos';
@@ -349,4 +350,5 @@ $('kvaWl').addEventListener('submit',function(e){
 <script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script id="used-event">/* 'used' event: fires once when a visitor actually uses the tool (print, copy, download, share, generate) */
 (function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/drucken|pdf|kopier|copy|herunterlad|download|whatsapp|teilen|erstell|generier|etikett|pr\u00fcf|check|vorlage/i.test(t))return;sent=true;function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-werkstattos',title:'used werkstattos',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
 </body></html>

@@ -102,7 +102,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="kicker">Kostenloses E-Mail-Tool</div>
 <h1>Die passende Antwort in 20 Sekunden</h1>
 <p class="promise">Situation wählen, Namen und Termin eintragen, kopieren. Formell (Sie) oder locker (du).</p>
-<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Kostenlose E-Mail-Vorlagen in Sekunden: Termin absagen, Meeting verschieben, höflich ablehnen, nachfassen, bestätigen. Für Sie und du. Ohne Anmeldung.</p></aside>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Termin höflich per E-Mail absagen oder verschieben — kurz, klar, mit Alternativtermin. <i>Beispiel (Sie, Absage):</i> „Guten Tag Frau Schneider, leider muss ich unseren Termin ‚Abstimmung Angebot‘ absagen, da ein kurzfristiger Kundentermin dazwischengekommen ist. Passt Ihnen alternativ Di 10:00 oder Mi 14:30? Mit freundlichen Grüßen“ — Kostenlos für 5 Situationen (Sie/du), ohne Anmeldung. Zuletzt geprüft: 06.12.2026.</p></aside>
 <p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
 </section>
 
@@ -161,8 +161,10 @@ $('epd').addEventListener('input',render); $('mpe').addEventListener('input',ren
 $('copyBtn').onclick=function(){var t=$('subj').textContent+'\n\n'+$('body').textContent;var done=function(){$('copyMsg').textContent=CP;};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){prompt('',t);});}else{prompt('',t);}};
 render();
+window.werkbankTool={name:'inboxchef_reply',description:'Generate a polite German business email reply (cancel, move, decline, follow, confirm; Sie or du).',inputSchema:{type:'object',properties:{intent:{type:'string',enum:['cancel','move','decline','follow','confirm']},formality:{type:'string',enum:['sie','du']},recipient_name:{type:'string'},sender_name:{type:'string'},topic:{type:'string'},alternative:{type:'string'},reason:{type:'string'}},required:['intent']},run:function(a){a=a||{};if(a.intent&&SC[a.intent])sel.value=a.intent;if(a.formality)$('tone').value=a.formality==='du'?'c':'f';if(a.recipient_name!==undefined)$('rn').value=a.recipient_name;if(a.sender_name!==undefined)$('me').value=a.sender_name;if(a.topic!==undefined)$('topic').value=a.topic;if(a.alternative!==undefined)$('alt').value=a.alternative;if(a.reason!==undefined)$('reason').value=a.reason;render();return 'Betreff: '+$('subj').textContent+'\n\n'+$('body').textContent;}};
 })();
 </script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/inboxchef/index.html">InboxChef</a><a href="/startup-test-pages/de/inboxchef/antwort-vorlagen-generator.html">Antwort-Generator</a></div>
 <div>InboxChef ist ein Arbeitstitel und ein Produkttest von Werkbank, einem kleinen Startup-Studio. Das Produkt ist in Entwicklung; diese Seite ist eine Warteliste, kein Verkaufsangebot. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>

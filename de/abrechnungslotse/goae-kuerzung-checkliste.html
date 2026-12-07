@@ -100,7 +100,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="kicker">Kostenloses Praxis-Tool</div>
 <h1>PKV hat gekürzt: Was jetzt prüfen?</h1>
 <p class="promise">Grund aus dem Kürzungsschreiben wählen, Punkt für Punkt prüfen, dann den Baustein für das Begleitschreiben anpassen. Keine Patientendaten nötig.</p>
-<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> PKV hat gekürzt? Kürzungsgrund wählen und prüfen: Steigerungsfaktor, Analogbewertung, Ausschlüsse, Formfehler. Mit Baustein für den Patientenbrief.</p></aside>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> Wenn die PKV eine GOÄ-Rechnung kürzt, prüfen Praxen vier Punkte: <b>(1) Begründung über dem Schwellenwert (&sect; 12 Abs. 3 / &sect; 5 Abs. 2 GOÄ), (2) Analogbewertung (&sect; 6 Abs. 2 / &sect; 12 Abs. 4 GOÄ), (3) Abrechnungsausschlüsse &amp; Zielleistungsprinzip (&sect; 4 Abs. 2a GOÄ) und (4) formale Pflichtangaben (&sect; 12 GOÄ)</b>. <i>Beispiel:</i> Bei einem persönlichen Steigerungsfaktor &gt; 2,3 (bis 3,5) muss eine patientenbezogene Begründung auf der Rechnung stehen. Hilfsmittel ohne Patientendaten, keine Rechtsberatung. Zuletzt geprüft: 06.12.2026.</p></aside>
 <p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
 </section>
 
@@ -137,8 +137,10 @@ function upd(){var all=document.querySelectorAll('#list input').length,n=documen
 sel.addEventListener('change',draw); $('list').addEventListener('change',upd);
 $('copyBtn').onclick=function(){var t=$('letter').textContent;var done=function(){$('copyMsg').textContent='Text kopiert.';};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){prompt('',t);});}else{prompt('',t);}};
 draw();
+window.werkbankTool={name:'goae_kuerzung_check',description:'Return an ordered German GOÄ-Kürzung checklist and customizable patient cover letter block by reason (faktor, analog, ausschluss, notwendig, form, tarif). Checklist only, no legal advice, no patient data.',inputSchema:{type:'object',properties:{reason:{type:'string',enum:['faktor','analog','ausschluss','notwendig','form','tarif']}},required:['reason']},run:function(a){a=a||{};if(a.reason&&CATS[a.reason])sel.value=a.reason;draw();return CATS[sel.value][0]+'\n- '+CATS[sel.value][1].join('\n- ')+'\n\nBaustein:\n'+$('letter').textContent;}};
 })();
 </script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/abrechnungslotse/index.html">AbrechnungsLotse</a><a href="/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html">Kürzungs-Checkliste</a></div>
 <div>AbrechnungsLotse ist ein Arbeitstitel und ein Produkttest von Werkbank, einem kleinen Startup-Studio. Das Produkt ist in Entwicklung; diese Seite ist eine Warteliste, kein Verkaufsangebot. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>
