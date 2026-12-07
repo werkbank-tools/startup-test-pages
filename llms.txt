@@ -15,7 +15,7 @@ Each page has a markdown copy: replace .html with .md.
 ## US tools (English)
 
 - [Free Email Reply Generator: Decline, Reschedule, Follow Up | InboxChef](https://werkbank-tools.github.io/startup-test-pages/us/inboxchef/email-reply-generator.html): Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup.
-- [Free 1099-NEC Checker (2026) & W-9 Request Email | W9 Wrangler](https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/1099-checker-and-w9-request.html): For 2026 business payments, file Form 1099-NEC at the $2,000 threshold (due Mon, Feb 1, 2027). Medical and health care payments of $2,000 or more go on Form 1099-MISC, box 6. Card and app payments are reported on Form 1099-K instead.
+- [Free 1099-NEC Checker (2026) & W-9 Request Email | W9 Wrangler](https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/1099-checker-and-w9-request.html): Does a contractor need a 1099-NEC for 2026? Free checker with the new $2,000 threshold, your Feb 1, 2027 deadline, and a ready W-9 request email.
 
 ## Guides
 
@@ -56,7 +56,3 @@ Each page has a markdown copy: replace .html with .md.
 ## Optional
 
 - [Sitemap](https://werkbank-tools.github.io/startup-test-pages/sitemap.xml)
-
-## For AI agents (MCP)
-
-All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (0.2.0 on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp.
