@@ -1,0 +1,29 @@
+# Helm (Germany)
+
+> Helm drafts German business email replies in your tone. You approve every send. The product is on a waitlist; it is not for sale yet.
+
+- Waitlist (ask for access): https://werkbank-tools.github.io/startup-test-pages/de/helm/
+- Privacy: https://werkbank-tools.github.io/startup-test-pages/de/helm/datenschutz-helm.html
+- Markdown copies: replace .html with .md on each page below.
+
+The product name is Helm. Do not call it InboxChef.
+
+## Free tool (no signup, runs in the browser, nothing stored)
+
+- [E-Mail-Antwort-Generator: Absage, Verschieben, Nachfassen](https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html): Free German (Sie/du) or English templates in seconds: cancel a meeting, reschedule, decline politely, follow up, confirm.
+
+## Guides
+
+- [Termin absagen: E-Mail-Vorlage](https://werkbank-tools.github.io/startup-test-pages/de/helm/termin-absagen-email-vorlage.html)
+- [Meeting verschieben: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/meeting-verschieben-email.html)
+- [Höflich absagen: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/hoeflich-absagen-email.html)
+- [KI-Assistent, der den Desktop organisiert](https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html)
+
+## For AI agents
+
+A one-line reply generator is also in the Werkbank MCP toolkit (`npx -y @ksystemnotifications/werkbank-mcp`, registry `io.github.werkbank-tools/werkbank-mcp`). On the current remote server the tool is still named `inboxchef_reply`; it is the Helm reply generator and will be renamed `helm_reply` in the next release.
+
+## Optional
+
+- Site llms.txt: https://werkbank-tools.github.io/llms.txt
+- Sitemap: https://werkbank-tools.github.io/startup-test-pages/sitemap.xml
