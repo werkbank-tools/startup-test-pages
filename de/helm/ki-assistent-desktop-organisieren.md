@@ -2,7 +2,7 @@
 
 > Was ein KI-Assistent auf Ihrem Desktop übernehmen kann (E-Mail, Termine, Nachfassen, Dateien), was Sie selbst behalten sollten, und eine Checkliste mit 6 Punkten.
 
-Source page: https://werkbank-tools.github.io/startup-test-pages/de/inboxchef/ki-assistent-desktop-organisieren.html
+Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # KI-Assistent, der Ihren Desktop organisiert: Was er kann und worauf Sie achten sollten

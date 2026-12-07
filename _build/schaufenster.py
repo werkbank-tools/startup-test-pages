@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://werkbank-tools.github.io/startup-test-pages/"
 SKIP = re.compile(r"(impressum|datenschutz|legal|privacy)")
 TOOLS = {  # the generator pages (one per tool); everything else is a guide page
- "de/inboxchef/antwort-vorlagen-generator.html", "de/belegbote/eigenbeleg-generator.html",
+ "de/helm/antwort-vorlagen-generator.html", "de/belegbote/eigenbeleg-generator.html",
  "de/preppilot/allergen-etikett-food-cost-rechner.html", "de/werkstattos/kostenvoranschlag-generator.html",
  "de/abrechnungslotse/goae-kuerzung-checkliste.html", "us/inboxchef/email-reply-generator.html",
  "us/w9wrangler/1099-checker-and-w9-request.html"}
@@ -54,6 +54,7 @@ def main():
     pages = [u[len(BASE):] for u in re.findall(r"<loc>([^<]+)</loc>", sm) if u.startswith(BASE) and not SKIP.search(u)]
     entries = []; changed = 0
     for rel in pages:
+        if rel.endswith("/"): rel = rel + "index.html"   # e.g. de/helm/ -> de/helm/index.html
         p = os.path.join(ROOT, rel)
         if not rel or not os.path.isfile(p): continue
         h = open(p, encoding="utf-8").read(); h0 = h
@@ -91,11 +92,12 @@ def main():
          "Each page has a markdown copy: replace .html with .md.", ""]
     for lab, pfx in (("Tools for Germany (Deutsch)", "de/"), ("US tools (English)", "us/")):
         L += ["## " + lab, ""] + ["- [%s](%s): %s" % (t, BASE + r, LLMS_DESC.get(r, d)) for r, t, d, _ in sect(pfx, True)] + [""]
-    L += ["## Guides", ""] + ["- [%s](%s): %s" % (t, BASE + r, d) for r, t, d, _ in sect("", False)] + [""]
+    L += ["## Guides", ""] + ["- [%s](%s): %s" % (t, BASE + (r[:-10] if r == "de/helm/index.html" else r), d) for r, t, d, _ in sect("", False)] + [""]
     L += ["## Optional", "", "- [Sitemap](%ssitemap.xml)" % BASE, ""]
     L += ["## For AI agents (MCP)", "",
           "All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (latest version on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp. Run it with `npx -y @ksystemnotifications/werkbank-mcp`.", "",
-          "Tools (16): " + ", ".join(MCP_TOOLS) + ".", ""]
+          "Tools (16): " + ", ".join(MCP_TOOLS) + ".",
+          "Note: the tool inboxchef_reply is the Helm reply generator (same as the Helm free tool above); it is renamed helm_reply in the next werkbank-mcp release.", ""]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(L))
     print("pages", len(entries), "html changed", changed, "llms.txt lines", len(L))
 

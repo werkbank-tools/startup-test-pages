@@ -2,7 +2,7 @@
 
 > Ein Meeting verschieben, ohne fünf E-Mails hin und her: Formulierungen und Vorlagen mit Alternativterminen, formell und locker, plus kostenloser Generator.
 
-Source page: https://werkbank-tools.github.io/startup-test-pages/de/inboxchef/meeting-verschieben-email.html
+Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/meeting-verschieben-email.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Meeting verschieben per E-Mail: Formulierungen, die nicht nerven

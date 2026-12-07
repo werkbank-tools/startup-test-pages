@@ -2,7 +2,7 @@
 
 > Kostenlose E-Mail-Vorlagen in Sekunden: Termin absagen, Meeting verschieben, höflich ablehnen, nachfassen, bestätigen. Für Sie und du. Ohne Anmeldung.
 
-Source page: https://werkbank-tools.github.io/startup-test-pages/de/inboxchef/antwort-vorlagen-generator.html
+Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Die passende Antwort in 20 Sekunden

@@ -2,7 +2,7 @@
 
 > Wie Sie Anfragen, Angebote und Einladungen per E-Mail höflich ablehnen, ohne Türen zu schließen. Mit Vorlagen und Formulierungen für Sie und du.
 
-Source page: https://werkbank-tools.github.io/startup-test-pages/de/inboxchef/hoeflich-absagen-email.html
+Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/hoeflich-absagen-email.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Höflich Nein sagen per E-Mail: Vorlagen für Anfragen, Angebote und Einladungen

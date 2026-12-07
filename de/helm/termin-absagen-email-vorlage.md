@@ -2,7 +2,7 @@
 
 > Einen Termin höflich per E-Mail absagen: Vorlagen für formelle und lockere Absagen, mit Alternativvorschlag, plus Generator zum Anpassen.
 
-Source page: https://werkbank-tools.github.io/startup-test-pages/de/inboxchef/termin-absagen-email-vorlage.html
+Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/termin-absagen-email-vorlage.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Termin absagen per E-Mail: Höfliche Vorlagen für Sie und du
