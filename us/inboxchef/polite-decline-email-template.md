@@ -1,4 +1,4 @@
-# Polite Decline Email Templates (Copy & Paste) | InboxChef
+# Polite Decline Email Templates (Copy & Paste) | Helm
 
 > Copy-and-paste templates to politely decline a request, offer, meeting or invitation by email, plus a free generator that fills in names for you.
 
@@ -7,7 +7,7 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 # Polite Decline Email Templates: How to Say No Without Burning Bridges
 
-Updated December 2, 2026 · InboxChef
+Updated December 2, 2026 · Helm
 
 ### Free email reply generator
 

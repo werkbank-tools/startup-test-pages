@@ -1,4 +1,4 @@
-# Meeting verschieben per E-Mail: Formulierungen & Vorlagen | InboxChef
+# Meeting verschieben per E-Mail: Formulierungen & Vorlagen | Helm
 
 > Ein Meeting verschieben, ohne fünf E-Mails hin und her: Formulierungen und Vorlagen mit Alternativterminen, formell und locker, plus kostenloser Generator.
 
@@ -7,7 +7,7 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 # Meeting verschieben per E-Mail: Formulierungen, die nicht nerven
 
-Stand: 2. Dezember 2026 · InboxChef
+Stand: 2. Dezember 2026 · Helm
 
 ### Kostenloser E-Mail-Antwort-Generator
 

@@ -1,4 +1,4 @@
-# AI Chief of Staff for Founders: What to Delegate | InboxChef
+# AI Chief of Staff for Founders: What to Delegate | Helm
 
 > What an AI chief of staff can take off a founder's plate (email, scheduling, follow-ups, files), what to keep for yourself, and a 6-point safety checklist.
 
@@ -7,7 +7,7 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 # AI Chief of Staff for Founders: What to Delegate, and What to Keep
 
-Updated December 2, 2026 · InboxChef
+Updated December 2, 2026 · Helm
 
 ### Free email reply generator
 
@@ -91,9 +91,9 @@ Always you
 
 Replies are the lowest-risk place to begin. The free reply generator gives you a decline, reschedule, follow-up or confirmation in about 20 seconds, and the calculator in the same tool shows how many hours a week your inbox costs you. It runs in your browser and stores nothing.
 
-## Where InboxChef fits
+## Where Helm fits
 
-InboxChef is a product test by Werkbank, a small startup studio. We're planning it in three tiers: Tier 1 is the free tool above. Tier 2 (Mail) is meant to draft replies and sort your inbox. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tiers 2 and 3 are in development and not available yet. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged, and the prices shown are test prices.
+Helm is a product test by Werkbank, a small startup studio. We're planning it in three tiers: Tier 1 is the free tool above. Tier 2 (Mail) is meant to draft replies and sort your inbox. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tiers 2 and 3 are in development and not available yet. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged, and the prices shown are test prices.
 
 Join the Tier 3 waitlist
 
@@ -115,7 +115,7 @@ It depends on how it is built. Look for limited permissions you choose, approval
 
 No. It can take over routine parts. Judgment, relationships and decisions stay with you.
 
-**Is InboxChef Tier 3 available?**
+**Is Helm Tier 3 available?**
 
 Not yet. It is in development. You can join the free waitlist, and nothing is charged.
 

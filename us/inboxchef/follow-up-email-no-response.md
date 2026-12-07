@@ -1,4 +1,4 @@
-# Follow-Up Email After No Response: Templates | InboxChef
+# Follow-Up Email After No Response: Templates | Helm
 
 > How to follow up when someone doesn't reply: timing, tone and short templates for a first and second follow-up, plus a free reply generator.
 
@@ -7,7 +7,7 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 # Follow-Up Email After No Response: Templates That Get Replies
 
-Updated December 2, 2026 · InboxChef
+Updated December 2, 2026 · Helm
 
 ### Free email reply generator
 

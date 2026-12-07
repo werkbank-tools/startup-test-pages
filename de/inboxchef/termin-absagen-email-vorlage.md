@@ -1,4 +1,4 @@
-# Termin absagen per E-Mail: Vorlagen (Sie & du) | InboxChef
+# Termin absagen per E-Mail: Vorlagen (Sie & du) | Helm
 
 > Einen Termin höflich per E-Mail absagen: Vorlagen für formelle und lockere Absagen, mit Alternativvorschlag, plus Generator zum Anpassen.
 
@@ -7,7 +7,7 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 # Termin absagen per E-Mail: Höfliche Vorlagen für Sie und du
 
-Stand: 2. Dezember 2026 · InboxChef
+Stand: 2. Dezember 2026 · Helm
 
 ### Kostenloser E-Mail-Antwort-Generator
 

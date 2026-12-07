@@ -1,4 +1,4 @@
-# How to Reschedule a Meeting by Email (Templates) | InboxChef
+# How to Reschedule a Meeting by Email (Templates) | Helm
 
 > Reschedule a meeting by email in one message: wording that works, formal and casual templates, and why two concrete time options beat a vague ask.
 
@@ -7,7 +7,7 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 # How to Reschedule a Meeting by Email (Without Five Replies)
 
-Updated December 2, 2026 · InboxChef
+Updated December 2, 2026 · Helm
 
 ### Free email reply generator
 

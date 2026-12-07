@@ -1,4 +1,4 @@
-# E-Mail-Antwort-Generator: Absage, Verschieben, Nachfassen | InboxChef
+# E-Mail-Antwort-Generator: Absage, Verschieben, Nachfassen | Helm
 
 > Kostenlose E-Mail-Vorlagen in Sekunden: Termin absagen, Meeting verschieben, höflich ablehnen, nachfassen, bestätigen. Für Sie und du. Ohne Anmeldung.
 
@@ -21,7 +21,7 @@ Betreff:
 
 ## Wie viel Zeit kostet Ihr Postfach?
 
-Gefällt Ihnen das Tool? InboxChef soll das später automatisch erledigen.
+Gefällt Ihnen das Tool? Helm soll das später automatisch erledigen.
 
 ## Häufige Fragen
 

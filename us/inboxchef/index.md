@@ -1,4 +1,4 @@
-# InboxChef: AI chief of staff for your inbox and desktop (waitlist)
+# Helm: AI chief of staff for your inbox and desktop (waitlist)
 
 > A free email reply generator today. An AI chief of staff for your inbox (Tier 2) and desktop (Tier 3) is in development. You approve. Join the free waitlist.
 
@@ -7,7 +7,7 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 # Your inbox doesn't need another folder. It needs a chief of staff.
 
-InboxChef is being built so you can forward an email or CC it and get a drafted reply back. You approve each reply, or allow certain tasks for good. The free reply generator works today.
+Helm is being built so you can forward an email or CC it and get a drafted reply back. You approve each reply, or allow certain tasks for good. The free reply generator works today.
 
 - Planned: no new app, everything works by forwarding and CC
 
@@ -21,7 +21,7 @@ Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, 
 
 ### Who's behind this?
 
-InboxChef is a product test by Werkbank, a small startup studio. We're building it with the first people on the waitlist. The reply generator is free to use today.
+Helm is a product test by Werkbank, a small startup studio. We're building it with the first people on the waitlist. The reply generator is free to use today.
 
 ## Three tiers: start free, step up when you want help
 
@@ -101,7 +101,7 @@ This is the planned design. Nothing is built yet, and details can change before 
 
 ## FAQ
 
-**Does InboxChef read my whole inbox?**
+**Does Helm read my whole inbox?**
 
 The plan: only emails you forward or CC. We'll publish exactly how and where data is processed before launch.
 
@@ -111,7 +111,7 @@ Only if you explicitly allow it for a specific task. By default you approve ever
 
 **What does the waitlist cost?**
 
-Nothing. You'll get a confirmation email first, then only InboxChef news. No payment details are collected.
+Nothing. You'll get a confirmation email first, then only Helm news. No payment details are collected.
 
 **What is available today?**
 

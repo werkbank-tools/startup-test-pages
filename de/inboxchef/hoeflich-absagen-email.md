@@ -1,4 +1,4 @@
-# Höflich Nein sagen per E-Mail: Vorlagen für Absagen | InboxChef
+# Höflich Nein sagen per E-Mail: Vorlagen für Absagen | Helm
 
 > Wie Sie Anfragen, Angebote und Einladungen per E-Mail höflich ablehnen, ohne Türen zu schließen. Mit Vorlagen und Formulierungen für Sie und du.
 
@@ -7,7 +7,7 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 # Höflich Nein sagen per E-Mail: Vorlagen für Anfragen, Angebote und Einladungen
 
-Stand: 2. Dezember 2026 · InboxChef
+Stand: 2. Dezember 2026 · Helm
 
 ### Kostenloser E-Mail-Antwort-Generator
 

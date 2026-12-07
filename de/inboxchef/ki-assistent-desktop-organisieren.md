@@ -1,4 +1,4 @@
-# KI-Assistent, der Ihren Desktop organisiert | InboxChef
+# KI-Assistent, der Ihren Desktop organisiert | Helm
 
 > Was ein KI-Assistent auf Ihrem Desktop übernehmen kann (E-Mail, Termine, Nachfassen, Dateien), was Sie selbst behalten sollten, und eine Checkliste mit 6 Punkten.
 
@@ -7,7 +7,7 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 # KI-Assistent, der Ihren Desktop organisiert: Was er kann und worauf Sie achten sollten
 
-Stand: 2. Dezember 2026 · InboxChef
+Stand: 2. Dezember 2026 · Helm
 
 ### Kostenloser E-Mail-Antwort-Generator
 
@@ -91,9 +91,9 @@ Immer Sie
 
 Antworten sind der risikoärmste Einstieg. Der kostenlose Antwort-Generator liefert in etwa 20 Sekunden eine Absage, Terminverschiebung, Nachfrage oder Bestätigung. Der Rechner im selben Tool zeigt, wie viele Stunden pro Woche Ihr Postfach kostet. Alles läuft in Ihrem Browser, es wird nichts gespeichert.
 
-## Wo InboxChef hineinpasst
+## Wo Helm hineinpasst
 
-InboxChef ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Wir planen drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Mail) soll Antworten entwerfen und Ihr Postfach sortieren. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 2 und 3 sind in Entwicklung und noch nicht verfügbar. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Preise sind Testpreise, und ein Kauf ist auf diesen Seiten nicht möglich.
+Helm ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Wir planen drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Mail) soll Antworten entwerfen und Ihr Postfach sortieren. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 2 und 3 sind in Entwicklung und noch nicht verfügbar. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Preise sind Testpreise, und ein Kauf ist auf diesen Seiten nicht möglich.
 
 Auf die Warteliste für Stufe 3
 
@@ -115,7 +115,7 @@ Das hängt davon ab, wie sie gebaut ist. Achten Sie auf begrenzte Berechtigungen
 
 Nein. Er kann Routineteile übernehmen. Urteilsvermögen, Beziehungen und Entscheidungen bleiben bei Ihnen.
 
-**Gibt es InboxChef Stufe 3 schon?**
+**Gibt es Helm Stufe 3 schon?**
 
 Noch nicht, sie ist in Entwicklung. Sie können sich kostenlos auf die Warteliste setzen. Es wird nichts abgebucht; ein Kauf ist auf diesen Seiten nicht möglich.
 

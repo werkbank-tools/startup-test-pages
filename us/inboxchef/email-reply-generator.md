@@ -1,4 +1,4 @@
-# Free Email Reply Generator: Decline, Reschedule, Follow Up | InboxChef
+# Free Email Reply Generator: Decline, Reschedule, Follow Up | Helm
 
 > Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup.
 
@@ -21,7 +21,7 @@ Subject:
 
 ## How much time does your inbox cost?
 
-Like the tool? InboxChef is being built to do this for you automatically.
+Like the tool? Helm is being built to do this for you automatically.
 
 ## FAQ
 
