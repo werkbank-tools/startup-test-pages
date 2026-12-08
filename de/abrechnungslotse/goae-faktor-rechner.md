@@ -33,7 +33,7 @@ Punktzahl × Punktwert (5,82873 Cent) × Steigerungsfaktor. Beispiel: 150 Punkte
 
 **Was gilt über dem Höchstsatz?**
 
-Über 3,5 (bzw. 2,5 und 1,3) ist eine vor der Leistung getroffene schriftliche Honorarvereinbarung nach § 2 GOÄ nötig.
+Über 3,5 ist bei persönlichen Leistungen eine vor der Leistung getroffene schriftliche Honorarvereinbarung nach § 2 GOÄ nötig. Bei medizinisch-technischen Leistungen und Laborleistungen (Abschnitte A, E, M und O) ist eine solche Vereinbarung nicht zulässig (§ 2 Abs. 3 GOÄ); dort sind 2,5 bzw. 1,3 die Obergrenze.
 
 **Werden Daten gespeichert?**
 
