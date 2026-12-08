@@ -51,5 +51,5 @@ Nichts. Das Paket zeigt uns nur, was zu Ihrem Betrieb passen würde.
 
 **Was passiert mit meiner E-Mail?**
 
-Wir schreiben Ihnen einmal, wenn es losgeht. Danach nur Nachrichten zu PrepPilot, Abmeldung jederzeit.
+Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung. Danach nur Nachrichten zu PrepPilot, Abmeldung jederzeit.
 

@@ -111,7 +111,7 @@ Only if you explicitly allow it for a specific task. By default you approve ever
 
 **What does the waitlist cost?**
 
-Nothing. We'll email you once when it opens, then only Helm news. No payment details are collected.
+Nothing. We'll email you when it opens, plus at most one reminder, then only Helm news. No payment details are collected.
 
 **What is available today?**
 

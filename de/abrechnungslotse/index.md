@@ -51,5 +51,5 @@ Nein. Es soll Praxen und Abrechnungsstellen helfen, Kürzungen zu vermeiden, nic
 
 **Was kostet die Warteliste?**
 
-Nichts. Wir schreiben Ihnen einmal, wenn es losgeht, danach nur Nachrichten zu AbrechnungsLotse.
+Nichts. Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung, danach nur Nachrichten zu AbrechnungsLotse.
 

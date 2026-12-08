@@ -143,7 +143,7 @@ Alex</div>
 <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" id="hpField" tabindex="-1" autocomplete="off"></label></div>
 <label for="email">Email address</label>
 <input id="email" type="email" autocomplete="email" placeholder="you@company.com">
-<label class="consent"><input type="checkbox" id="consent"> <span>Yes, email me about the launch of Helm and occasional product updates. We'll email you once when it opens. I can unsubscribe at any time by replying to any email. Your signup is stored with Cloudflare (D1 database), and when the FormSubmit service is up, a copy is also emailed to our mailbox through FormSubmit. FormSubmit may process your information in the United States or another country; FormSubmit does not publish Data Privacy Framework participation or standard contractual clauses. Details: <a href="/startup-test-pages/us/privacy-waitlist.html">Privacy</a> · <a href="/startup-test-pages/us/legal.html">Legal</a>.</span></label>
+<label class="consent"><input type="checkbox" id="consent"> <span>Yes, email me about the launch of Helm and occasional product updates. We'll email you when it opens, plus at most one reminder. I can unsubscribe at any time by replying to any email. Your signup is stored with Cloudflare (D1 database), and when the FormSubmit service is up, a copy is also emailed to our mailbox through FormSubmit. FormSubmit may process your information in the United States or another country; FormSubmit does not publish Data Privacy Framework participation or standard contractual clauses. Details: <a href="/startup-test-pages/us/privacy-waitlist.html">Privacy</a> · <a href="/startup-test-pages/us/legal.html">Legal</a>.</span></label>
 <p class="err" id="err" role="alert"></p>
 <button class="btn" type="submit" id="wlBtn">Join free</button>
 </form>
@@ -154,7 +154,7 @@ Alex</div>
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="inboxchef-en";
-var CONSENT="Waitlist consent: email once at launch inboxchef-en v2026-12-02";
+var CONSENT="Waitlist consent: email at launch, plus at most one reminder inboxchef-en v2026-12-02";
 var MSG={mail:"Please enter a valid email address.",consent:"Please tick the box so we're allowed to email you.",net:"Sending did not work. Please try again in a few minutes or email us directly at ksystemnotifications@gmail.com.",wait:"Sending\u2026"};
 var TIERS={"tier2-mail": {"event": "signup-inboxchef-tier2", "label": "You're joining the waitlist for Tier 2 · Chief of Staff. $20/mo, waitlist only. Nothing is charged; no purchase is possible on this site."}, "tier3-desktop": {"event": "signup-inboxchef-tier3", "label": "You're joining the waitlist for Tier 3 · Essential. $79/mo, Helm Mail included, waitlist only. Nothing is charged; no purchase is possible on this site."}};
 var LANG="en";

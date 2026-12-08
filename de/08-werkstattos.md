@@ -51,5 +51,5 @@ Nichts. Das Paket zeigt uns nur, welche Ausstattung zu Ihrer Werkstatt passen w√
 
 **Was passiert mit meiner E-Mail?**
 
-Wir schreiben Ihnen einmal, wenn es losgeht. Danach nur Nachrichten zu WerkstattOS, Abmeldung jederzeit. Details im Datenschutz.
+Wir schreiben Ihnen, wenn es losgeht, und h√∂chstens einmal zur Erinnerung. Danach nur Nachrichten zu WerkstattOS, Abmeldung jederzeit. Details im Datenschutz.
 

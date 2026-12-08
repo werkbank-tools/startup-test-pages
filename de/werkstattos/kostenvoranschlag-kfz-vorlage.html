@@ -131,7 +131,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" id="hpField" tabindex="-1" autocomplete="off"></label></div>
 <label for="email">E-Mail-Adresse</label>
 <input id="email" type="email" autocomplete="email" placeholder="meister@werkstatt.de">
-<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Informationen zum Start von WerkstattOS und gelegentliche Produkt-Updates erhalten. Wir schreiben Ihnen einmal, wenn es losgeht. Die Einwilligung kann ich jederzeit widerrufen, z. B. per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
+<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Informationen zum Start von WerkstattOS und gelegentliche Produkt-Updates erhalten. Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung. Die Einwilligung kann ich jederzeit widerrufen, z. B. per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
 <p class="err" id="err" role="alert"></p>
 <button class="btn" type="submit" id="wlBtn">Kostenlos vormerken</button>
 </form>
@@ -142,7 +142,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="werkstattos";
-var CONSENT="Einwilligung Warteliste: einmalige E-Mail zum Start werkstattos v2026-12-02";
+var CONSENT="Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, werkstattos v2026-12-02";
 var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben d\u00fcrfen.",net:"Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.",wait:"Wird gesendet \u2026"};
 window.pickTier=function(name){document.querySelectorAll('.tier').forEach(function(t){t.classList.toggle('selected',t.dataset.tier===name);t.setAttribute('aria-pressed',t.dataset.tier===name?'true':'false');});document.getElementById('tierField').value=name;};
 document.getElementById('wl').addEventListener('submit',function(e){

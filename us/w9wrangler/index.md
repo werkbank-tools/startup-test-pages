@@ -51,5 +51,5 @@ Taxpayer ID numbers will never travel by plain email. We'll publish exactly how 
 
 **What does the waitlist cost?**
 
-Nothing. We'll email you once when it opens, then only W9 Wrangler news.
+Nothing. We'll email you when it opens, plus at most one reminder, then only W9 Wrangler news.
 

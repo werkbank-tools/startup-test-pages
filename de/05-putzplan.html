@@ -53,7 +53,7 @@
 <input type="hidden" id="tierField" value="Firma">
 <label>E-Mail-Adresse</label>
 <input id="email" type="email" required placeholder="name@firma.de" style="font-size:16px;">
-<label class="consent"><input type="checkbox" required> <span>Ja, ich möchte per E-Mail Informationen zum Start dieses Produkts erhalten. Wir schreiben Ihnen einmal, wenn es losgeht. Widerruf jederzeit per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="datenschutz.html">Datenschutz</a>.</span></label>
+<label class="consent"><input type="checkbox" required> <span>Ja, ich möchte per E-Mail Informationen zum Start dieses Produkts erhalten. Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung. Widerruf jederzeit per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="datenschutz.html">Datenschutz</a>.</span></label>
 <p class="err" id="err" role="alert"></p>
 <button type="submit">Auf die Warteliste</button>
 </form>
@@ -75,7 +75,7 @@ function submitForm(e){ e.preventDefault();
   var email=document.getElementById('email').value.trim();
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ if(err) err.textContent='Bitte eine gültige E-Mail-Adresse eingeben.'; return; }
   const _q=new URLSearchParams(location.search);
-  var rec={idea: IDEA_ID, status:'waitlist-consented', consent:'Einwilligung Warteliste: einmalige E-Mail zum Start parked v2026-12-02', tier: document.getElementById('tierField').value, email: email, ts: new Date().toISOString(), utm_source:_q.get('utm_source')||'', utm_medium:_q.get('utm_medium')||'', utm_campaign:_q.get('utm_campaign')||'', utm_content:_q.get('utm_content')||'', ref: document.referrer||''};
+  var rec={idea: IDEA_ID, status:'waitlist-consented', consent:'Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, parked v2026-12-02', tier: document.getElementById('tierField').value, email: email, ts: new Date().toISOString(), utm_source:_q.get('utm_source')||'', utm_medium:_q.get('utm_medium')||'', utm_campaign:_q.get('utm_campaign')||'', utm_content:_q.get('utm_content')||'', ref: document.referrer||''};
   var btn=e.target.querySelector('[type=submit]')||e.target.querySelector('button');
   var label=btn?btn.textContent:''; if(btn){btn.disabled=true;btn.textContent='Wird gesendet …';}
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)
