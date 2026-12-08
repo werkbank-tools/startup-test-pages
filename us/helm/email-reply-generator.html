@@ -98,6 +98,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@werkbanktools">
 <meta name="twitter:image" content="https://werkbank-tools.github.io/startup-test-pages/assets/og/helm-reply.png">
+<script src="/startup-test-pages/assets/wb-i18n.js"></script>
+<script src="/startup-test-pages/assets/wb-lang.js"></script>
 </head>
 <body><header class="top"><div class="wrap">
 <a class="brand" href="/startup-test-pages/us/helm/index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="18" rx="4" fill="#F28C28"/><path d="M4 9l12 9 12-9" fill="none" stroke="#FFD08A" stroke-width="3"/></svg><span>Helm<br><span class="studio">A test by Werkbank</span></span></a>
@@ -125,8 +127,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <label>Short reason (optional)<input id="reason" placeholder="a client deadline moved"></label>
 </div>
 <h2>2. Your template</h2>
-<p><strong>Subject:</strong> <span id="subj"></span></p>
-<div class="tpl" id="body"></div>
+<p><strong>Subject:</strong> <span id="subj" data-wb-srclang="en" data-wb-nogloss="1"></span></p>
+<div class="tpl" id="body" data-wb-srclang="en" data-wb-gloss-de="Die E-Mail-Vorlage unten bleibt auf Englisch. Deutsche Antwortvorlagen finden Sie im E-Mail-Antwort-Generator."></div>
 <div class="btns"><button type="button" class="btn" id="copyBtn">Copy text</button></div>
 <p class="small" id="copyMsg" role="status"></p>
 </div>

@@ -92,6 +92,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Allergen-Etikett & Food-Cost-Rechner für Meal-Prep | PrepPilot", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://werkbank-tools.github.io/startup-test-pages/de/preppilot/allergen-etikett-food-cost-rechner.html", "inLanguage": "de", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Werkbank", "description": "Startup-Studio / startup studio"}, "description": "Kostenloser Rechner: Wareneinsatz pro Portion, Food-Cost-Quote und druckfertiges Etikett mit hervorgehobenen Allergenen nach LMIV. Ohne Anmeldung."}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ist das Etikett vollständig?", "acceptedAnswer": {"@type": "Answer", "text": "Es deckt Zutatenverzeichnis mit Allergen-Hervorhebung, Nettofüllmenge, Verbrauchsdatum, Aufbewahrung und Anbieter ab. Je nach Produkt können weitere Pflichtangaben nötig sein, etwa die Nährwertdeklaration."}}, {"@type": "Question", "name": "Werden meine Rezepte gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Alles bleibt in Ihrem Browser und ist nach dem Schließen weg."}}]}</script>
 <link rel="alternate" type="text/markdown" href="https://werkbank-tools.github.io/startup-test-pages/de/preppilot/allergen-etikett-food-cost-rechner.md">
+<script src="/startup-test-pages/assets/wb-i18n.js"></script>
+<script src="/startup-test-pages/assets/wb-lang.js"></script>
 </head>
 <body><header class="top"><div class="wrap">
 <a class="brand" href="/startup-test-pages/de/01-preppilot.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="9" width="24" height="17" rx="4" fill="#A6D94F"/><rect x="4" y="6" width="24" height="6" rx="3" fill="#F4E9C8"/></svg><span>PrepPilot<br><span class="studio">Ein Test von Werkbank</span></span></a>
@@ -129,7 +131,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="btns"><button type="button" class="btn" id="printBtn">Etikett drucken / als PDF</button><button type="button" class="btn ghost" id="resetBtn">Neu anfangen</button></div>
 </div>
 <div class="panel"><div class="demo-bar"><span>Kalkulation</span><span>pro Portion</span></div><div class="grid3" id="calc"></div></div>
-<div class="panel"><div class="demo-bar noprint"><span>Etikett-Vorschau</span><span>Allergene im Zutatenverzeichnis hervorgehoben</span></div><div class="printarea" id="label"></div></div>
+<div class="panel"><div class="demo-bar noprint"><span>Etikett-Vorschau</span><span>Allergene im Zutatenverzeichnis hervorgehoben</span></div><div class="printarea" id="label" data-wb-srclang="de"></div></div>
 
 <div class="panel noprint"><p style="margin-top:0">Gefällt Ihnen das Tool? PrepPilot soll das später automatisch erledigen. </p><a class="btn" href="/startup-test-pages/de/01-preppilot.html#warteliste">Auf die Warteliste</a></div>
 <div class="note noprint">Hinweis: Hilfsmittel ohne Gewähr, keine Rechtsberatung. Prüfen Sie alle Pflichtangaben für Ihr Produkt (z. B. Nährwertdeklaration, Anschrift, Los-Kennzeichnung) mit Ihrer Lebensmittelüberwachung.</div>

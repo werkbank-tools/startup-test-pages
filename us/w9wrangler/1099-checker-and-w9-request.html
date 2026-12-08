@@ -96,6 +96,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@werkbanktools">
 <meta name="twitter:image" content="https://werkbank-tools.github.io/startup-test-pages/assets/og/w9.png">
+<script src="/startup-test-pages/assets/wb-i18n.js"></script>
+<script src="/startup-test-pages/assets/wb-lang.js"></script>
 </head>
 <body><header class="top"><div class="wrap">
 <a class="brand" href="/startup-test-pages/us/w9wrangler/index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="12" rx="12" ry="7" fill="none" stroke="#E8B04A" stroke-width="3.5"/><path d="M9 17c-2 5 1 9 6 11" fill="none" stroke="#7FC8A9" stroke-width="3"/></svg><span>W9 Wrangler<br><span class="studio">A test by Werkbank</span></span></a>
@@ -129,8 +131,8 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <label>Contractor first name<input id="w_c" placeholder="Jordan"></label>
 <label>Reply by (date)<input id="w_by" type="date"></label>
 </div>
-<p><strong>Subject:</strong> <span id="w_subj"></span></p>
-<div class="tpl" id="w_body"></div>
+<p><strong>Subject:</strong> <span id="w_subj" data-wb-srclang="en" data-wb-nogloss="1"></span></p>
+<div class="tpl" id="w_body" data-wb-srclang="en"></div>
 <div class="btns"><button type="button" class="btn" id="copyBtn">Copy email</button></div>
 <p class="small" id="copyMsg" role="status"></p>
 </div>
