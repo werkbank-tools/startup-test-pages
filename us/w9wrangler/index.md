@@ -25,7 +25,7 @@ W9 Wrangler is a product test by Werkbank, a startup studio known for German pre
 
 ## Which plan would fit?
 
-Test prices; no purchase is possible on this site. Your pick is non-binding and only tells us what matters to you.
+Launch prices – not on sale yet, join the waitlist. Your pick is non-binding and only tells us what matters to you.
 
 ## What happens next
 

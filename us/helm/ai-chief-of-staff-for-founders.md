@@ -93,7 +93,7 @@ Replies are the lowest-risk place to begin. The free reply generator gives you a
 
 ## Where Helm fits
 
-Helm is a product test by Werkbank, a startup studio. We're planning it in three tiers: Tier 1 is the free tool above. Tier 2 (Mail) is meant to draft replies and sort your inbox. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tiers 2 and 3 are in development and not available yet. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged, and the prices shown are test prices.
+Helm is a product test by Werkbank, a startup studio. We're planning it in three tiers: Tier 1 is the free tool above. Tier 2 (Mail) is meant to draft replies and sort your inbox. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tiers 2 and 3 are in development and not available yet. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged, and the prices shown are launch prices.
 
 Join the Tier 3 waitlist
 

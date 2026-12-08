@@ -35,7 +35,7 @@ Jetzt nutzen
 
 ### Helm Desktop
 
-Testpreise. Ein Kauf ist auf dieser Seite noch nicht möglich, es wird nichts abgebucht.
+Startpreise. Ein Kauf ist auf dieser Seite noch nicht möglich, es wird nichts abgebucht.
 
 ### Helm Mail buchen
 

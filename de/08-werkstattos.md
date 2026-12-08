@@ -25,7 +25,7 @@ WerkstattOS ist ein Produkttest von Werkbank, einem Startup-Studio. Unser Maskot
 
 ## Welches Paket würde passen?
 
-Testpreise, kein Kauf möglich. Preise zzgl. gesetzlicher MwSt. Die Auswahl ist unverbindlich und hilft uns nur zu verstehen, was Ihnen wichtig ist.
+Startpreise – ein Kauf ist noch nicht möglich, tragen Sie sich in die Warteliste ein. Preise zzgl. gesetzlicher MwSt. Die Auswahl ist unverbindlich und hilft uns nur zu verstehen, was Ihnen wichtig ist.
 
 ## So geht es weiter
 
