@@ -25,7 +25,7 @@ Helm is a product test by Werkbank, a startup studio. We're building it with the
 
 ## Three tiers: start free, step up when you want help
 
-Tier 1 is live today. Tiers 2 and 3 are in development: join the waitlist for the one you would use. Nothing is charged and no payment details are collected. The prices are launch prices we'd like to check with you; no purchase is possible on this site.
+Tier 1 is live today. Tiers 2 and 3 are in development: join the waitlist for the one you would use. Nothing is charged and no payment details are collected. Waitlist only. Nothing is charged yet. Prices plus VAT.
 
 ### Free
 
@@ -59,7 +59,7 @@ An assistant that takes care of anything you want done on your computer, within 
 
 - Mac first. In development after Tier 2
 
-Launch prices, shown per month; not on sale yet, join the waitlist. This is a waitlist, not an offer to sell. If we launch a paid plan you'll see the final price and terms before you decide.
+Waitlist only. Nothing is charged yet. Prices are shown per month, plus VAT. This is a waitlist, not an offer to sell. If we launch a paid plan you'll see the final price and terms before you decide.
 
 ### Tier 3 in plain words: what the desktop agent would access, and what stays yours
 

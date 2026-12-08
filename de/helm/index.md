@@ -35,7 +35,7 @@ Jetzt nutzen
 
 ### Helm Desktop
 
-Startpreise. Ein Kauf ist auf dieser Seite noch nicht möglich, es wird nichts abgebucht.
+Nur Warteliste. Es wird noch nichts abgebucht. Ein Kauf ist auf dieser Seite noch nicht möglich.
 
 ### Helm Mail buchen
 

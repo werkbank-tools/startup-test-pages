@@ -93,7 +93,7 @@ Antworten sind der risikoärmste Einstieg. Der kostenlose Antwort-Generator lief
 
 ## Wo Helm hineinpasst
 
-Helm ist ein Produkttest von Werkbank, einem Startup-Studio. Wir planen drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Mail) soll Antworten entwerfen und Ihr Postfach sortieren. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 2 und 3 sind in Entwicklung und noch nicht verfügbar. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Preise sind Startpreise, und ein Kauf ist auf diesen Seiten nicht möglich.
+Helm ist ein Produkttest von Werkbank, einem Startup-Studio. Wir planen drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Mail) soll Antworten entwerfen und Ihr Postfach sortieren. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 2 und 3 sind in Entwicklung und noch nicht verfügbar. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Abos stehen auf der Warteliste, und ein Kauf ist auf diesen Seiten nicht möglich.
 
 Auf die Warteliste für Stufe 3
 
