@@ -196,5 +196,5 @@ window.werkbankTool={name:'nec_1099_check',description:'Check whether a US contr
 </div></footer>
 <script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script id="used-event">/* 'used' event: fires once when a visitor actually uses the tool (copy) */
-(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/copy|print|download|generate|check/i.test(t))return;sent=true;function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-w9wrangler',title:'used w9wrangler',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
+(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/copy|print|download|generate|check/i.test(t))return;sent=true;try{sessionStorage.setItem('wbLastTool','w9wrangler');}catch(x){}function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-w9wrangler',title:'used w9wrangler',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
 </body></html>

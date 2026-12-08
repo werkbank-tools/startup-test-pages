@@ -152,7 +152,7 @@ window.pickTier=function(name){document.querySelectorAll('[data-tier]').forEach(
   if(!document.getElementById('consent').checked){err.textContent=MSG.consent;return;}
   if(document.getElementById('hpField').value){return;}
   var q=new URLSearchParams(location.search); var tier=document.getElementById('tierField').value;
-  var rec={_subject:'Warteliste '+IDEA+(tier?' ['+tier+']':''),_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:tier,offer:document.getElementById('offerField').value,email:email,task:document.getElementById('task').value.trim().slice(0,200),consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA+(tier?' ['+tier+']':''),_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:tier,offer:document.getElementById('offerField').value,email:email,task:document.getElementById('task').value.trim().slice(0,200),consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:(document.referrer||'')+(function(){try{var t=sessionStorage.getItem('wbLastTool');return t?' [last-tool:'+t+']':'';}catch(x){return '';}})()};
   btn=document.getElementById('wlBtn'); label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)

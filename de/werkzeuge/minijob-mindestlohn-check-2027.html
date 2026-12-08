@@ -188,4 +188,6 @@ window.werkbankTool={name:'minijob_mindestlohn_check',description:'Check a Germa
 </script>
 <script src="/startup-test-pages/assets/webmcp_snippet.js" defer></script>
 <script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="used-event">/* 'used' event: fires once when a visitor actually uses the tool (example, add, copy, print, download) */
+(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;if(b.hasAttribute('data-set-lang'))return;var t=(b.innerText||'')+' '+(b.id||'')+(b.hasAttribute('data-ex')?' example':'');if(!/copy|print|download|csv|example|beispiel|add|generate|check/i.test(t))return;sent=true;try{sessionStorage.setItem('wbLastTool','minijob');}catch(x){}function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-minijob',title:'used minijob',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
 </body></html>

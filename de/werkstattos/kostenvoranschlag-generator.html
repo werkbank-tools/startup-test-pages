@@ -345,7 +345,7 @@ $('kvaWl').addEventListener('submit',function(e){
   if(!$('kvaConsent').checked){err.textContent='Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben dürfen.';return;}
   if($('kvaHp').value){return;}
   var q=new URLSearchParams(location.search);
-  var rec={_subject:'Warteliste '+IDEA,_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:$('kvaTier').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA,_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:$('kvaTier').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:(document.referrer||'')+(function(){try{var t=sessionStorage.getItem('wbLastTool');return t?' [last-tool:'+t+']':'';}catch(x){return '';}})()};
   var btn=$('kvaWlBtn'); var label=btn.textContent; btn.disabled=true; btn.textContent='Wird gesendet …';
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)
@@ -360,6 +360,6 @@ $('kvaWl').addEventListener('submit',function(e){
 </div></footer>
 <script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script id="used-event">/* 'used' event: fires once when a visitor actually uses the tool (print, copy, download, share, generate) */
-(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/drucken|pdf|kopier|copy|herunterlad|download|whatsapp|teilen|erstell|generier|etikett|pr\u00fcf|check|vorlage/i.test(t))return;sent=true;function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-werkstattos',title:'used werkstattos',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
+(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/drucken|pdf|kopier|copy|herunterlad|download|whatsapp|teilen|erstell|generier|etikett|pr\u00fcf|check|vorlage/i.test(t))return;sent=true;try{sessionStorage.setItem('wbLastTool','werkstattos');}catch(x){}function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-werkstattos',title:'used werkstattos',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
 <script src="/startup-test-pages/assets/webmcp_snippet.js" defer></script>
 </body></html>
