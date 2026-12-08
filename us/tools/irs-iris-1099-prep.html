@@ -155,7 +155,7 @@ function copyText(txt,btn){var done=function(){var o=btn.innerHTML;btn.textConte
 var rows=[blank()];
 function blank(){return {name:'',tintype:'SSN',tin:'',street:'',city:'',state:'',zip:'',corp:false,legal:false,nec:'',nec1b:'',nec1d:'',nec4:'',m1:'',m2:'',m3:'',m6:'',m10:'',m4:''};}
 function num(v){var n=parseFloat(String(v||'').replace(/[$,\s]/g,''));return isFinite(n)?n:0;}
-function usd(n){return n.toLocaleString('en-US',{style:'currency',currency:'USD'});}
+function usd(n){return WBLang.resultLang()==='de'?n.toLocaleString('de-DE',{style:'currency',currency:'USD'}):n.toLocaleString('en-US',{style:'currency',currency:'USD'});}
 function rowForm(i){var r=rows[i];
  var inp=function(k,en,de,ph,mode){return '<label>'+esc(T(en,de))+'<input data-i="'+i+'" data-k="'+k+'" value="'+esc(r[k])+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+(mode?' inputmode="'+mode+'"':'')+'></label>';};
  return '<div class="card"><h3>'+esc(T('Payee ','Empfänger '))+(i+1)+(rows.length>1?' <button type="button" class="btn ghost sm" data-del="'+i+'">'+esc(T('Remove','Entfernen'))+'</button>':'')+'</h3><div class="row2">'+
@@ -169,7 +169,7 @@ function draw(){$('rows').innerHTML=rows.map(function(_,i){return rowForm(i);}).
 function evalRow(r){var o={nec:false,misc:false,why:[],warn:[]};var nec=num(r.nec),corp=r.corp;
  if(num(r.nec4)>0){o.nec=true;o.why.push(RL('backup withholding in NEC box 4: file regardless of amount','Backup Withholding in NEC Box 4: Pflicht unabhängig vom Betrag'));}
  if(nec>=2000){ if(corp&&!r.legal)o.warn.push(RL('Box 1a payments to corporations are generally not reportable, except attorney fees.','Zahlungen in Box 1a an Corporations sind grundsätzlich nicht meldepflichtig, außer Anwaltshonorare.')); else {o.nec=true;o.why.push(RL('box 1a ','Box 1a ')+usd(nec)+' ≥ '+usd(2000));}}
- else if(nec>0&&!o.nec)o.why.push(RL('box 1a '+usd(nec)+' is under the $2,000.00 threshold for 2026 payments','Box 1a '+usd(nec)+' liegt unter der Schwelle von $2,000.00 für Zahlungen 2026'));
+ else if(nec>0&&!o.nec)o.why.push(RL('box 1a '+usd(nec)+' is under the $2,000.00 threshold for 2026 payments','Box 1a '+usd(nec)+' liegt unter der Schwelle von 2.000,00 $ für Zahlungen 2026'));
  if(num(r.nec1b)+num(r.nec1d)>nec&&nec>0)o.warn.push(RL('Boxes 1b and 1d are parts of 1a and cannot be larger than 1a.','Boxen 1b und 1d sind Teile von 1a und können nicht größer als 1a sein.'));
  var m=function(k,th,lab,corpOk){lab=RL(lab,lab.replace('box','Box'));var v=num(r[k]);if(v<=0)return;if(corp&&!corpOk){o.warn.push(RL(lab+': payments to corporations are generally not reportable.',lab+': Zahlungen an Corporations sind grundsätzlich nicht meldepflichtig.'));return;}if(v>=th){o.misc=true;o.why.push(RL(lab+' '+usd(v)+' ≥ '+usd(th),lab+' '+usd(v)+' ≥ '+usd(th)));}else o.why.push(RL(lab+' '+usd(v)+' under '+usd(th),lab+' '+usd(v)+' unter '+usd(th)));};
  m('m1',2000,'MISC box 1',false);m('m2',10,'MISC box 2',false);m('m3',2000,'MISC box 3',false);m('m6',2000,'MISC box 6',true);m('m10',600,'MISC box 10',true);
