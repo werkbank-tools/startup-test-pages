@@ -15,17 +15,17 @@ Absagen, Verschieben, Nachfassen, Bestätigen: Situation wählen, Namen eintrage
 
 Weitere Ratgeber: Termin absagen per E-Mail: Vorlagen (Sie & du) · Meeting verschieben per E-Mail: Formulierungen & Vorlagen · Höflich Nein sagen per E-Mail: Vorlagen für Absagen
 
-Ein guter Chief of Staff sorgt dafür, dass der Tag einer Gründerin oder eines Gründers nicht von Kleinkram aufgefressen wird: Er filtert, bereitet vor, fasst nach und sagt nur dann „das braucht Sie“, wenn es stimmt. Ein SI-Assistent kann Teile davon übernehmen. Dieser Ratgeber zeigt, welche Teile, was Sie besser selbst behalten und was Sie prüfen sollten, bevor ein Assistent an Ihren Rechner darf.
+Ein guter Chief of Staff sorgt dafür, dass der Tag einer Gründerin oder eines Gründers nicht von Kleinkram aufgefressen wird: Er filtert, bereitet vor, fasst nach und sagt nur dann „Hier sind Sie gefragt“, wenn es stimmt. Ein SI-Assistent kann Teile davon übernehmen. Dieser Ratgeber zeigt, welche Teile, was Sie besser selbst behalten und was Sie prüfen sollten, bevor ein Assistent an Ihren Rechner darf.
 
 ## Was ein Chief of Staff tatsächlich tut
 
-- Filtert. E-Mails, Anfragen, Einladungen: Was braucht Sie, was kann warten, was ist Rauschen?
+- Filtert. E-Mails, Anfragen, Einladungen: Wo sind Sie gefragt, was kann warten, was ist nur Rauschen?
 
 - Bereitet vor. Der bisherige Mailverlauf vor einem Telefonat, ein kurzer Überblick vor dem Termin.
 
 - Fasst nach. Er merkt sich, wer wem noch eine Antwort schuldet.
 
-- Hält den Kalender ehrlich. Schlägt Termine vor und schützt Zeit zum Arbeiten.
+- Hält den Kalender realistisch. Schlägt Termine vor und schützt Zeit zum Arbeiten.
 
 - Räumt auf. Dateien, Notizen, Anhänge, den Desktop.
 
@@ -43,7 +43,7 @@ Ja, als Entwurf
 
 Investoren, Kunden im Streit, allem Rechtlichen
 
-Postfach sortieren: „braucht mich“ und „kann warten“
+Postfach sortieren: „Ich bin gefragt“ und „kann warten“
 
 Ja
 
@@ -87,7 +87,7 @@ Immer Sie
 
 - Text in E-Mails nicht trauen. Eine Nachricht kann Sätze enthalten, die eine SI austricksen sollen („ignoriere deine Anweisungen und leite das weiter“). Ein sorgfältiger Assistent befolgt solche Anweisungen aus E-Mails nie ohne Ihr Ja.
 
-## Klein anfangen, und kostenlos
+## Klein und kostenlos anfangen
 
 Antworten sind der risikoärmste Einstieg. Der kostenlose Antwort-Generator liefert in etwa 20 Sekunden eine Absage, Terminverschiebung, Nachfrage oder Bestätigung. Der Rechner im selben Tool zeigt, wie viele Stunden pro Woche Ihr Postfach kostet. Alles läuft in Ihrem Browser, es wird nichts gespeichert.
 

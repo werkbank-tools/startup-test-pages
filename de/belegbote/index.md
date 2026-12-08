@@ -29,7 +29,7 @@ Testpreise, kein Kauf möglich. Preise zzgl. gesetzlicher MwSt. Die Auswahl ist 
 
 ## So geht es weiter
 
-- Warteliste: E-Mail eintragen und bestätigen, Paket unverbindlich wählen.
+- Warteliste: E-Mail eintragen, Paket unverbindlich wählen.
 
 - Kurzes Gespräch: Wir fragen, wie Belege heute zu Ihrem Steuerbüro kommen.
 

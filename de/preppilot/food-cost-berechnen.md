@@ -31,7 +31,7 @@ Eine Quote, die für alle passt, gibt es nicht. Leiten Sie Ihren Zielwert aus Ih
 
 ## Häufige Fehler
 
-- Schwund und Abschnitte vergessen (Putzverlust beim Gemüse, Garverlust beim Fleisch).
+- Schwund und Verschnitt vergessen (Putzverlust beim Gemüse, Garverlust beim Fleisch).
 
 - Verpackung nicht mitrechnen.
 

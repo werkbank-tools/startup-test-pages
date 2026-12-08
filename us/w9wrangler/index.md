@@ -29,7 +29,7 @@ Test prices; no purchase is possible on this site. Your pick is non-binding and 
 
 ## What happens next
 
-- Waitlist: add your email and confirm it, pick a plan (non-binding).
+- Waitlist: add your email, pick a plan (non-binding).
 
 - Short call: we ask how you collect W-9s today.
 

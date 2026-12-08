@@ -15,7 +15,7 @@ Job-Vorlagen, Summe mit USt. oder nach § 19 UStG, als PDF oder direkt in WhatsA
 
 Weitere Ratgeber: Fahrzeugannahme in der Werkstatt: Checkliste zum Ausdrucken · Reparaturfreigabe per WhatsApp: Vorlage & Regeln · Werkstattsoftware für freie Werkstätten: 10 Fragen
 
-Ein sauberer Kostenvoranschlag (KVA) spart der Werkstatt Rückfragen, Diskussionen bei der Abholung und unbezahlte Mehrarbeit. Hier steht, was hinein gehört und welche Punkte Sie vorher klären sollten.
+Ein sauberer Kostenvoranschlag (KVA) spart der Werkstatt Rückfragen, Diskussionen bei der Abholung und unbezahlte Mehrarbeit. Hier steht, was hineingehört und welche Punkte Sie vorher klären sollten.
 
 ## Diese Angaben gehören in jeden Kfz-Kostenvoranschlag
 

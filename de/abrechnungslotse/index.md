@@ -29,7 +29,7 @@ Testpreise, kein Kauf möglich. Preise zzgl. gesetzlicher MwSt. Die Auswahl ist 
 
 ## So geht es weiter
 
-- Warteliste: E-Mail eintragen und bestätigen, Modell unverbindlich wählen.
+- Warteliste: E-Mail eintragen, Modell unverbindlich wählen.
 
 - Kurzes Gespräch: Wir fragen, welche Kürzungen bei Ihnen am häufigsten sind (ohne Patientendaten).
 

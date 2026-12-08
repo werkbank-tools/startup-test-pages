@@ -35,7 +35,7 @@ Eine Absage ist unangenehm, eine schlechte Absage kostet Vertrauen. Mit diesen B
 
 - Im Kalender ebenfalls absagen, damit der Slot für alle frei wird.
 
-- Zwei konkrete Alternativen sind besser als „Wann passt es dir?“.
+- Zwei konkrete Alternativen sind besser als „Wann passt es Ihnen?“.
 
 Absage mit eigenen Namen und Terminen im Generator erstellen
 
