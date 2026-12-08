@@ -86,5 +86,5 @@ Hosted (streamable HTTP, no key, no account): https://werkbank-mcp-remote.ksyste
 
 All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (latest version on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp. Run it with `npx -y @ksystemnotifications/werkbank-mcp`.
 
-Tools (17): helm_reply, eigenbeleg_build, missing_receipts_checklist, erechnung_2027_check, bewirtungsbeleg_build, nec_1099_check, nec_1099_batch_check, w9_request_email, food_cost_calc, allergen_label_text, kfz_kva_build, kleinunternehmer_check, goae_kuerzung_check, goae_faktor_rechner, bot_handoff_pack, bot_gate_check, beacon_preflight.
+Tools (21): helm_reply, eigenbeleg_build, missing_receipts_checklist, erechnung_2027_check, bewirtungsbeleg_build, nec_1099_check, nec_1099_batch_check, w9_request_email, food_cost_calc, allergen_label_text, kfz_kva_build, kleinunternehmer_check, goae_kuerzung_check, goae_faktor_rechner, bot_handoff_pack, bot_gate_check, beacon_preflight, minijob_mindestlohn_check, kassen_146a_meldung, epa_praxis_checkliste, irs_iris_1099_prep.
 Note: helm_reply is the Helm reply generator (same as the Helm free tool above); its old name inboxchef_reply still works.
