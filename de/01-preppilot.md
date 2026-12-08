@@ -53,6 +53,3 @@ Nichts. Das Paket zeigt uns nur, was zu Ihrem Betrieb passen würde.
 
 Wir schreiben Ihnen einmal, wenn es losgeht. Danach nur Nachrichten zu PrepPilot, Abmeldung jederzeit.
 
-**Was bedeutet der Gründerpreis?**
-
-Die ersten 100 zahlenden Kunden bekommen nach dem Start 25 % Rabatt auf die ersten 12 Monate ihres Abos, danach gilt der reguläre Preis. Der reguläre Testpreis steht immer daneben. Die Warteliste ist unverbindlich, es wird nichts abgebucht, ein Kauf ist auf diesen Seiten nicht möglich, und Sie sehen den endgültigen Preis und die Bedingungen vor dem Start.

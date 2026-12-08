@@ -53,6 +53,3 @@ Taxpayer ID numbers will never travel by plain email. We'll publish exactly how 
 
 Nothing. We'll email you once when it opens, then only W9 Wrangler news.
 
-**What is the founding price?**
-
-The first 100 paying customers get 25% off the first 12 months of their subscription, then the regular price applies. The regular test price is always shown next to it. The waitlist is non-binding, nothing is charged, no purchase is possible on this site, and you'll see the final price and terms before launch.

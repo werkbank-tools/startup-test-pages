@@ -53,6 +53,3 @@ Ziel ist ein Export, den Steuerbüros mit DATEV weiterverarbeiten können. Eine 
 
 Nichts. Wir schreiben Ihnen einmal, wenn es losgeht, danach nur Nachrichten zu BelegBote.
 
-**Was bedeutet der Gründerpreis?**
-
-Die ersten 100 zahlenden Kunden bekommen nach dem Start 25 % Rabatt auf die ersten 12 Monate ihres Abos, danach gilt der reguläre Preis. Der reguläre Testpreis steht immer daneben. Die Warteliste ist unverbindlich, es wird nichts abgebucht, ein Kauf ist auf diesen Seiten nicht möglich, und Sie sehen den endgültigen Preis und die Bedingungen vor dem Start.
