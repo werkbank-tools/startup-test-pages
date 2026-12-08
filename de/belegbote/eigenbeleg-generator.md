@@ -11,8 +11,6 @@ Angaben eintragen, als PDF speichern oder drucken, unterschreiben, fertig. Der G
 
 Replacement receipt (Eigenbeleg) in one minute. Fill in the details, save as PDF or print, sign, done. It asks for every detail a German replacement receipt needs. Not tax advice.
 
-Wie dieses Tool entstanden ist: Werkstatt-Journal →
-
 Kurz erklärt: Ein vollständiger Eigenbeleg enthält Aussteller, Datum der Ausgabe, Bruttobetrag, Zahlungsempfänger, Zahlungsart, betrieblichen Zweck, Grund für den Ersatzbeleg sowie Datum und Unterschrift. Beispiel: Muster GmbH · 04.12.2026 · 12,50 € brutto · Parkhaus Zentrum (Bar) · Parkgebühr beim Kundentermin · Grund: Kein Beleg erhältlich (Parkautomat) · unterschrieben. Hinweis: Ausnahme, in der Regel kein Vorsteuerabzug, keine Steuerberatung. Zuletzt geprüft: 06.12.2026.
 
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.
