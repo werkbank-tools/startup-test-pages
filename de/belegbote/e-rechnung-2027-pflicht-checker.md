@@ -27,6 +27,10 @@ BelegBote soll Belege und Rechnungen später automatisch einsammeln und prüfen.
 
 Unternehmen mit mehr als 800.000 € Vorjahresumsatz müssen ab 01.01.2027 B2B-Rechnungen als E-Rechnung (XRechnung oder ZUGFeRD nach EN 16931) senden. Alle anderen inländischen B2B-Unternehmen ab 01.01.2028.
 
+**Bis wann darf ich für Leistungen aus 2026 noch Papier oder PDF schicken?**
+
+Laut BMF bis 30.06.2027. Das haben Bund und Länder abgestimmt; das Gesetz selbst nennt den 31.12.2026.
+
 **Muss ich schon jetzt etwas tun?**
 
 Ja: Seit 01.01.2025 müssen alle inländischen Unternehmen E-Rechnungen empfangen können. Ein E-Mail-Postfach reicht dafür in der Regel aus.
@@ -38,6 +42,17 @@ Nein. Ein reines PDF gilt als sonstige Rechnung. ZUGFeRD ist ein PDF mit eingebe
 **Werden meine Angaben gespeichert?**
 
 Nein. Die Prüfung läuft komplett in Ihrem Browser.
+
+## Ergebnis: Übergangsregel für Umsätze 2025 und 2026
+
+Bei mehr als 800.000 € Vorjahresumsatz gilt die E-Rechnungspflicht für Umsätze ab 01.01.2027. Für Umsätze aus 2025 und 2026 dürfen Sie laut BMF noch bis 30.06.2027 eine sonstige Rechnung (Papier immer, PDF mit Zustimmung des Empfängers) ausstellen und übermitteln. Bei höchstens 800.000 € Vorjahresumsatz dürfen Sie für Umsätze aus 2027 noch bis 31.12.2027 Papier oder PDF (mit Zustimmung) schicken.
+
+## Quellen
+
+- [§ 27 Abs. 38 UStG – Übergangsregelungen zur E-Rechnung (gesetze-im-internet.de)](https://www.gesetze-im-internet.de/ustg_1980/__27.html)
+- [BMF: Fragen und Antworten zur E-Rechnung (u. a. Übergangsregeln, 30.06.2027)](https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html)
+- [DStV: E-Rechnung – Mehr Klarheit durch das BMF (BMF-Schreiben vom 03.12.2026)](https://www.dstv.de/artikel-pool/tb-001-27-hs-e-rechnung-bmf-schafft-klarheit)
+- [Ratgeber: E-Rechnung-Pflicht 2027](https://werkbank-tools.github.io/startup-test-pages/de/belegbote/e-rechnung-pflicht-2027.html)
 
 ## Mehr kostenlose Werkzeuge
 

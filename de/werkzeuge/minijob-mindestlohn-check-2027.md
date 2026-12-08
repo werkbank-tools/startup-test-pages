@@ -29,6 +29,10 @@ At the minimum wage of €14.60, about 43 hours a month (€633 ÷ €14.60 = 43
 
 Only if the overrun is unforeseeable and happens in no more than 2 calendar months within 12 months, and pay stays at or below twice the limit (€1,266 in 2027), § 8 (1b) SGB IV.
 
+**What changes for employers’ contributions in 2027?**
+
+The flat-rate health insurance contribution (Pauschalbeitrag zur Krankenversicherung) for commercial Minijobs rises from 13 % to 17.5 % on Jan 1, 2027. For Minijobs in private households it stays at 5 %. Further changes are still in the legislative process and, as of Dec 8, 2026, not decided (Minijob-Zentrale, Nov 25, 2026).
+
 ## Official sources (checked Dec 8, 2026)
 
 - [MiLoV5 § 1 – Mindestlohn 13,90 € ab 01.01.2026, 14,60 € ab 01.01.2027 (gesetze-im-internet.de, BMJ)](https://www.gesetze-im-internet.de/milov5/BJNR10C0A0025.html)
@@ -37,6 +41,7 @@ Only if the overrun is unforeseeable and happens in no more than 2 calendar mont
 - [Minijob-Zentrale (Magazin): Minijob 2027 – Verdienstgrenze 633 €, Jahresgrenze 7.596 €, max. 1.266 € in Ausnahmemonaten](https://magazin.minijob-zentrale.de/minijob-grenze-2027/)
 - [§ 20 Abs. 2 SGB IV – Übergangsbereich bis 2.000 € im Monat](https://www.gesetze-im-internet.de/sgb_4/__20.html)
 - [§ 22 MiLoG – persönlicher Anwendungsbereich und Ausnahmen](https://www.gesetze-im-internet.de/milog/__22.html)
+- [Minijob-Zentrale (Magazin), 25.11.2026: Minijob 2027 – Neuer Pauschalbeitrag zur Krankenversicherung (17,5 % ab 01.01.2027)](https://magazin.minijob-zentrale.de/minijob-pauschalbeitrag-zur-krankenversicherung-2027/)
 
 General information on German Minijob rules, not legal or tax advice. Special cases (several jobs at once, short-term employment, household Minijobs, one-off payments) need a check with the Minijob-Zentrale or your tax advisor.
 
@@ -69,6 +74,10 @@ Beim Mindestlohn von 14,60 € rund 43 Stunden im Monat (633 € ÷ 14,60 € = 
 **Darf man im Minijob mal mehr verdienen?**
 
 Nur bei unvorhersehbarem Überschreiten in höchstens 2 Kalendermonaten innerhalb von 12 Monaten und bis zum Doppelten der Grenze (2027: 1.266 €), § 8 Abs. 1b SGB IV.
+
+**Was ändert sich 2027 bei den Abgaben für Arbeitgeber?**
+
+Der Pauschalbeitrag zur Krankenversicherung für gewerbliche Minijobs steigt zum 1. Januar 2027 von 13 % auf 17,5 %. Für Minijobs im Privathaushalt bleibt er bei 5 %. Weitere Änderungen sind noch im Gesetzgebungsverfahren und Stand 08.12.2026 nicht beschlossen (Minijob-Zentrale, 25.11.2026).
 
 Allgemeine Information zu Minijob-Regeln, keine Rechts- oder Steuerberatung. Sonderfälle (mehrere Jobs, kurzfristige Beschäftigung, Minijob im Privathaushalt, Einmalzahlungen) bitte mit der Minijob-Zentrale oder Ihrer Steuerberatung klären.
 
