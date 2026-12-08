@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Confirm your signup</title>
-<meta name="description" content="Confirm your signup">
+<title>You're on the list | Werkbank</title>
+<meta name="description" content="You're on the list | Werkbank">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/us/confirm.html">
 <meta name="theme-color" content="#0B1533">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_US">
-<meta property="og:title" content="Confirm your signup"><meta property="og:description" content="Confirm your signup"><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/us/confirm.html">
+<meta property="og:title" content="You're on the list | Werkbank"><meta property="og:description" content="You're on the list | Werkbank"><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/us/confirm.html">
 <meta property="og:site_name" content="Werkbank">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='16' cy='16' r='13' fill='none' stroke='%23C9A227' stroke-width='3'/><path d='M16 6l4 10-4 10-4-10z' fill='%23E8C66A'/></svg>">
@@ -88,14 +88,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 }
 </style>
 </head>
-<body><main class="wrap" style="padding-top:36px"><h1>Confirm your signup</h1>
-<p>Please confirm you'd like to get emails about our product. We won't write to you unless you confirm.</p>
-<form id="cf" data-wait="Sending…" data-errmail="Please enter a valid email address." data-errnet="Sending did not work. Please try again in a few minutes or email us directly."><label for="email">Email address</label><input id="email" type="email" autocomplete="email"><p class="err" id="err"></p><button class="btn" type="submit">Yes, confirm</button></form>
-<div class="ok" id="ok"><strong>Thanks, you're confirmed.</strong> We'll be in touch at launch. Reply to any email to unsubscribe.</div>
-<script>
-(function(){var q=new URLSearchParams(location.search);var e=document.getElementById('email');e.value=q.get('e')||'';
-document.getElementById('cf').addEventListener('submit',function(ev){ev.preventDefault();var err=document.getElementById('err');err.textContent='';
-var email=e.value.trim(); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.textContent=document.getElementById('cf').dataset.errmail;return;}
-var rec={_subject:'Warteliste '+(q.get('b')||'?')+' BESTÄTIGT (Double-Opt-in)',_template:'table',idea:q.get('b')||'',status:'double-opt-in-confirmed',email:email,ts:new Date().toISOString(),page:location.pathname};
-var btn=document.querySelector('#cf button[type=submit]'); var label=btn?btn.textContent:''; if(btn){btn.disabled=true; btn.textContent=document.getElementById('cf').dataset.wait||'…';} fetch("https://werkbank-forms.ksystemnotifications.workers.dev/submit",{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(rec),referrerPolicy:'origin',credentials:'omit'}).then(function(r){return r.json().catch(function(){return {};});}).then(function(j){if(j&&(j.success===true||j.success==='true')){document.getElementById('cf').style.display='none';document.getElementById('ok').style.display='block';}else{if(btn){btn.disabled=false;btn.textContent=label;}err.textContent=document.getElementById('cf').dataset.errnet;}}).catch(function(){if(btn){btn.disabled=false;btn.textContent=label;}err.textContent=document.getElementById('cf').dataset.errnet;});});})();
-</script></main><footer><div class="wrap"><div class="row"><a href="/startup-test-pages/us/legal.html">Legal</a><a href="/startup-test-pages/us/privacy-waitlist.html">Privacy</a></div></div></footer><script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+<body><main class="wrap" style="padding-top:36px"><h1>You're on the list</h1>
+<p>You're on the list. We'll email you once when it opens. There is no confirmation step.</p>
+<p>Nothing else, unsubscribe anytime by replying to any email from us or writing to ksystemnotifications@gmail.com.</p>
+</main><footer><div class="wrap"><div class="row"><a href="/startup-test-pages/us/legal.html">Legal</a><a href="/startup-test-pages/us/privacy-waitlist.html">Privacy</a></div></div></footer><script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

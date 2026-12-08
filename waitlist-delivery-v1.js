@@ -25,7 +25,7 @@
     if (!error) return;
     const en = document.documentElement.lang.toLowerCase().startsWith("en");
     const lines = [
-      en ? "Please send me the email confirmation for this waitlist." : "Bitte senden Sie mir die Bestätigungs-E-Mail für diese Warteliste.",
+      en ? "Please add me to this waitlist." : "Bitte tragen Sie mich in diese Warteliste ein.",
       (en ? "Product: " : "Produkt: ") + record.idea,
       "E-Mail: " + record.email
     ];

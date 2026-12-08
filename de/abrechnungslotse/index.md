@@ -51,7 +51,7 @@ Nein. Es soll Praxen und Abrechnungsstellen helfen, Kürzungen zu vermeiden, nic
 
 **Was kostet die Warteliste?**
 
-Nichts. Sie bekommen zuerst eine Bestätigungs-E-Mail, danach nur Nachrichten zu AbrechnungsLotse.
+Nichts. Wir schreiben Ihnen einmal, wenn es losgeht, danach nur Nachrichten zu AbrechnungsLotse.
 
 **Was bedeutet der Gründerpreis?**
 

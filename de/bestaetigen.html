@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anmeldung bestätigen</title>
-<meta name="description" content="Anmeldung bestätigen">
+<title>Sie stehen auf der Liste | Werkbank</title>
+<meta name="description" content="Sie stehen auf der Liste | Werkbank">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/de/bestaetigen.html">
 <meta name="theme-color" content="#0B1533">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
-<meta property="og:title" content="Anmeldung bestätigen"><meta property="og:description" content="Anmeldung bestätigen"><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/bestaetigen.html">
+<meta property="og:title" content="Sie stehen auf der Liste | Werkbank"><meta property="og:description" content="Sie stehen auf der Liste | Werkbank"><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/bestaetigen.html">
 <meta property="og:site_name" content="Werkbank">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='16' cy='16' r='13' fill='none' stroke='%23C9A227' stroke-width='3'/><path d='M16 6l4 10-4 10-4-10z' fill='%23E8C66A'/></svg>">
@@ -88,14 +88,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 }
 </style>
 </head>
-<body><main class="wrap" style="padding-top:36px"><h1>Anmeldung bestätigen</h1>
-<p>Bitte bestätigen Sie, dass Sie Informationen zu unserem Produkt per E-Mail erhalten möchten. Ohne Bestätigung schreiben wir Ihnen nicht.</p>
-<form id="cf" data-wait="Wird gesendet …" data-errmail="Bitte eine gültige E-Mail-Adresse eingeben." data-errnet="Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt eine E-Mail."><label for="email">E-Mail-Adresse</label><input id="email" type="email" autocomplete="email"><p class="err" id="err"></p><button class="btn" type="submit">Ja, Anmeldung bestätigen</button></form>
-<div class="ok" id="ok"><strong>Danke, bestätigt.</strong> Wir melden uns zum Start. Abmeldung jederzeit per Antwort auf unsere E-Mails.</div>
-<script>
-(function(){var q=new URLSearchParams(location.search);var e=document.getElementById('email');e.value=q.get('e')||'';
-document.getElementById('cf').addEventListener('submit',function(ev){ev.preventDefault();var err=document.getElementById('err');err.textContent='';
-var email=e.value.trim(); if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.textContent=document.getElementById('cf').dataset.errmail;return;}
-var rec={_subject:'Warteliste '+(q.get('b')||'?')+' BESTÄTIGT (Double-Opt-in)',_template:'table',idea:q.get('b')||'',status:'double-opt-in-confirmed',email:email,ts:new Date().toISOString(),page:location.pathname};
-var btn=document.querySelector('#cf button[type=submit]'); var label=btn?btn.textContent:''; if(btn){btn.disabled=true; btn.textContent=document.getElementById('cf').dataset.wait||'…';} fetch("https://werkbank-forms.ksystemnotifications.workers.dev/submit",{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(rec),referrerPolicy:'origin',credentials:'omit'}).then(function(r){return r.json().catch(function(){return {};});}).then(function(j){if(j&&(j.success===true||j.success==='true')){document.getElementById('cf').style.display='none';document.getElementById('ok').style.display='block';}else{if(btn){btn.disabled=false;btn.textContent=label;}err.textContent=document.getElementById('cf').dataset.errnet;}}).catch(function(){if(btn){btn.disabled=false;btn.textContent=label;}err.textContent=document.getElementById('cf').dataset.errnet;});});})();
-</script></main><footer><div class="wrap"><div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a></div></div></footer><script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+<body><main class="wrap" style="padding-top:36px"><h1>Sie stehen auf der Liste</h1>
+<p>Sie stehen auf der Liste. Wir schreiben Ihnen einmal, wenn es losgeht. Es gibt keinen Bestätigungsschritt.</p>
+<p>Sonst nichts. Sie können sich jederzeit abmelden, per Antwort auf unsere E-Mails oder an ksystemnotifications@gmail.com.</p>
+</main><footer><div class="wrap"><div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a></div></div></footer><script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

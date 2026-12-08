@@ -51,7 +51,7 @@ Nichts. Das Paket zeigt uns nur, was zu Ihrem Betrieb passen würde.
 
 **Was passiert mit meiner E-Mail?**
 
-Sie bekommen zuerst eine Bestätigungs-E-Mail. Danach nur Nachrichten zu PrepPilot, Abmeldung jederzeit.
+Wir schreiben Ihnen einmal, wenn es losgeht. Danach nur Nachrichten zu PrepPilot, Abmeldung jederzeit.
 
 **Was bedeutet der Gründerpreis?**
 

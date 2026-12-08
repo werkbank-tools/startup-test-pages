@@ -51,7 +51,7 @@ Nichts. Das Paket zeigt uns nur, welche Ausstattung zu Ihrer Werkstatt passen w�
 
 **Was passiert mit meiner E-Mail?**
 
-Sie bekommen zuerst eine Bestätigungs-E-Mail. Danach nur Nachrichten zu WerkstattOS, Abmeldung jederzeit. Details im Datenschutz.
+Wir schreiben Ihnen einmal, wenn es losgeht. Danach nur Nachrichten zu WerkstattOS, Abmeldung jederzeit. Details im Datenschutz.
 
 **Was bedeutet der Gründerpreis?**
 

@@ -51,7 +51,7 @@ Ziel ist ein Export, den Steuerbüros mit DATEV weiterverarbeiten können. Eine 
 
 **Was kostet die Warteliste?**
 
-Nichts. Sie bekommen zuerst eine Bestätigungs-E-Mail, danach nur Nachrichten zu BelegBote.
+Nichts. Wir schreiben Ihnen einmal, wenn es losgeht, danach nur Nachrichten zu BelegBote.
 
 **Was bedeutet der Gründerpreis?**
 
