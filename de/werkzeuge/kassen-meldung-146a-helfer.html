@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de" data-default-lang="de" data-title-en="§ 146a AO cash register (TSE) notification helper for ELSTER | Werkbank" data-title-de="Kassen-Meldung nach § 146a AO: Helfer fürs ELSTER-Formular | Werkbank">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kassen-Meldung nach § 146a AO: Helfer fürs ELSTER-Formular | Werkbank</title>
+<meta name="description" content="Kostenloser Helfer für die Mitteilungspflicht nach § 146a Abs. 4 AO: Fristen, Prüfung der TSE-Angaben und eine ausgefüllte Übersicht zum Übertragen ins ELSTER-Formular.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html">
+<link rel="alternate" hreflang="en" href="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html?lang=en">
+<link rel="alternate" hreflang="de" href="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html?lang=de">
+<link rel="alternate" hreflang="x-default" href="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html">
+<link rel="alternate" type="text/markdown" href="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.md">
+<meta name="theme-color" content="#121417">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Werkbank Tools">
+<meta property="og:title" content="Kassen-Meldung nach § 146a AO: Helfer fürs ELSTER-Formular | Werkbank"><meta property="og:description" content="Kostenloser Helfer für die Mitteilungspflicht nach § 146a Abs. 4 AO: Fristen, Prüfung der TSE-Angaben und eine ausgefüllte Übersicht zum Übertragen ins ELSTER-Formular."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html">
+<meta property="og:image" content="https://werkbank-tools.github.io/startup-test-pages/assets/og/hub.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@werkbanktools">
+<link rel="icon" href="/favicon.ico">
+<script>window.WB_LANG_CFG={resultLang:'ui'};</script>
+<script src="/startup-test-pages/assets/wb-lang.js"></script>
+<style>
+:root{--orange:#F28C28;--orange-hi:#ff9f40;--black:#121417;--graphit:#1B1F25;--graphit-2:#222730;--stahl:#333A44;--zink:#A9B1BC;--kreide:#EEF0F3;--rost:#16120D;--green:#4DB87A;--red:#FF8A8D}
+*{box-sizing:border-box}
+html{background:var(--black)}
+body{margin:0;background:var(--black);color:var(--kreide);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--orange)}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;z-index:50;background:#121417;border-bottom:2px solid var(--stahl)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--kreide);font-weight:900;font-size:16px;letter-spacing:.06em;flex-wrap:wrap}
+.brand .stripe{width:6px;height:22px;border-radius:2px;background:var(--orange)}
+.brand .slogan{font-size:12px;font-weight:700;color:var(--orange);letter-spacing:.02em}
+nav.top{display:flex;flex-wrap:wrap;align-items:center;gap:14px;font-size:13.5px;font-weight:600}
+nav.top a{color:var(--zink);text-decoration:none}
+nav.top a:hover{color:var(--kreide)}
+.lang-switch{display:inline-flex;background:var(--black);border:2px solid var(--stahl);border-radius:6px;overflow:hidden}
+.lang-btn{background:transparent;color:var(--zink);border:none;padding:6px 12px;font-size:12px;font-weight:800;cursor:pointer;min-height:32px}
+.lang-btn.active{background:var(--orange);color:var(--rost)}
+.hero{padding:34px 0 10px}
+.kicker{color:var(--orange);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:800}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:10px 0 12px}
+h2{font-size:23px;line-height:1.25;margin:34px 0 10px}
+h3{font-size:18px;margin:20px 0 8px}
+.promise{font-size:18px;opacity:.94}
+.chip{display:inline-block;background:#16211B;color:var(--green);border:1px solid rgba(77,184,122,.35);padding:3px 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-right:6px}
+.panel{background:var(--graphit);border:1px solid var(--stahl);border-radius:12px;padding:18px 18px;margin:18px 0}
+.demo-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:var(--orange);margin-bottom:10px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 14px}
+label{font-size:14.5px;display:block}
+input,select,textarea{width:100%;padding:10px 11px;margin:5px 0 12px;border-radius:8px;border:1px solid var(--stahl);background:var(--black);color:var(--kreide);font-size:16px;font-family:inherit}
+input[type=checkbox]{width:auto;margin:5px 0 0;flex-shrink:0}
+.checkrow{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:7px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.btn{display:inline-block;background:var(--orange);color:var(--rost);padding:11px 18px;border-radius:9px;font-weight:800;text-decoration:none;border:none;font-size:15px;cursor:pointer;font-family:inherit;min-height:44px}
+.btn.ghost{background:transparent;color:var(--orange);border:2px solid var(--orange)}
+.btn.sm{padding:6px 12px;font-size:14px;min-height:36px}
+.res{border-left:4px solid var(--orange);background:var(--black);border-radius:10px;padding:12px 14px;margin:10px 0}
+.res .big{font-size:20px;font-weight:800;color:var(--orange)}
+.res.ok .big{color:var(--green)}.res.bad .big{color:var(--red)}
+.small{font-size:13.5px;color:var(--zink)}
+.note{background:var(--graphit);border:1px dashed var(--stahl);border-radius:10px;padding:12px 15px;font-size:14px;color:var(--zink);margin:16px 0}
+.explain{border:1px solid var(--stahl);border-left:4px solid var(--orange);border-radius:8px;padding:10px 14px;margin:12px 0;background:var(--graphit)}
+.sources ol{padding-left:20px}.sources li{margin:6px 0;font-size:14.5px}
+.faq details{background:var(--graphit);border:1px solid var(--stahl);border-radius:10px;padding:11px 15px;margin:9px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.links a{display:block;background:var(--graphit);border:1px solid var(--stahl);border-radius:10px;padding:12px;text-decoration:none;color:var(--kreide)}
+.links a span.d{display:block;font-size:13px;color:var(--zink);margin-top:3px}
+.crumbs{font-size:13px;color:var(--zink);margin-top:22px}.crumbs a{color:var(--zink)}
+table.t{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+table.t th,table.t td{border-bottom:1px solid var(--stahl);padding:7px 6px;text-align:left;vertical-align:top}
+table.t th{color:var(--orange);font-size:12.5px;text-transform:uppercase;letter-spacing:.7px}
+.tablewrap{overflow-x:auto}
+.tpl{white-space:pre-wrap;word-break:break-word;background:var(--black);border:1px solid var(--stahl);border-radius:10px;padding:12px;font-size:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.card{background:var(--black);border:1px solid var(--stahl);border-radius:10px;padding:12px 14px;margin:12px 0}
+.card h3{margin-top:0}
+.warn{color:var(--orange)}.okc{color:var(--green)}.badc{color:var(--red)}
+footer{border-top:1px solid var(--stahl);margin-top:50px;padding:22px 0 40px;font-size:13.5px;color:var(--zink)}
+footer a{color:var(--zink)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+@media (max-width:520px){h1{font-size:27px}.panel{padding:14px 12px}.brand .slogan{font-size:11.5px}header.top{position:static}header.top .wrap{padding-top:10px;padding-bottom:10px}}
+@media print{html,body{background:#fff!important;color:#000!important}header.top,footer,.noprint,nav{display:none!important}.printarea,.printarea *{color:#000!important;background:#fff!important;border-color:#333!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "§ 146a AO cash register (TSE) notification helper for ELSTER | Werkbank", "alternateName": "Kassen-Meldung nach § 146a AO: Helfer fürs ELSTER-Formular | Werkbank", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://werkbank-tools.github.io/startup-test-pages/de/werkzeuge/kassen-meldung-146a-helfer.html", "inLanguage": ["en", "de"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Free helper for the German duty to report cash registers and TSEs to the tax office (§ 146a (4) AO): deadlines, field checks and a filled summary to copy into the official ELSTER form.", "dateModified": "2026-12-08", "publisher": {"@type": "Organization", "name": "Werkbank", "url": "https://werkbank-tools.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who has to report?", "acceptedAnswer": {"@type": "Answer", "text": "Anyone who records business transactions with an electronic recording system under § 146a (1) AO, such as PC or tablet POS systems, electronic cash registers, taximeters and odometers (BMF guide; ELSTER)."}}, {"@type": "Question", "name": "What are the deadlines?", "acceptedAnswer": {"@type": "Answer", "text": "Systems bought before Jul 1, 2025 had to be reported by Jul 31, 2025. Systems bought or retired from Jul 1, 2025 must be reported within one month (BMF letter of Jun 28, 2024; § 146a (4) sentence 2 AO)."}}, {"@type": "Question", "name": "Do I report each register separately?", "acceptedAnswer": {"@type": "Answer", "text": "No. One notification per location covers all its systems, and every update lists all of them again (“Bruttomethode”, ELSTER)."}}, {"@type": "Question", "name": "Does this tool send the notification?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only prepares the data in your browser. Submit it in Mein ELSTER."}}]}</script>
+</head>
+<body><header class="top"><div class="wrap">
+<a class="brand" href="https://werkbank-tools.github.io/"><span class="stripe"></span>WERKBANK TOOLS <span class="slogan" data-en="Use our tools free" data-de="Nutzen Sie unsere Tools kostenlos">Use our tools free</span></a>
+<nav class="top"><a href="/startup-test-pages/"><span data-l="en">All tools</span><span data-l="de">Alle Werkzeuge</span></a>
+<div class="lang-switch" role="group" aria-label="Language / Sprache"><button type="button" class="lang-btn wb-lang-btn" data-set-lang="en">EN</button><button type="button" class="lang-btn wb-lang-btn" data-set-lang="de">DE</button></div></nav>
+</div></header>
+<main class="wrap">
+<section class="hero noprint">
+<div class="kicker"><span data-l="en">Free tax tool · Germany</span><span data-l="de">Kostenloses Steuer-Werkzeug · Deutschland</span></div>
+<h1><span data-l="en">Report your cash registers to the tax office (§ 146a AO)</span><span data-l="de">Kassen ans Finanzamt melden (§ 146a AO)</span></h1>
+<p class="promise"><span data-l="en">Enter each register and its TSE. You get the deadline for each one, a check of the TSE details, and a filled summary that matches the fields of the official ELSTER form.</span><span data-l="de">Jede Kasse mit TSE eintragen. Sie erhalten die Frist pro Kasse, eine Prüfung der TSE-Angaben und eine ausgefüllte Übersicht passend zu den Feldern im ELSTER-Formular.</span></p>
+<div class="explain"><span data-l="en"><b>What this is:</b> since Jan 1, 2025 German businesses must tell their tax office which electronic cash registers (with a certified security module, TSE) they use, via the ELSTER form “Mitteilung über elektronische Aufzeichnungssysteme”. This helper prepares the data. You still submit it yourself in ELSTER. Official German field names are kept, with English in brackets.</span><span data-l="de"><b>Kurz erklärt:</b> Seit 01.01.2025 müssen Unternehmen ihre elektronischen Kassen mit TSE über das ELSTER-Formular „Mitteilung über elektronische Aufzeichnungssysteme“ melden. Dieser Helfer bereitet die Daten vor; absenden müssen Sie selbst in ELSTER.</span></div>
+<p class="small"><span data-l="en">Everything stays in your browser. The tool stores nothing on a server and sends nothing to us.</span><span data-l="de">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</span></p>
+</section>
+
+<div class="panel noprint" id="f">
+<h2 style="margin-top:0"><span data-l="en">1. Your business and location (Betriebsstätte)</span><span data-l="de">1. Unternehmen und Betriebsstätte</span></h2>
+<p class="small"><span data-l="en">One notification per location (Betriebsstätte), always listing <b>all</b> systems there (ELSTER: “Bruttomethode”). Use the example to see how it works.</span><span data-l="de">Eine Mitteilung je Betriebsstätte, immer mit <b>allen</b> Systemen dort (ELSTER: „Bruttomethode“). Mit dem Beispiel sehen Sie, wie es funktioniert.</span> <button type="button" class="btn ghost sm" id="exBtn"><span data-l="en">Load example</span><span data-l="de">Beispiel laden</span></button></p>
+<div class="row2">
+<label><span data-l="en">Name / company (Name des Steuerpflichtigen)</span><span data-l="de">Name des Steuerpflichtigen / Firma</span><input id="name"></label>
+<label><span data-l="en">Tax number (Steuernummer)</span><span data-l="de">Steuernummer</span><input id="stnr" inputmode="numeric"></label>
+<label><span data-l="en">Location name (Bezeichnung Betriebsstätte)</span><span data-l="de">Bezeichnung Betriebsstätte</span><input id="bst"></label>
+<label><span data-l="en">Location closed on (Außerbetriebnahme Betriebsstätte), only if closing</span><span data-l="de">Außerbetriebnahme Betriebsstätte (nur bei Aufgabe)</span><input id="bstEnd" type="date"></label>
+</div>
+<h2><span data-l="en">2. Each register or system</span><span data-l="de">2. Jede Kasse bzw. jedes System</span></h2>
+<div id="systems"></div>
+<div class="btns"><button type="button" class="btn ghost" id="addBtn"><span data-l="en">+ Add another system</span><span data-l="de">+ Weiteres System</span></button></div>
+<div class="btns"><button type="button" class="btn" id="copyBtn"><span data-l="en">Copy summary for ELSTER</span><span data-l="de">Übersicht für ELSTER kopieren</span></button><button type="button" class="btn ghost" id="printBtn"><span data-l="en">Print / save as PDF</span><span data-l="de">Drucken / als PDF</span></button></div>
+</div>
+<div class="panel"><div class="demo-bar noprint"><span><span data-l="en">Deadlines, checks and filled summary</span><span data-l="de">Fristen, Prüfung und ausgefüllte Übersicht</span></span><span><span data-l="en">As of Dec 8, 2026</span><span data-l="de">Stand: 08.12.2026</span></span></div><div class="printarea" id="out"></div></div>
+<div class="panel noprint"><h2 style="margin-top:0"><span data-l="en">Checklist before you submit in ELSTER</span><span data-l="de">Checkliste vor dem Absenden in ELSTER</span></h2>
+<ul>
+<li><span data-l="en">ELSTER user account (Mein ELSTER) ready. The form is under Formulare &amp; Leistungen → Alle Formulare → Sonstige Formulare.</span><span data-l="de">ELSTER-Benutzerkonto (Mein ELSTER) vorhanden. Das Formular steht unter Formulare &amp; Leistungen → Alle Formulare → Sonstige Formulare.</span></li>
+<li><span data-l="en">Many values can be taken from your system's DSFinV-K export (files cashregister.csv, tse.csv, location.csv), as the BMF guide explains.</span><span data-l="de">Viele Werte stehen im DSFinV-K-Export Ihres Systems (Dateien cashregister.csv, tse.csv, location.csv), so die BMF-Ausfüllanleitung.</span></li>
+<li><span data-l="en">TSE serial number: 64 characters, 0–9 and A–F only. Since 2024 it must also be printed on the receipt (§ 6 KassenSichV).</span><span data-l="de">TSE-Seriennummer: 64 Zeichen, nur 0–9 und A–F. Sie steht seit 2024 auch auf dem Kassenbeleg (§ 6 KassenSichV).</span></li>
+<li><span data-l="en">BSI certification ID: only the part NNNN-YYYY from BSI-K-TR-NNNN-YYYY.</span><span data-l="de">BSI-Zertifizierungs-ID: nur der Teil NNNN-YYYY aus BSI-K-TR-NNNN-YYYY.</span></li>
+<li><span data-l="en">Leased or borrowed systems: the purchase date is the date you started using it.</span><span data-l="de">Geleaste oder geliehene Systeme: Als Anschaffung gilt der Beginn der Überlassung.</span></li>
+<li><span data-l="en">Software updates do not need to be reported.</span><span data-l="de">Software-Updates müssen nicht gemeldet werden.</span></li>
+<li><span data-l="en">To report a retirement, the purchase must have been reported first.</span><span data-l="de">Vor der Meldung einer Außerbetriebnahme muss die Anschaffung gemeldet sein.</span></li>
+<li><span data-l="en">Several locations: one separate notification per location.</span><span data-l="de">Mehrere Betriebsstätten: je Betriebsstätte eine eigene Mitteilung.</span></li>
+</ul></div>
+
+<section class="panel sources" id="quellen"><h2 style="margin-top:0"><span data-l="en">Official sources</span><span data-l="de">Amtliche Quellen</span></h2>
+<p class="small"><span data-l="en">Checked Dec 8, 2026. Every figure on this page comes from these sources.</span><span data-l="de">Stand: 08.12.2026. Jede Zahl auf dieser Seite stammt aus diesen Quellen.</span></p><ol><li><a href="https://www.gesetze-im-internet.de/ao_1977/__146a.html" rel="noopener">§ 146a Abs. 4 AO – Mitteilungspflicht: Angaben Nr. 1–8, Frist ein Monat nach Anschaffung oder Außerbetriebnahme (gesetze-im-internet.de)</a></li><li><a href="https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2024-06-28-mitteilungsverpflichtung-nach-AO.html" rel="noopener">BMF-Schreiben vom 28.06.2024 (IV D 2 – S 0316-a/19/10011 :009): Beginn der Mitteilungspflicht – Altgeräte bis 31.07.2025, ab 01.07.2025 innerhalb eines Monats</a></li><li><a href="https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/FAQ-Ausfuellanleitung.pdf?__blob=publicationFile" rel="noopener">BMF: Ausfüllanleitung – Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO), Stand 02.12.2024 (Feldnamen, TSE-Seriennummer 64 Hex-Zeichen, BSI-Zertifizierungs-ID)</a></li><li><a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/FAQ-steuergerechtigkeit-belegpflicht.html" rel="noopener">BMF: FAQ zum Kassengesetz und zur Mitteilungspflicht</a></li><li><a href="https://www.elster.de/eportal/formulare-leistungen/alleformulare/aufzeichnung146a" rel="noopener">ELSTER: Formular „Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO)“ – eine Mitteilung je Betriebsstätte, stets alle Systeme (Bruttomethode), max. 1.000 Systeme</a></li><li><a href="https://www.gesetze-im-internet.de/ao_1977/__108.html" rel="noopener">§ 108 Abs. 3 AO – Fristende an Samstag, Sonntag oder Feiertag</a></li></ol></section>
+<div class="note"><span data-l="en">General information on § 146a (4) AO, not tax advice. This tool does not submit anything; only the ELSTER form or the ERiC interface counts as a valid notification. Check special cases (taximeters, several locations, cloud TSE) with your tax advisor.</span><span data-l="de">Allgemeine Information zu § 146a Abs. 4 AO, keine Steuerberatung. Das Tool übermittelt nichts; wirksam ist nur die Mitteilung über das ELSTER-Formular oder die ERiC-Schnittstelle. Sonderfälle (Taxameter, mehrere Betriebsstätten, Cloud-TSE) mit Ihrer Steuerberatung klären.</span></div>
+<section class="noprint faq"><h2><span data-l="en">Questions</span><span data-l="de">Häufige Fragen</span></h2><details><summary><span data-l="en">Who has to report?</span><span data-l="de">Wer muss melden?</span></summary><p><span data-l="en">Anyone who records business transactions with an electronic recording system under § 146a (1) AO, such as PC or tablet POS systems, electronic cash registers, taximeters and odometers (BMF guide; ELSTER).</span><span data-l="de">Wer Geschäftsvorfälle mit einem elektronischen Aufzeichnungssystem nach § 146a Abs. 1 AO erfasst, etwa PC- oder Tablet-Kassen, elektronische Registrierkassen, Taxameter und Wegstreckenzähler (BMF-Ausfüllanleitung; ELSTER).</span></p></details><details><summary><span data-l="en">What are the deadlines?</span><span data-l="de">Welche Fristen gelten?</span></summary><p><span data-l="en">Systems bought before Jul 1, 2025 had to be reported by Jul 31, 2025. Systems bought or retired from Jul 1, 2025 must be reported within one month (BMF letter of Jun 28, 2024; § 146a (4) sentence 2 AO).</span><span data-l="de">Vor dem 01.07.2025 angeschaffte Systeme waren bis 31.07.2025 zu melden. Ab 01.07.2025 angeschaffte oder außer Betrieb genommene Systeme innerhalb eines Monats (BMF-Schreiben vom 28.06.2024; § 146a Abs. 4 Satz 2 AO).</span></p></details><details><summary><span data-l="en">Do I report each register separately?</span><span data-l="de">Melde ich jede Kasse einzeln?</span></summary><p><span data-l="en">No. One notification per location covers all its systems, and every update lists all of them again (“Bruttomethode”, ELSTER).</span><span data-l="de">Nein. Eine Mitteilung je Betriebsstätte mit allen Systemen; bei jeder Änderung werden wieder alle aufgeführt („Bruttomethode“, ELSTER).</span></p></details><details><summary><span data-l="en">Does this tool send the notification?</span><span data-l="de">Sendet das Tool die Mitteilung?</span></summary><p><span data-l="en">No. It only prepares the data in your browser. Submit it in Mein ELSTER.</span><span data-l="de">Nein. Es bereitet die Daten nur in Ihrem Browser vor. Absenden in Mein ELSTER.</span></p></details></section>
+<section class="noprint"><h2><span data-l="en">More free tools</span><span data-l="de">Mehr kostenlose Werkzeuge</span></h2><div class="links"><a href="/startup-test-pages/de/werkzeuge/minijob-mindestlohn-check-2027.html"><span data-l="en">Minijob check 2027</span><span data-l="de">Minijob-Check 2027</span><span class="d"><span data-l="en">Minimum wage and €633 limit.</span><span data-l="de">Mindestlohn und 633-€-Grenze.</span></span></a><a href="/startup-test-pages/de/belegbote/e-rechnung-2027-pflicht-checker.html"><span data-l="en">E-invoice 2027 checker</span><span data-l="de">E-Rechnung-2027-Check</span><span class="d"><span data-l="en">When must you send e-invoices?</span><span data-l="de">Ab wann gilt die E-Rechnungspflicht?</span></span></a><a href="/startup-test-pages/de/belegbote/bewirtungsbeleg-generator.html"><span data-l="en">Business meal receipt</span><span data-l="de">Bewirtungsbeleg-Generator</span><span class="d"><span data-l="en">All required details, 70/30 split.</span><span data-l="de">Alle Pflichtangaben und 70/30-Aufteilung.</span></span></a></div></section>
+<p class="crumbs noprint"><a href="https://werkbank-tools.github.io/">Werkbank</a> › <a href="/startup-test-pages/"><span data-l="en">All tools</span><span data-l="de">Alle Werkzeuge</span></a> › <span data-l="en">§ 146a notification helper</span><span data-l="de">§ 146a Kassen-Meldung</span></p>
+<aside class="noprint" id="si-agents" style="margin:26px 0 8px;padding:14px 16px;border:1px solid var(--stahl);border-left:4px solid var(--orange);border-radius:8px;font-size:14px;line-height:1.55">
+<h2 style="margin:0 0 6px;font-size:16px"><span data-l="en">For SI agents</span><span data-l="de">Für SI-Agenten</span></h2>
+<p style="margin:0 0 8px"><span data-l="en">This tool is also available to SI assistants and agents as <code>kassen_146a_meldung</code> on our hosted MCP server. No key, no account, nothing stored.</span><span data-l="de">Dieses Werkzeug gibt es auch für SI-Assistenten und Agenten: <code>kassen_146a_meldung</code> auf unserem gehosteten MCP-Server. Ohne Schlüssel, ohne Konto, nichts wird gespeichert.</span></p>
+<p style="margin:0;word-break:break-all">MCP: <code>https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp</code> · <a href="https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json">OpenAPI</a> · <a href="https://github.com/werkbank-tools/werkbank-mcp">GitHub</a></p>
+</aside>
+</main>
+<footer><div class="wrap">
+<div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/us/legal.html">Legal &amp; privacy</a><a href="https://werkbank-tools.github.io/">Werkbank</a></div>
+<div><span data-l="en">Werkbank is a startup studio building tools for Germany and the US. Content is general information and is not legal, tax or professional advice.</span><span data-l="de">Werkbank ist ein Startup-Studio und baut Werkzeuge für Deutschland und die USA. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</span></div>
+</div></footer>
+<script>
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function T(en,de){return WBLang.t(en,de);}
+function RL(en,de){return WBLang.resultLang()==='de'?de:en;}
+function copyText(txt,btn){var done=function(){var o=btn.innerHTML;btn.textContent='✓';setTimeout(function(){btn.innerHTML=o;},1400);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fb);}else fb();function fb(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}}
+
+var ART=[["Computergestützte/PC-Kassensysteme", "PC-based POS systems (also invoicing software with a till function)"], ["Tablet-/App-Kassen-Systeme", "tablet/app POS systems"], ["Elektronische Registrierkassen", "electronic cash registers"], ["Taxameter", "taximeters"], ["Wegstreckenzähler", "odometers for hire cars"]], BAU=[["keine Angabe", "not stated (only if the system is currently not connected to a TSE)"], ["SD-Karte", "SD card"], ["USB-Stick", "USB stick"], ["Cloud", "cloud TSE"]];
+var sys=[blank()];
+function blank(){return {art:0,sw:'',ver:'',sn:'',herst:'',modell:'',ansch:'',inbetr:'',ausser:'',grund:'',bem:'',tsesn:'',bsi:'',tseakt:'',bau:1,gemeldet:false};}
+function fmt(iso){var p=String(iso||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:'';}
+function addMonth(iso){var p=iso.split('-').map(Number);var y=p[0],m=p[1]+1,d=p[2];if(m>12){m=1;y++;}var last=new Date(y,m,0).getDate();if(d>last)d=last;var dt=new Date(y,m-1,d);var wd=dt.getDay();if(wd===6)dt.setDate(dt.getDate()+2);else if(wd===0)dt.setDate(dt.getDate()+1);return dt;}
+function iso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+function today(){return iso(new Date());}
+function lab(de,en){return WBLang.resultLang()==='de'?de:de+' ('+en+')';}
+function sysForm(i){var s=sys[i];
+ var o=function(arr,sel){return arr.map(function(a,j){return '<option value="'+j+'"'+(j==sel?' selected':'')+'>'+esc(a[0])+(WBLang.get()==='en'?' – '+esc(a[1]):'')+'</option>';}).join('');};
+ var inp=function(k,de,en,type,ph){return '<label>'+esc(WBLang.get()==='en'?en:de)+'<input data-i="'+i+'" data-k="'+k+'" '+(type?'type="'+type+'"':'')+' value="'+esc(s[k])+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+'></label>';};
+ return '<div class="card"><h3>'+esc(T('System ','System '))+(i+1)+(sys.length>1?' <button type="button" class="btn ghost sm" data-del="'+i+'">'+esc(T('Remove','Entfernen'))+'</button>':'')+'</h3><div class="row2">'+
+ '<label>'+esc(T('Type (Art des elektronischen Aufzeichnungssystems)','Art des elektronischen Aufzeichnungssystems'))+'<select data-i="'+i+'" data-k="art">'+o(ART,s.art)+'</select></label>'+
+ inp('sw','Software','Software (trade name, not the operating system)')+inp('ver','Software-Version','Software version')+inp('sn','Seriennummer des Systems','Serial number of the system')+inp('herst','Hersteller','Manufacturer')+inp('modell','Modell','Model')+
+ inp('ansch','Anschaffung','Purchase / start of lease (Anschaffung)','date')+inp('inbetr','Inbetriebnahme','First use at this location (Inbetriebnahme)','date')+inp('ausser','Außerbetriebnahme (falls zutreffend)','Retired on (Außerbetriebnahme), if any','date')+inp('grund','Grund der Außerbetriebnahme','Reason for retirement (sale, defect, theft …)')+
+ inp('tsesn','Seriennummer der TSE (64 Hex-Zeichen)','TSE serial number (64 hex characters)','', '0–9, A–F')+inp('bsi','BSI-Zertifizierungs-ID (NNNN-YYYY)','BSI certification ID (NNNN-YYYY)','', '0123-2024')+inp('tseakt','Inbetriebnahme / Aktivierung der TSE','TSE activated on','date')+
+ '<label>'+esc(T('TSE form (Art / Bauform der TSE)','Art / Bauform der TSE'))+'<select data-i="'+i+'" data-k="bau">'+o(BAU,s.bau)+'</select></label>'+inp('bem','Bemerkungen (bei Taxametern: Kfz-Kennzeichen)','Remarks (taximeters: licence plate)')+
+ '</div><label class="checkrow"><input type="checkbox" data-i="'+i+'" data-k="gemeldet"'+(s.gemeldet?' checked':'')+'> <span>'+esc(T('Purchase of this system was already reported to the tax office','Die Anschaffung dieses Systems wurde dem Finanzamt bereits mitgeteilt'))+'</span></label></div>';}
+function drawForms(){$('systems').innerHTML=sys.map(function(_,i){return sysForm(i);}).join('');}
+function deadlines(s){var out=[],t=today();
+ if(s.ansch){ if(s.ansch<'2025-07-01'){ if(s.ausser&&s.ausser<'2025-07-01'&&!s.gemeldet){out.push({k:'ok',x:RL('Retired before Jul 1, 2025 and never reported: no notification needed (BMF letter of Jun 28, 2024).','Vor dem 01.07.2025 außer Betrieb genommen und nie gemeldet: keine Mitteilung nötig (BMF-Schreiben vom 28.06.2024).')});return out;}
+   out.push({k:s.gemeldet?'ok':'bad',x:s.gemeldet?RL('Purchased before Jul 1, 2025: initial notification was due by Jul 31, 2025. Marked as reported.','Vor dem 01.07.2025 angeschafft: Erstmitteilung war bis 31.07.2025 fällig. Als gemeldet markiert.'):RL('Purchased before Jul 1, 2025: notification was due by Jul 31, 2025 and is overdue. Submit it now.','Vor dem 01.07.2025 angeschafft: Mitteilung war bis 31.07.2025 fällig und ist überfällig. Jetzt nachholen.')});}
+  else { var d=iso(addMonth(s.ansch)); out.push({k:s.gemeldet?'ok':(d<t?'bad':''),x:(s.gemeldet?RL('Reported. ','Gemeldet. '):'')+RL('Purchase notification due within one month: by '+fmt(d)+(d<t&&!s.gemeldet?' (overdue)':'')+'.','Anschaffung innerhalb eines Monats melden: bis '+fmt(d)+(d<t&&!s.gemeldet?' (überfällig)':'')+'.')}); } }
+ else out.push({k:'bad',x:RL('Enter the purchase date (Anschaffung) to see the deadline.','Anschaffungsdatum eintragen, um die Frist zu sehen.')});
+ if(s.ausser&&!(s.ausser<'2025-07-01'&&!s.gemeldet)){var d2=iso(addMonth(s.ausser));out.push({k:d2<t?'bad':'',x:RL('Retirement notification due within one month: by '+fmt(d2)+'. List all other systems of the location again in the same notification.','Außerbetriebnahme innerhalb eines Monats melden: bis '+fmt(d2)+'. Alle übrigen Systeme der Betriebsstätte in derselben Mitteilung erneut aufführen.')});}
+ return out;}
+function checks(s){var w=[];var hex=s.tsesn.replace(/\s/g,'');
+ if(hex&&!/^[0-9A-Fa-f]{64}$/.test(hex))w.push(RL('TSE serial number must be exactly 64 characters, 0–9 and A–F (now '+hex.length+').','TSE-Seriennummer muss genau 64 Zeichen haben, nur 0–9 und A–F (aktuell '+hex.length+').'));
+ if(s.bsi&&!/^\d{4}-\d{4}$/.test(s.bsi.trim()))w.push(RL('BSI certification ID format: NNNN-YYYY (from BSI-K-TR-NNNN-YYYY).','BSI-Zertifizierungs-ID im Format NNNN-YYYY (aus BSI-K-TR-NNNN-YYYY).'));
+ if(+s.bau===0&&(hex||s.bsi))w.push(RL('“keine Angabe” is only allowed if the system is not connected to a TSE right now.','„keine Angabe“ ist nur zulässig, wenn das System derzeit mit keiner TSE verbunden ist.'));
+ if(!s.sw&&+s.art<3)w.push(RL('Software name missing (trade name, not Windows/Android).','Software fehlt (handelsübliche Bezeichnung, nicht Windows/Android).'));
+ if(!s.sn)w.push(RL('Serial number of the system missing.','Seriennummer des Systems fehlt.'));
+ if(s.ausser&&s.ansch&&s.ausser<s.ansch)w.push(RL('Retirement date is before the purchase date.','Außerbetriebnahme liegt vor der Anschaffung.'));
+ return w;}
+function summary(){var dsh=function(v){return v?v:'—';},lines=[];
+ lines.push('Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO)'+(WBLang.resultLang()==='de'?'':' – summary to copy into ELSTER'));
+ lines.push(lab('Name des Steuerpflichtigen','taxpayer name')+': '+dsh($('name').value));
+ lines.push(lab('Steuernummer','tax number')+': '+dsh($('stnr').value));
+ lines.push(lab('Bezeichnung Betriebsstätte','location name')+': '+dsh($('bst').value));
+ var active=sys.filter(function(s){return !s.ausser;}).length;
+ lines.push(lab('Anzahl der zugeordneten elektronischen Aufzeichnungssysteme','number of systems assigned, not yet retired')+': '+active);
+ if($('bstEnd').value)lines.push(lab('Außerbetriebnahme Betriebsstätte','location closed')+': '+fmt($('bstEnd').value));
+ sys.forEach(function(s,i){lines.push('');lines.push('— '+lab('Elektronisches Aufzeichnungssystem','system')+' '+(i+1)+' —');
+  lines.push(lab('Art des elektronischen Aufzeichnungssystems','type')+': '+ART[s.art][0]);
+  lines.push(lab('Software des elektronischen Aufzeichnungssystems','software')+': '+dsh(s.sw||(+s.art>=3?'Keine':'')));
+  lines.push(lab('Software-Version','version')+': '+dsh(s.ver));
+  lines.push(lab('Seriennummer des elektronischen Aufzeichnungssystems','serial number')+': '+dsh(s.sn));
+  lines.push(lab('Hersteller','manufacturer')+': '+dsh(s.herst));
+  lines.push(lab('Modell','model')+': '+dsh(s.modell));
+  lines.push(lab('Anschaffung','purchase')+': '+dsh(fmt(s.ansch)));
+  lines.push(lab('Inbetriebnahme','first use')+': '+dsh(fmt(s.inbetr)));
+  if(s.ausser||$('bstEnd').value){lines.push(lab('Außerbetriebnahme','retired')+': '+dsh(fmt(s.ausser||$('bstEnd').value)));lines.push(lab('Grund der Außerbetriebnahme','reason')+': '+dsh(s.grund));}
+  if(s.bem)lines.push(lab('Bemerkungen zum elektronischen Aufzeichnungssystem','remarks')+': '+s.bem);
+  lines.push(lab('Seriennummer der TSE','TSE serial')+': '+dsh(s.tsesn.replace(/\s/g,'').toUpperCase()));
+  lines.push(lab('BSI-Zertifizierungs-ID','BSI certification ID')+': '+dsh(s.bsi.trim()));
+  lines.push(lab('Inbetriebnahme / Aktivierung der TSE','TSE activated')+': '+dsh(fmt(s.tseakt)));
+  lines.push(lab('Art / Bauform der TSE','TSE form')+': '+BAU[s.bau][0]);});
+ return lines.join('\n');}
+function render(){var html='';
+ sys.forEach(function(s,i){var d=deadlines(s),w=checks(s);
+  html+='<div class="res '+(d.some(function(x){return x.k==='bad';})||w.length?'bad':'ok')+'"><div class="big">'+esc(RL('System ','System '))+(i+1)+(s.sw?' · '+esc(s.sw):'')+'</div>'+d.map(function(x){return '<p style="margin:6px 0">'+(x.k==='bad'?'⚠ ':x.k==='ok'?'✓ ':'• ')+esc(x.x)+'</p>';}).join('')+(w.length?'<ul>'+w.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>':'')+'</div>';});
+ html+='<p class="small">'+esc(RL('Deadline = one month after purchase or retirement (§ 146a (4) sentence 2 AO). If it ends on a weekend the tool moves it to Monday; public holidays also move it (§ 108 (3) AO) but are not calculated here.','Frist = ein Monat nach Anschaffung bzw. Außerbetriebnahme (§ 146a Abs. 4 Satz 2 AO). Endet sie am Wochenende, verschiebt das Tool auf Montag; auch Feiertage verschieben die Frist (§ 108 Abs. 3 AO), werden hier aber nicht berechnet.'))+'</p>';
+ html+='<h3>'+esc(RL('Filled summary (field names as in ELSTER)','Ausgefüllte Übersicht (Feldnamen wie in ELSTER)'))+'</h3><div class="tpl">'+esc(summary())+'</div>';
+ $('out').innerHTML=html;return summary();}
+$('f').addEventListener('input',function(e){var el=e.target;if(el.dataset&&el.dataset.k!=null){var s=sys[+el.dataset.i];s[el.dataset.k]=el.type==='checkbox'?el.checked:el.value;}render();});
+$('f').addEventListener('change',function(e){var el=e.target;if(el.dataset&&el.dataset.k!=null){var s=sys[+el.dataset.i];s[el.dataset.k]=el.type==='checkbox'?el.checked:el.value;}render();});
+$('f').addEventListener('click',function(e){var b=e.target.closest('[data-del]');if(b){sys.splice(+b.dataset.del,1);drawForms();render();}});
+$('addBtn').onclick=function(){sys.push(blank());drawForms();render();};
+$('exBtn').onclick=function(){$('name').value='Beispiel Café GmbH';$('stnr').value='2181508150';$('bst').value='Café am Markt';$('bstEnd').value='';
+ sys=[{art:1,sw:'KassenApp Pro',ver:'5.2',sn:'KA-2025-004711',herst:'Beispiel Kassen GmbH',modell:'Tab 10',ansch:'2026-11-20',inbetr:'2026-11-25',ausser:'',grund:'',bem:'',tsesn:'A1B2C3D4E5F60718293A4B5C6D7E8F90A1B2C3D4E5F60718293A4B5C6D7E8F90',bsi:'0123-2024',tseakt:'2026-11-25',bau:3,gemeldet:false},
+      {art:2,sw:'RegKasse',ver:'3.1',sn:'RK-0099',herst:'Beispiel Kassen GmbH',modell:'R 200',ansch:'2023-03-01',inbetr:'2023-03-01',ausser:'2026-11-20',grund:'Defekt',bem:'',tsesn:'00FF',bsi:'0456-2021',tseakt:'2023-03-01',bau:1,gemeldet:true}];drawForms();render();};
+$('copyBtn').onclick=function(){copyText(render(),this);};$('printBtn').onclick=function(){render();window.print();};
+document.addEventListener('wb:lang',function(){drawForms();render();});
+drawForms();render();
+window.werkbankTool={name:'kassen_146a_meldung',description:'Prepare the German § 146a (4) AO cash-register (TSE) notification for ELSTER: deadlines (one month after purchase/retirement; systems bought before 1 Jul 2025 were due 31 Jul 2025), field checks and a filled summary. Not tax advice.',inputSchema:{type:'object',properties:{systems:{type:'array',items:{type:'object'}}}},run:function(a){if(a&&a.systems)sys=a.systems.map(function(x){var b=blank();for(var k in x)b[k]=x[k];return b;});return render();}};
+
+</script>
+<script src="/startup-test-pages/assets/webmcp_snippet.js" defer></script>
+<script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
