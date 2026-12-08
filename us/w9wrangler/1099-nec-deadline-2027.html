@@ -133,6 +133,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 </form>
 <div class="ok" id="ok" role="status"><strong>Almost done.</strong> Check your inbox for a confirmation email. We only write to you after you confirm.</div>
 </div>
+<script src="/startup-test-pages/waitlist-delivery-v1.js"></script>
 <script>
 (function(){
 var CAPTURE_URL="https://formsubmit.co/ajax/ksystemnotifications@gmail.com";
@@ -151,10 +152,9 @@ document.getElementById('wl').addEventListener('submit',function(e){
   var rec={_subject:'Warteliste '+IDEA+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
   var btn=document.getElementById('wlBtn'); var label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
-  fetch(CAPTURE_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(rec),referrerPolicy:'origin',credentials:'omit'})
-   .then(function(r){return r.json().catch(function(){return {};});})
-   .then(function(j){ if(j && (j.success===true||j.success==='true')){document.getElementById('wl').style.display='none';document.getElementById('ok').style.display='block'; if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'signup-'+IDEA,title:'signup',event:true});} } else { btn.disabled=false; btn.textContent=label; err.textContent=MSG.net; } })
-   .catch(function(){ btn.disabled=false; btn.textContent=label; err.textContent=MSG.net; });
+  window.WerkbankWaitlist.send(CAPTURE_URL, rec)
+   .then(function(j){ if(j && (j.success===true||j.success==='true')){document.getElementById('wl').style.display='none';document.getElementById('ok').style.display='block'; if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'signup-'+IDEA,title:'signup',event:true});} } else { window.WerkbankWaitlist.fallback(err, rec, btn, label); } })
+   .catch(function(){ window.WerkbankWaitlist.fallback(err, rec, btn, label); });
 });
 })();
 </script>

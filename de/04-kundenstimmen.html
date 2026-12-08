@@ -59,6 +59,7 @@
 <p class="note"><a href="datenschutz.html" style="color:#B8A05E;">Datenschutz</a> · <a href="impressum.html" style="color:#B8A05E;">Impressum</a> · KundenStimmen ist ein Arbeitstitel. Nur Warteliste — noch kein Verkaufsstart. Kein Spam, Abmeldung jederzeit möglich.</p>
 </div>
 <script>const IDEA_ID = "04-kundenstimmen";</script>
+<script src="/startup-test-pages/waitlist-delivery-v1.js"></script>
 <script>
 const CAPTURE_URL = "https://formsubmit.co/ajax/ksystemnotifications@gmail.com";  // one-line setup: real form endpoint goes here
 let chosenTier = null;
@@ -75,11 +76,10 @@ function submitForm(e){ e.preventDefault();
   var rec={idea: IDEA_ID, status:'pending-double-opt-in', consent:'DOI-Einwilligung Warteliste parked v2026-12-02', tier: document.getElementById('tierField').value, email: email, ts: new Date().toISOString(), utm_source:_q.get('utm_source')||'', utm_medium:_q.get('utm_medium')||'', utm_campaign:_q.get('utm_campaign')||'', utm_content:_q.get('utm_content')||'', ref: document.referrer||''};
   var btn=e.target.querySelector('[type=submit]')||e.target.querySelector('button');
   var label=btn?btn.textContent:''; if(btn){btn.disabled=true;btn.textContent='Wird gesendet …';}
-  fetch(CAPTURE_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(rec),referrerPolicy:'origin',credentials:'omit'})
-    .then(function(r){return r.json().catch(function(){return {};});})
+  window.WerkbankWaitlist.send(CAPTURE_URL, rec)
     .then(function(j){ if(j && (j.success===true||j.success==='true')){ saveSignup(rec); document.getElementById('form').style.display='none'; document.getElementById('ok').style.display='block'; }
-      else { if(btn){btn.disabled=false;btn.textContent=label;} if(err) err.textContent='Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.'; }})
-    .catch(function(){ if(btn){btn.disabled=false;btn.textContent=label;} if(err) err.textContent='Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.'; }); }
+      else { window.WerkbankWaitlist.fallback(err, rec, btn, label); }})
+    .catch(function(){ window.WerkbankWaitlist.fallback(err, rec, btn, label); }); }
 if(new URLSearchParams(location.search).get('export')==='1'){ const a=JSON.parse(localStorage.getItem('waitlist-signups')||'[]');
   const csv='idea,tier,email,ts,utm_source,utm_medium,utm_campaign,utm_content,ref\n'+a.map(r=>[r.idea,r.tier,r.email,r.ts,r.utm_source||'',r.utm_medium||'',r.utm_campaign||'',r.utm_content||'',r.ref||''].join(',')).join('\n');
   const l=document.createElement('a'); l.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv); l.download='signups.csv'; l.click(); }
