@@ -21,7 +21,7 @@ Beleg verloren? Angaben eintragen, als PDF speichern, unterschreiben. Dazu ein M
 
 ### Wer steckt dahinter?
 
-BelegBote ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Wir bauen ihn erst, wenn genug Selbstständige und Steuerbüros sagen: Das brauchen wir. Den Eigenbeleg-Generator gibt es schon heute kostenlos.
+BelegBote ist ein Produkttest von Werkbank, einem Startup-Studio. Wir bauen ihn erst, wenn genug Selbstständige und Steuerbüros sagen: Das brauchen wir. Den Eigenbeleg-Generator gibt es schon heute kostenlos.
 
 ## Welches Paket würde passen?
 

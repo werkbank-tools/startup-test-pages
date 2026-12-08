@@ -21,7 +21,7 @@ Answer five questions per contractor, see if a 1099-NEC is likely needed for 202
 
 ### Who's behind this?
 
-W9 Wrangler is a product test by Werkbank, a small startup studio known for German precision about paperwork. We'll build it if enough bookkeepers and businesses want it. The 1099 checker is free today.
+W9 Wrangler is a product test by Werkbank, a startup studio known for German precision about paperwork. We'll build it if enough bookkeepers and businesses want it. The 1099 checker is free today.
 
 ## Which plan would fit?
 

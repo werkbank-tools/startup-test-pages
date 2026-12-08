@@ -21,7 +21,7 @@ Grund der PKV-Kürzung wählen und Punkt für Punkt prüfen, mit Baustein für d
 
 ### Wer steckt dahinter?
 
-AbrechnungsLotse ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Wir bauen ihn erst, wenn genug Praxen sagen, dass sie ihn brauchen. Er ersetzt keine Abrechnungsstelle und keine Rechtsberatung. Die Kürzungs-Checkliste gibt es heute schon kostenlos.
+AbrechnungsLotse ist ein Produkttest von Werkbank, einem Startup-Studio. Wir bauen ihn erst, wenn genug Praxen sagen, dass sie ihn brauchen. Er ersetzt keine Abrechnungsstelle und keine Rechtsberatung. Die Kürzungs-Checkliste gibt es heute schon kostenlos.
 
 ## Welches Paket würde passen?
 

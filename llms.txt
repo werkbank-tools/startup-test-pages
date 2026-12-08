@@ -1,6 +1,6 @@
 # Werkbank Tools
 
-> Free, no-signup web tools from Werkbank, a small startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.
+> Free, no-signup web tools from Werkbank, a startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.
 
 Each page has a markdown copy: replace .html with .md.
 

@@ -21,7 +21,7 @@ Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, 
 
 ### Who's behind this?
 
-Helm is a product test by Werkbank, a small startup studio. We're building it with the first people on the waitlist. The reply generator is free to use today.
+Helm is a product test by Werkbank, a startup studio. We're building it with the first people on the waitlist. The reply generator is free to use today.
 
 ## Three tiers: start free, step up when you want help
 

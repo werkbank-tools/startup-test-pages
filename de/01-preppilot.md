@@ -21,7 +21,7 @@ Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und 
 
 ### Wer steckt dahinter?
 
-PrepPilot ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Wir bauen es erst, wenn genug Meal-Prep-Betriebe sagen, dass sie es brauchen. Deshalb fragen wir vorher, und den Etikett-Rechner gibt es schon heute kostenlos.
+PrepPilot ist ein Produkttest von Werkbank, einem Startup-Studio. Wir bauen es erst, wenn genug Meal-Prep-Betriebe sagen, dass sie es brauchen. Deshalb fragen wir vorher, und den Etikett-Rechner gibt es schon heute kostenlos.
 
 ## Welches Paket würde passen?
 

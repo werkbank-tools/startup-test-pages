@@ -21,7 +21,7 @@ Job-Vorlagen, Summe mit USt. oder nach § 19 UStG, als PDF oder direkt in WhatsA
 
 ### Wer steckt dahinter?
 
-WerkstattOS ist ein Produkttest von Werkbank, einem kleinen Startup-Studio. Unser Maskottchen Manni steht für die Meister, die lieber schrauben als Zettel suchen. Gebaut wird erst, wenn genug Werkstätten sagen: Das brauchen wir. Deshalb fragen wir vorher.
+WerkstattOS ist ein Produkttest von Werkbank, einem Startup-Studio. Unser Maskottchen Manni steht für die Meister, die lieber schrauben als Zettel suchen. Gebaut wird erst, wenn genug Werkstätten sagen: Das brauchen wir. Deshalb fragen wir vorher.
 
 ## Welches Paket würde passen?
 

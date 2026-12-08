@@ -88,7 +88,7 @@ def main():
     # 4) llms.txt
     def sect(pfx, tools_only):
         return [e for e in entries if e[0].startswith(pfx) and ((e[0] in TOOLS) == tools_only) and e[0] not in ("de/index.html", "us/index.html", "links.html") and not e[0].endswith("llms.txt")]
-    L = ["# Werkbank Tools", "", "> Free, no-signup web tools from Werkbank, a small startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.", "",
+    L = ["# Werkbank Tools", "", "> Free, no-signup web tools from Werkbank, a startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.", "",
          "Each page has a markdown copy: replace .html with .md.", "",
          "## Start here", "",
          "- [Werkbank home: free web suite, plans and the full list of everything we build](https://werkbank-tools.github.io/): Free browser tools (Helm Lite, Enge Lite, Beacon / Post-Maxer Lite, Startup CFO Lite), plans (Free web suite $0; single app: Helm Mail $19/mo, Helm Desktop, Enge, Beacon or Startup CFO $49/mo; all-apps bundle $199/mo; Own the apps $2,000 one-time; White-label custom quote from $10k), and a list of every product, free tool, guide and waitlist.",
