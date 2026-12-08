@@ -76,6 +76,10 @@ Each page has a markdown copy: replace .html with .md.
 
 ## For AI agents (MCP)
 
+<!-- bd:hosted -->
+Hosted (streamable HTTP, no key, no account): https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp · OpenAPI: https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json · Server card: https://werkbank-tools.github.io/.well-known/mcp.json · Full text of every page: https://werkbank-tools.github.io/llms-full.txt
+<!-- /bd:hosted -->
+
 All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (latest version on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp. Run it with `npx -y @ksystemnotifications/werkbank-mcp`.
 
 Tools (16): inboxchef_reply, eigenbeleg_build, missing_receipts_checklist, erechnung_2027_check, bewirtungsbeleg_build, nec_1099_check, nec_1099_batch_check, w9_request_email, food_cost_calc, allergen_label_text, kfz_kva_build, kleinunternehmer_check, goae_kuerzung_check, goae_faktor_rechner, bot_handoff_pack, bot_gate_check.

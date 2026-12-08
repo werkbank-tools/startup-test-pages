@@ -36,3 +36,9 @@ Nein. Das Tool fragt keine Patientendaten ab und speichert nichts.
 Die Checkliste bezieht sich auf die derzeit gültige GOÄ. Wenn eine neue Fassung in Kraft tritt, aktualisieren wir sie.
 
 ## Passende Ratgeber
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `goae_kuerzung_check`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

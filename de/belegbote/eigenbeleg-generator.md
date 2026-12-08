@@ -36,3 +36,9 @@ Ein vollständiger, plausibler Eigenbeleg wird in Ausnahmefällen üblicherweise
 Nein. Nur Ihr Name bzw. Firmenname wird lokal im Browser gemerkt.
 
 ## Passende Ratgeber
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `eigenbeleg_build`, `missing_receipts_checklist`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

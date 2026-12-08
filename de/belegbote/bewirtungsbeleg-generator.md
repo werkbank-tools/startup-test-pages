@@ -38,3 +38,9 @@ Nein. Nur der Name der bewirtenden Person wird lokal in Ihrem Browser gemerkt.
 ## Mehr kostenlose Werkzeuge
 
 Werkbank › Alle Werkzeuge › Bewirtungsbeleg-Generator
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `bewirtungsbeleg_build`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

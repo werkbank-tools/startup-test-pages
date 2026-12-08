@@ -36,3 +36,9 @@ Es deckt Zutatenverzeichnis mit Allergen-Hervorhebung, Nettofüllmenge, Verbrauc
 Nein. Alles bleibt in Ihrem Browser und ist nach dem Schließen weg.
 
 ## Passende Ratgeber
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `food_cost_calc`, `allergen_label_text`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

@@ -134,6 +134,13 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="noprint"><h2>Häufige Fragen</h2><div class="faq"><details><summary>Wie wird der GOÄ-Betrag berechnet?</summary><p>Punktzahl × Punktwert (5,82873 Cent) × Steigerungsfaktor. Beispiel: 150 Punkte × 2,3 = 20,11 €.</p></details><details><summary>Ab wann brauche ich eine Begründung?</summary><p>Über dem Schwellenwert (2,3 bei persönlichen, 1,8 bei technischen, 1,15 bei Laborleistungen) muss die Rechnung eine verständliche, leistungsbezogene Begründung enthalten (§ 12 Abs. 3 GOÄ).</p></details><details><summary>Was gilt über dem Höchstsatz?</summary><p>Über 3,5 (bzw. 2,5 und 1,3) ist eine vor der Leistung getroffene schriftliche Honorarvereinbarung nach § 2 GOÄ nötig.</p></details><details><summary>Werden Daten gespeichert?</summary><p>Nein. Bitte geben Sie ohnehin keine Patientendaten ein; der Rechner braucht nur Zahlen.</p></details></div>
 <h2>Mehr kostenlose Werkzeuge</h2><div class="links"><a href="/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html">GOÄ-Kürzungs-Checkliste<span>PKV hat gekürzt? Prüfpunkte und Antwortschreiben.</span></a><a href="/startup-test-pages/de/abrechnungslotse/goae-steigerungsfaktor-begruendung.html">Steigerungsfaktor begründen<span>Was eine gute Begründung enthält.</span></a><a href="/startup-test-pages/de/abrechnungslotse/goae-rechnung-pflichtangaben.html">GOÄ-Rechnung: Pflichtangaben<span>Alle Angaben nach § 12 GOÄ.</span></a></div></div>
 <p class="crumbs noprint"><a href="https://werkbank-tools.github.io/">Werkbank</a> › <a href="/startup-test-pages/">Alle Werkzeuge</a> › GOÄ-Faktor-Rechner</p>
+<!-- bd:agents -->
+<aside class="noprint" id="ai-agents" lang="de" style="margin:28px 0 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-left:4px solid #F28C28;border-radius:8px;font-size:14px;line-height:1.55">
+<h2 style="margin:0 0 6px;font-size:16px">Für KI-Agenten</h2>
+<p style="margin:0 0 8px">Dieses Werkzeug gibt es auch als Tool für KI-Assistenten und Agenten: <code style="background:rgba(127,127,127,.14);border-radius:4px;padding:1px 5px;font-size:.92em;white-space:nowrap">goae_faktor_rechner</code> auf unserem gehosteten MCP-Server, ohne Schlüssel und ohne Konto. Nichts wird gespeichert.</p>
+<p style="margin:0">MCP-Server: <code style="background:rgba(127,127,127,.14);border-radius:4px;padding:1px 5px;font-size:.92em;word-break:break-all">https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp</code> · <a href="https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json">OpenAPI</a> · <a href="https://www.npmjs.com/package/@ksystemnotifications/werkbank-mcp">npm</a> · <a href="https://github.com/werkbank-tools/werkbank-mcp">GitHub</a> · <a href="/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.md">Textfassung dieser Seite</a> · <a href="https://werkbank-tools.github.io/llms.txt">llms.txt</a></p>
+</aside>
+<!-- /bd:agents -->
 </main>
 <script>
 var $=function(id){return document.getElementById(id);};
@@ -171,7 +178,7 @@ render();
 window.werkbankTool={name:'goae_faktor_rechner',description:'Compute a German GOÄ fee from points and multiplier (Punktwert 5.82873 cents) and say whether a written justification or fee agreement is needed. General information, no legal advice. Never enter patient data.',inputSchema:{type:'object',properties:{punktzahl:{type:'number'},faktor:{type:'number'},leistungsart:{type:'string',enum:['persoenlich','technisch','labor']}}},run:function(a){a=a||{};if(a.leistungsart&&TIERS[a.leistungsart])$('la').value=a.leistungsart;if(a.punktzahl!==undefined)$('pts').value=String(a.punktzahl);$('fk').value=a.faktor!==undefined?String(a.faktor).replace('.',','):String(TIERS[$('la').value].s).replace('.',',');return render();}};
 
 </script>
-<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
+<script src="/startup-test-pages/assets/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/abrechnungslotse/index.html">AbrechnungsLotse</a><a href="/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html">GOÄ-Faktor-Rechner</a></div>
 <div>AbrechnungsLotse ist ein Arbeitstitel und ein Produkttest von Werkbank, einem Startup-Studio. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>

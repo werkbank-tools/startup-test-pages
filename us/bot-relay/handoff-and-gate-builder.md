@@ -42,3 +42,9 @@ No. Everything runs in your browser.
 ## More free tools
 
 Werkbank › All tools › Handoff & Gate Builder
+
+<!-- bd:agents -->
+## For AI agents
+
+This tool is also available as the MCP tool `bot_handoff_pack`, `bot_gate_check`: hosted server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (no key, no account), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

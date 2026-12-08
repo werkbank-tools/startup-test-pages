@@ -133,6 +133,13 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="noprint"><h2>Häufige Fragen</h2><div class="faq"><details><summary>Welche Grenzen gelten seit 2025?</summary><p>Vorjahresumsatz höchstens 25.000 € netto und im laufenden Jahr höchstens 100.000 € netto. Wird die 100.000-€-Grenze überschritten, gilt sofort die Regelbesteuerung.</p></details><details><summary>Was gilt im Gründungsjahr?</summary><p>Im Gründungsjahr gilt die Grenze von 25.000 € netto. Der Umsatz, mit dem sie überschritten wird, unterliegt bereits der Umsatzsteuer.</p></details><details><summary>Was schreibe ich auf die Rechnung?</summary><p>Zum Beispiel: „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“</p></details><details><summary>Werden meine Angaben gespeichert?</summary><p>Nein. Die Berechnung läuft nur in Ihrem Browser.</p></details></div>
 <h2>Mehr kostenlose Werkzeuge</h2><div class="links"><a href="/startup-test-pages/de/werkstattos/kostenvoranschlag-generator.html">Kfz-KVA-Generator<span>Kostenvoranschlag in 2 Minuten, mit § 19-Option.</span></a><a href="/startup-test-pages/de/belegbote/e-rechnung-2027-pflicht-checker.html">E-Rechnung-Pflicht-Checker<span>Ab 2027 oder 2028? In 30 Sekunden geprüft.</span></a><a href="/startup-test-pages/de/belegbote/eigenbeleg-generator.html">Eigenbeleg-Generator<span>Beleg verloren? In einer Minute als PDF.</span></a></div></div>
 <p class="crumbs noprint"><a href="https://werkbank-tools.github.io/">Werkbank</a> › <a href="/startup-test-pages/">Alle Werkzeuge</a> › Kleinunternehmer-Rechner</p>
+<!-- bd:agents -->
+<aside class="noprint" id="ai-agents" lang="de" style="margin:28px 0 8px;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-left:4px solid #F28C28;border-radius:8px;font-size:14px;line-height:1.55">
+<h2 style="margin:0 0 6px;font-size:16px">Für KI-Agenten</h2>
+<p style="margin:0 0 8px">Dieses Werkzeug gibt es auch als Tool für KI-Assistenten und Agenten: <code style="background:rgba(127,127,127,.14);border-radius:4px;padding:1px 5px;font-size:.92em;white-space:nowrap">kleinunternehmer_check</code> auf unserem gehosteten MCP-Server, ohne Schlüssel und ohne Konto. Nichts wird gespeichert.</p>
+<p style="margin:0">MCP-Server: <code style="background:rgba(127,127,127,.14);border-radius:4px;padding:1px 5px;font-size:.92em;word-break:break-all">https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp</code> · <a href="https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json">OpenAPI</a> · <a href="https://www.npmjs.com/package/@ksystemnotifications/werkbank-mcp">npm</a> · <a href="https://github.com/werkbank-tools/werkbank-mcp">GitHub</a> · <a href="/startup-test-pages/de/werkstattos/kleinunternehmer-grenzen-rechner.md">Textfassung dieser Seite</a> · <a href="https://werkbank-tools.github.io/llms.txt">llms.txt</a></p>
+</aside>
+<!-- /bd:agents -->
 </main>
 <script>
 var $=function(id){return document.getElementById(id);};
@@ -166,7 +173,7 @@ render();
 window.werkbankTool={name:'kleinunternehmer_check',description:'Check the German small-business VAT exemption (§ 19 UStG, 2025 rules: 25,000 EUR prior year / 100,000 EUR current year, net). General information, no tax advice.',inputSchema:{type:'object',properties:{prior_year_net_eur:{type:'string'},current_year_net_eur:{type:'string'},founded_this_year:{type:'boolean'}}},run:function(a){a=a||{};if(a.prior_year_net_eur!==undefined)$('p').value=String(a.prior_year_net_eur);if(a.current_year_net_eur!==undefined)$('c').value=String(a.current_year_net_eur);$('n').checked=!!a.founded_this_year;return render();}};
 
 </script>
-<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
+<script src="/startup-test-pages/assets/webmcp_snippet.js" defer></script>
 <footer><div class="wrap">
 <div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/08-werkstattos.html">WerkstattOS</a><a href="/startup-test-pages/de/werkstattos/kleinunternehmer-grenzen-rechner.html">Kleinunternehmer-Rechner</a></div>
 <div>WerkstattOS ist ein Arbeitstitel und ein Produkttest von Werkbank, einem Startup-Studio. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>

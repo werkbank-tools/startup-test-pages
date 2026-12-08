@@ -64,3 +64,9 @@ Nein. Die Berechnung läuft nur in Ihrem Browser.
 ## Mehr kostenlose Werkzeuge
 
 Werkbank › Alle Werkzeuge › Kleinunternehmer-Rechner
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `kleinunternehmer_check`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

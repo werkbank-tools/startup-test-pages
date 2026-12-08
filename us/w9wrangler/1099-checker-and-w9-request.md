@@ -38,3 +38,9 @@ Yes, free and no signup.
 No. Everything stays in your browser.
 
 ## Related guides
+
+<!-- bd:agents -->
+## For AI agents
+
+This tool is also available as the MCP tool `nec_1099_check`, `nec_1099_batch_check`, `w9_request_email`: hosted server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (no key, no account), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->

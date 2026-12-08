@@ -42,3 +42,9 @@ Nein. Bitte geben Sie ohnehin keine Patientendaten ein; der Rechner braucht nur 
 ## Mehr kostenlose Werkzeuge
 
 Werkbank › Alle Werkzeuge › GOÄ-Faktor-Rechner
+
+<!-- bd:agents -->
+## Für KI-Agenten
+
+Dieses Werkzeug gibt es auch als MCP-Tool `goae_faktor_rechner`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+<!-- /bd:agents -->
