@@ -1,6 +1,6 @@
 # Werkstatt-Journal: so entstehen unsere Tools | Werkbank
 
-> Wie unsere kostenlosen Tools entstehen: Bruno baut die Rechnung, Hugo gestaltet die Seite, Jana testet sie. Kostenvoranschlag, Eigenbeleg, W9 Wrangler.
+> Wie unsere kostenlosen Tools entstehen: Bruno baut die Rechnung, Hugo gestaltet die Seite, Jana testet sie. Kostenvoranschlag, Eigenbeleg, W9 Wrangler, Gesundheitsgeschichten, Vitruvian.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkbank/werkstatt-journal.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
