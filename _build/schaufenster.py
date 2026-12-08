@@ -87,9 +87,13 @@ def main():
         entries.append((rel, t, d, mdurl))
     # 4) llms.txt
     def sect(pfx, tools_only):
-        return [e for e in entries if e[0].startswith(pfx) and ((e[0] in TOOLS) == tools_only)]
+        return [e for e in entries if e[0].startswith(pfx) and ((e[0] in TOOLS) == tools_only) and e[0] not in ("de/index.html", "us/index.html", "links.html") and not e[0].endswith("llms.txt")]
     L = ["# Werkbank Tools", "", "> Free, no-signup web tools from Werkbank, a small startup studio. Tools for Germany (German) and the US (English). Everything runs in the browser; nothing is stored on a server.", "",
-         "Each page has a markdown copy: replace .html with .md.", ""]
+         "Each page has a markdown copy: replace .html with .md.", "",
+         "## Start here", "",
+         "- [Werkbank home: free web suite, plans and the full list of everything we build](https://werkbank-tools.github.io/): Free browser tools (Helm Lite, Enge Lite, Beacon / Post-Maxer Lite, Startup CFO Lite), plans (Free, Helm Mail $19/mo waitlist, Helm Desktop $49/mo waitlist, Own the apps $1,999 one-time on request, White-label $10k-$50k), and a list of every product, free tool, guide and waitlist.",
+         "- [Free Web Suite](https://werkbank-tools.github.io/suite.html): Four free tools in the browser. Bring your own AI key; no account.",
+         "- [All tools, guides and waitlists (index)](https://werkbank-tools.github.io/startup-test-pages/): Full index. By country: [Deutschland](https://werkbank-tools.github.io/startup-test-pages/de/index.html), [United States](https://werkbank-tools.github.io/startup-test-pages/us/index.html).", ""]
     for lab, pfx in (("Tools for Germany (Deutsch)", "de/"), ("US tools (English)", "us/")):
         L += ["## " + lab, ""] + ["- [%s](%s): %s" % (t, BASE + r, LLMS_DESC.get(r, d)) for r, t, d, _ in sect(pfx, True)] + [""]
     L += ["## Guides", ""] + ["- [%s](%s): %s" % (t, BASE + (r[:-10] if r == "de/helm/index.html" else r), d) for r, t, d, _ in sect("", False)] + [""]
