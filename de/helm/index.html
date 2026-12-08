@@ -134,7 +134,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="helm-de";
-var CONSENT="DOI-Einwilligung Warteliste helm-de v2026-12-07";
+var CONSENT="Einwilligung Warteliste: einmalige E-Mail zum Start helm-de v2026-12-07";
 var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben d\u00fcrfen.",net:"Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.",wait:"Wird gesendet \u2026"};
 var TIERS={"tier2-mail": {"event": "signup-helm-tier2", "label": "Sie fragen Zugang zu Helm Mail an. Regulärer Testpreis €19/Monat; Gründerpreis €14,25/Monat (25 % Rabatt auf die ersten 12 Monate für die ersten 100 Kunden). Es wird nichts abgebucht; ein Kauf ist auf dieser Seite noch nicht möglich."}, "tier3-desktop": {"event": "signup-helm-tier3", "label": "Sie fragen Zugang zu Helm Desktop an. Regulärer Testpreis €49/Monat; Gründerpreis €36,75/Monat (25 % Rabatt auf die ersten 12 Monate für die ersten 100 Kunden). Es wird nichts abgebucht; ein Kauf ist auf dieser Seite noch nicht möglich."}};
 var LANG="de";
@@ -148,7 +148,7 @@ window.pickTier=function(name){document.querySelectorAll('[data-tier]').forEach(
   if(!document.getElementById('consent').checked){err.textContent=MSG.consent;return;}
   if(document.getElementById('hpField').value){return;}
   var q=new URLSearchParams(location.search); var tier=document.getElementById('tierField').value;
-  var rec={_subject:'Warteliste '+IDEA+(tier?' ['+tier+']':'')+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:tier,offer:document.getElementById('offerField').value,email:email,task:document.getElementById('task').value.trim().slice(0,200),consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA+(tier?' ['+tier+']':''),_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:tier,offer:document.getElementById('offerField').value,email:email,task:document.getElementById('task').value.trim().slice(0,200),consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
   btn=document.getElementById('wlBtn'); label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)

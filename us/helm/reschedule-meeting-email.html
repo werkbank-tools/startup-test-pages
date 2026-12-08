@@ -152,7 +152,7 @@ Alex</div>
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="inboxchef-en";
-var CONSENT="Double opt-in consent waitlist inboxchef-en v2026-12-02";
+var CONSENT="Waitlist consent: email once at launch inboxchef-en v2026-12-02";
 var MSG={mail:"Please enter a valid email address.",consent:"Please tick the box so we're allowed to email you.",net:"Sending did not work. Please try again in a few minutes or email us directly at ksystemnotifications@gmail.com.",wait:"Sending\u2026"};
 var TIERS={"tier2-mail": {"event": "signup-inboxchef-tier2", "label": "You're joining the waitlist for Tier 2 · Mail. Regular test price $19/mo; founding price $14.25/mo (25% off your first 12 months for the first 100 customers). Nothing is charged; no purchase is possible on this site."}, "tier3-desktop": {"event": "signup-inboxchef-tier3", "label": "You're joining the waitlist for Tier 3 · Desktop. Regular test price $49/mo; founding price $36.75/mo (25% off your first 12 months for the first 100 customers). Nothing is charged; no purchase is possible on this site."}};
 var LANG="en";
@@ -166,7 +166,7 @@ window.pickTier=function(name){document.querySelectorAll('[data-tier]').forEach(
   if(!document.getElementById('consent').checked){err.textContent=MSG.consent;return;}
   if(document.getElementById('hpField').value){return;}
   var q=new URLSearchParams(location.search);
-  var rec={_subject:'Warteliste '+IDEA+(document.getElementById('tierField').value?' ['+document.getElementById('tierField').value+']':'')+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA+(document.getElementById('tierField').value?' ['+document.getElementById('tierField').value+']':''),_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
   btn=document.getElementById('wlBtn'); label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)

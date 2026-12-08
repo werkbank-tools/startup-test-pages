@@ -137,7 +137,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="belegbote";
-var CONSENT="DOI-Einwilligung Warteliste belegbote v2026-12-02";
+var CONSENT="Einwilligung Warteliste: einmalige E-Mail zum Start belegbote v2026-12-02";
 var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben d\u00fcrfen.",net:"Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.",wait:"Wird gesendet \u2026"};
 window.pickTier=function(name){document.querySelectorAll('.tier').forEach(function(t){t.classList.toggle('selected',t.dataset.tier===name);t.setAttribute('aria-pressed',t.dataset.tier===name?'true':'false');});document.getElementById('tierField').value=name;};
 document.getElementById('wl').addEventListener('submit',function(e){
@@ -148,7 +148,7 @@ document.getElementById('wl').addEventListener('submit',function(e){
   if(!document.getElementById('consent').checked){err.textContent=MSG.consent;return;}
   if(document.getElementById('hpField').value){return;}
   var q=new URLSearchParams(location.search);
-  var rec={_subject:'Warteliste '+IDEA+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA,_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
   var btn=document.getElementById('wlBtn'); var label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)

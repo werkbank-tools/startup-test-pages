@@ -334,7 +334,7 @@ window.werkbankTool={name:'kfz_kva_build',description:'Build a German car-worksh
 
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA='werkstattos';
-var CONSENT='DOI-Einwilligung Warteliste werkstattos v2026-12-02';
+var CONSENT='Einwilligung Warteliste: einmalige E-Mail zum Start werkstattos v2026-12-02';
 $('kvaWl').addEventListener('submit',function(e){
   e.preventDefault();
   var err=$('kvaErr'); err.textContent='';
@@ -343,7 +343,7 @@ $('kvaWl').addEventListener('submit',function(e){
   if(!$('kvaConsent').checked){err.textContent='Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben dürfen.';return;}
   if($('kvaHp').value){return;}
   var q=new URLSearchParams(location.search);
-  var rec={_subject:'Warteliste '+IDEA+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:$('kvaTier').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
+  var rec={_subject:'Warteliste '+IDEA,_replyto:email,_template:'table',idea:IDEA,status:'waitlist-consented',tier:$('kvaTier').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
   var btn=$('kvaWlBtn'); var label=btn.textContent; btn.disabled=true; btn.textContent='Wird gesendet …';
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
   window.WerkbankWaitlist.send(CAPTURE_URL, rec)
