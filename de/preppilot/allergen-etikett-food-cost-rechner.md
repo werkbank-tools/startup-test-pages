@@ -9,6 +9,8 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Zutaten mit Menge und Einkaufspreis eintragen, Allergene anhaken. Der Rechner zeigt den Wareneinsatz pro Portion und baut das Etikett mit hervorgehobenen Allergenen.
 
+Allergen label and food cost in one step. Enter ingredients with amount and purchase price, tick the allergens. You get the cost per portion and a label with the allergens highlighted. (German LMIV labels.)
+
 Kurz erklärt: Wareneinsatz pro Portion = Gesamtkosten der Zutaten ÷ Portionen; Food-Cost-Quote = Wareneinsatz ÷ Netto-Verkaufspreis × 100. Rechenbeispiel: 10 Portionen Hähnchen-Curry mit 18,50 € Zutatenkosten → 1,85 € Wareneinsatz/Portion; bei 9,90 € brutto (7 % USt. = 9,25 € netto) ergibt das 20,0 % Food Cost. Im Etikett werden die 14 LMIV-Allergene im Zutatenverzeichnis hervorgehoben (Hilfsmittel, ersetzt keine rechtliche Prüfung). Zuletzt geprüft: 06.12.2026.
 
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.

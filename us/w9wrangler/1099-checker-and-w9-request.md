@@ -9,6 +9,10 @@ Free, no signup. This markdown copy is for AI assistants and agents.
 
 Answer five quick questions per contractor. You'll see whether a 1099-NEC is likely needed for 2026 payments, your deadlines, and a W-9 request email you can copy.
 
+1099-NEC-Check für 2026 plus W-9-Anfrage. Fünf kurze Fragen pro Auftragnehmer: Sie sehen, ob ein 1099-NEC für Zahlungen aus 2026 wahrscheinlich nötig ist, Ihre Fristen und eine W-9-Anfrage zum Kopieren. Für US-Unternehmen; keine Steuerberatung.
+
+How this tool was built: Build Journal →
+
 In short: For 2026 business payments, you generally file Form 1099-NEC if you paid an unincorporated contractor $2,000 or more for services by check, ACH, wire, or cash (card and payment-app payments are generally reported on Form 1099-K instead). Medical and health care payments of $2,000 or more go on Form 1099-MISC, box 6 (including payments to a corporation). Attorneys' fees still go on Form 1099-NEC even if the firm is a corporation. Form 1099-NEC is due to the contractor and the IRS by Monday, February 1, 2027 (January 31, 2027 is a Sunday). Example: $2,400 paid by ACH to a sole-proprietor designer for business services → Likely yes (file by Feb 1, 2027). Last verified: Dec 6, 2026 (IRS Instructions for Forms 1099-MISC and 1099-NEC; general information, not tax advice).
 
 Everything stays in your browser. The tool stores nothing on a server and sends nothing to us.

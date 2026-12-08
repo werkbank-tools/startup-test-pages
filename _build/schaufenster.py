@@ -12,7 +12,8 @@ TOOLS = {  # the generator pages (one per tool); everything else is a guide page
  "de/helm/antwort-vorlagen-generator.html", "de/belegbote/eigenbeleg-generator.html",
  "de/preppilot/allergen-etikett-food-cost-rechner.html", "de/werkstattos/kostenvoranschlag-generator.html",
  "de/abrechnungslotse/goae-kuerzung-checkliste.html", "us/inboxchef/email-reply-generator.html",
- "us/w9wrangler/1099-checker-and-w9-request.html"}
+ "us/w9wrangler/1099-checker-and-w9-request.html",
+ "de/belegbote/e-rechnung-2027-pflicht-checker.html", "de/belegbote/bewirtungsbeleg-generator.html", "de/werkstattos/kleinunternehmer-grenzen-rechner.html", "de/abrechnungslotse/goae-faktor-rechner.html", "us/bot-relay/handoff-and-gate-builder.html"}
 
 MCP_TOOLS = ["inboxchef_reply", "eigenbeleg_build", "missing_receipts_checklist", "erechnung_2027_check", "bewirtungsbeleg_build",
  "nec_1099_check", "nec_1099_batch_check", "w9_request_email", "food_cost_calc", "allergen_label_text", "kfz_kva_build",

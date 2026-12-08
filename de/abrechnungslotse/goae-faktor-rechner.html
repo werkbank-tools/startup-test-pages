@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOÄ-Faktor-Rechner: Betrag, Schwellenwert, Höchstsatz | AbrechnungsLotse</title>
+<meta name="description" content="GOÄ-Betrag aus Punktzahl und Steigerungsfaktor berechnen (Punktwert 5,82873 Cent). Zeigt Schwellenwert, Höchstsatz und ob eine Begründung oder Honorarvereinbarung nötig ist. Kostenlos, ohne Patientendaten.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html">
+<meta name="theme-color" content="#0A1626">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="GOÄ-Faktor-Rechner: Betrag, Schwellenwert, Höchstsatz | AbrechnungsLotse"><meta property="og:description" content="GOÄ-Betrag aus Punktzahl und Steigerungsfaktor berechnen (Punktwert 5,82873 Cent). Zeigt Schwellenwert, Höchstsatz und ob eine Begründung oder Honorarvereinbarung nötig ist. Kostenlos, ohne Patientendaten."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html">
+<meta property="og:site_name" content="AbrechnungsLotse">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><path d='M2 17h7l3-8 5 15 3-7h10' fill='none' stroke='%2362B8FF' stroke-width='3.5'/></svg>">
+<style>
+:root{--bg:#0A1626;--panel:#102138;--line:#22395A;--accent:#62B8FF;--accent2:#C9A227;--text:#EDF3FA;--muted:#A6B7CC;--ink:#06121F}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Sans 3','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:800;font-size:20px;letter-spacing:.2px}
+.brand svg{width:30px;height:30px;flex-shrink:0}
+.studio{font-size:12px;color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+nav.top a{color:var(--muted);text-decoration:none}
+nav.top a:hover{color:var(--accent)}
+.hero{padding:44px 0 18px}
+.kicker{color:var(--accent);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:700}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:12px 0 14px}
+h2{font-size:25px;line-height:1.25;margin:40px 0 12px}
+h3{font-size:19px;margin:24px 0 8px}
+.promise{font-size:19px;color:var(--text);opacity:.92}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);padding:13px 20px;border-radius:10px;font-weight:800;text-decoration:none;border:none;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.demo-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card .l{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--accent)}
+.card .v{font-size:21px;font-weight:800;margin:4px 0}
+.card .s{font-size:14px;color:var(--muted)}
+ul.ticks{list-style:none;padding:0}
+ul.ticks li{padding-left:28px;position:relative;margin:8px 0}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:9px;width:12px;height:12px;border-radius:3px;background:var(--accent)}
+.tiers{display:flex;flex-wrap:wrap;gap:12px}
+.tier{flex:1;min-width:200px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;text-align:left;color:var(--text);font-family:inherit;font-size:15px}
+.tier.selected{border-color:var(--accent)}
+.tier h3{margin:2px 0;color:var(--accent)}
+.tier .price{font-size:22px;font-weight:800}
+.tier .price small{font-size:13px;font-weight:600;color:var(--muted)}
+.fbadge{display:inline-block;margin:2px 0 4px;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
+.foffer{border-left:4px solid var(--accent);background:var(--panel);border-radius:10px;padding:12px 16px;margin:12px 0}
+.foffer strong{color:var(--accent)}
+.small{font-size:13px;color:var(--muted)}
+.who{border-left:4px solid var(--accent)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.formbox{background:var(--panel);border:2px solid var(--accent);border-radius:14px;padding:22px;margin:28px 0}
+label{font-size:15px;display:block}
+input,select,textarea{width:100%;padding:11px 12px;margin:6px 0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px;font-family:inherit}
+input[type=checkbox]{width:auto;margin:4px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);line-height:1.45;margin-bottom:14px}
+.err{color:var(--text);font-size:15px;min-height:0}.err:not(:empty){display:block;background:var(--panel);border:1px solid var(--accent);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.ok{display:none;font-size:17px}
+.ok strong{color:var(--accent)}
+.hp{position:absolute;left:-5000px;height:1px;width:1px;overflow:hidden}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.links a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;text-decoration:none;color:var(--text)}
+.links a span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.crumbs{font-size:13px;color:var(--muted);margin-top:22px}
+.crumbs a{color:var(--muted)}
+article p,article li{max-width:72ch}
+.note{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;font-size:14.5px;color:var(--muted)}
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+table.t th,table.t td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+table.t th{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.8px}
+.tpl{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:22px 0 40px;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  header.top,footer,.noprint,.btns,.formbox,nav,.crumbs,.presets,.kva-actions{display:none!important}
+  .printarea{display:block!important;color:#000;background:#fff!important}
+  .printarea *{color:#000!important;border-color:#333!important;background:#fff!important}
+}
+.res{border-left:4px solid var(--accent);background:var(--bg);border-radius:10px;padding:14px 16px;margin:12px 0}
+.res .big{font-size:21px;font-weight:800;color:var(--accent)}
+.pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.6px;padding:3px 10px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);margin-right:6px}
+.pill.bad{border-color:#E5484D;color:#FF8A8D}.pill.warn{border-color:var(--accent2);color:var(--accent2)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.checkrow{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:6px 0}
+.checkrow input{width:auto;margin:5px 0 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GOÄ-Faktor-Rechner: Betrag, Schwellenwert, Höchstsatz | AbrechnungsLotse", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html", "inLanguage": "de", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "Werkbank", "description": "Startup-Studio / startup studio"}, "description": "GOÄ-Betrag aus Punktzahl und Steigerungsfaktor berechnen (Punktwert 5,82873 Cent). Zeigt Schwellenwert, Höchstsatz und ob eine Begründung oder Honorarvereinbarung nötig ist. Kostenlos, ohne Patientendaten."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie wird der GOÄ-Betrag berechnet?", "acceptedAnswer": {"@type": "Answer", "text": "Punktzahl × Punktwert (5,82873 Cent) × Steigerungsfaktor. Beispiel: 150 Punkte × 2,3 = 20,11 €."}}, {"@type": "Question", "name": "Ab wann brauche ich eine Begründung?", "acceptedAnswer": {"@type": "Answer", "text": "Über dem Schwellenwert (2,3 bei persönlichen, 1,8 bei technischen, 1,15 bei Laborleistungen) muss die Rechnung eine verständliche, leistungsbezogene Begründung enthalten (§ 12 Abs. 3 GOÄ)."}}, {"@type": "Question", "name": "Was gilt über dem Höchstsatz?", "acceptedAnswer": {"@type": "Answer", "text": "Über 3,5 (bzw. 2,5 und 1,3) ist eine vor der Leistung getroffene schriftliche Honorarvereinbarung nach § 2 GOÄ nötig."}}, {"@type": "Question", "name": "Werden Daten gespeichert?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Bitte geben Sie ohnehin keine Patientendaten ein; der Rechner braucht nur Zahlen."}}]}</script>
+<link rel="alternate" type="text/markdown" href="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.md">
+</head>
+<body><header class="top"><div class="wrap">
+<a class="brand" href="/startup-test-pages/de/abrechnungslotse/index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h7l3-8 5 15 3-7h10" fill="none" stroke="#62B8FF" stroke-width="3.5"/></svg><span>AbrechnungsLotse<br><span class="studio">Ein Test von Werkbank</span></span></a>
+<nav class="top"><a href="/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html">Faktor-Rechner</a><a href="/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html">Kürzungs-Checkliste</a><a href="/startup-test-pages/de/abrechnungslotse/index.html#warteliste">Warteliste</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero noprint">
+<div class="kicker">Kostenloser GOÄ-Rechner</div>
+<h1>GOÄ-Faktor-Rechner</h1>
+<p class="promise">Punktzahl und Faktor eintragen. Sie sehen den Betrag, Schwellenwert und Höchstsatz, und ob die Rechnung eine Begründung oder eine Honorarvereinbarung braucht.</p>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>Kurz erklärt:</b> GOÄ-Betrag aus Punktzahl und Steigerungsfaktor berechnen (Punktwert 5,82873 Cent). Zeigt Schwellenwert, Höchstsatz und ob eine Begründung oder Honorarvereinbarung nötig ist. Kostenlos, ohne Patientendaten.</p></aside>
+<p class="small" lang="en" data-wb-bilingual="1" style="font-style:italic">German GOÄ fee calculator: points × 5.82873 cents × multiplier, with threshold and maximum. No patient data. Not legal advice.</p>
+<p class="small">Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.</p>
+</section>
+<div class="panel noprint" id="f">
+<h2 style="margin-top:0">Leistung</h2>
+<p class="small">Keine Patientendaten eingeben. Sie brauchen nur Punktzahl und Faktor.</p>
+<div class="grid3">
+<label>Leistungsart<select id="la"><option value="persoenlich">Persönliche ärztliche Leistung (2,3 / 3,5)</option><option value="technisch">Medizinisch-technisch, Abschn. A, E, O (1,8 / 2,5)</option><option value="labor">Labor, Abschn. M (1,15 / 1,3)</option></select></label>
+<label>Punktzahl (aus dem GOÄ-Verzeichnis)<input id="pts" inputmode="decimal" value="150"></label>
+<label>Steigerungsfaktor<input id="fk" inputmode="decimal" value="2,3"></label>
+</div>
+<p class="small">Schnell wählen: <button type="button" class="btn ghost" style="padding:5px 11px;font-size:14px" data-f="1,0">1,0</button> <button type="button" class="btn ghost" style="padding:5px 11px;font-size:14px" data-f="1,8">1,8</button> <button type="button" class="btn ghost" style="padding:5px 11px;font-size:14px" data-f="2,3">2,3</button> <button type="button" class="btn ghost" style="padding:5px 11px;font-size:14px" data-f="3,5">3,5</button></p>
+<div class="btns"><button type="button" class="btn" id="copyBtn">Ergebnis kopieren</button><button type="button" class="btn ghost" id="printBtn">Drucken / als PDF</button></div>
+</div>
+<div class="panel"><div class="demo-bar noprint"><span>Berechnung</span><span>Punktwert 5,82873 Cent (§ 5 Abs. 1 GOÄ)</span></div><div class="printarea" id="out"></div></div>
+<div class="panel noprint"><p style="margin-top:0">Wurde eine Rechnung von der PKV gekürzt? Die Kürzungs-Checkliste hilft beim Antwortschreiben.</p><a class="btn" href="/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html">Zur Kürzungs-Checkliste</a></div>
+<div class="note noprint">Hinweis: Allgemeine Information zur GOÄ in der gültigen Fassung, keine Rechtsberatung und keine medizinische Beratung. Keine Patientendaten eingeben. Verbindliche Auskünfte geben Ärztekammer, Abrechnungsstelle oder eine Rechtsberatung.</div>
+<div class="noprint"><h2>Häufige Fragen</h2><div class="faq"><details><summary>Wie wird der GOÄ-Betrag berechnet?</summary><p>Punktzahl × Punktwert (5,82873 Cent) × Steigerungsfaktor. Beispiel: 150 Punkte × 2,3 = 20,11 €.</p></details><details><summary>Ab wann brauche ich eine Begründung?</summary><p>Über dem Schwellenwert (2,3 bei persönlichen, 1,8 bei technischen, 1,15 bei Laborleistungen) muss die Rechnung eine verständliche, leistungsbezogene Begründung enthalten (§ 12 Abs. 3 GOÄ).</p></details><details><summary>Was gilt über dem Höchstsatz?</summary><p>Über 3,5 (bzw. 2,5 und 1,3) ist eine vor der Leistung getroffene schriftliche Honorarvereinbarung nach § 2 GOÄ nötig.</p></details><details><summary>Werden Daten gespeichert?</summary><p>Nein. Bitte geben Sie ohnehin keine Patientendaten ein; der Rechner braucht nur Zahlen.</p></details></div>
+<h2>Mehr kostenlose Werkzeuge</h2><div class="links"><a href="/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html">GOÄ-Kürzungs-Checkliste<span>PKV hat gekürzt? Prüfpunkte und Antwortschreiben.</span></a><a href="/startup-test-pages/de/abrechnungslotse/goae-steigerungsfaktor-begruendung.html">Steigerungsfaktor begründen<span>Was eine gute Begründung enthält.</span></a><a href="/startup-test-pages/de/abrechnungslotse/goae-rechnung-pflichtangaben.html">GOÄ-Rechnung: Pflichtangaben<span>Alle Angaben nach § 12 GOÄ.</span></a></div></div>
+<p class="crumbs noprint"><a href="https://werkbank-tools.github.io/">Werkbank</a> › <a href="/startup-test-pages/">Alle Werkzeuge</a> › GOÄ-Faktor-Rechner</p>
+</main>
+<script>
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function numDE(v){if(typeof v==='number')return isFinite(v)?v:0;var s=String(v||'').trim().replace(/[€\s]/g,'');if(s.indexOf(',')>-1)s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');var n=parseFloat(s);return isFinite(n)?n:0;}
+function eur(n){return (isFinite(n)?n:0).toLocaleString('de-DE',{style:'currency',currency:'EUR'});}
+function r2(n){return Math.round((isFinite(n)?n:0)*100)/100;}
+function dfmt(x){var p=String(x||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:'';}
+function iso(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');}
+function copyText(txt,btn){var done=function(){var o=btn.textContent;btn.textContent='✓';setTimeout(function(){btn.textContent=o;},1400);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fb();});}else fb();function fb(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}}
+
+var TIERS={persoenlich:{label:'Persönliche ärztliche Leistung',s:2.3,h:3.5},technisch:{label:'Medizinisch-technische Leistung (Abschnitte A, E, O)',s:1.8,h:2.5},labor:{label:'Laborleistung (Abschnitt M)',s:1.15,h:1.3}};
+var PW=0.0582873;
+function calc(a){
+ var pts=numDE(a.punktzahl);var k=TIERS[a.leistungsart]?a.leistungsart:'persoenlich';var t=TIERS[k];var f=numDE(a.faktor||t.s);
+ var e1=r2(pts*PW),b=r2(pts*PW*f),sb=r2(pts*PW*t.s),hb=r2(pts*PW*t.h),req,lvl;
+ if(f>t.h){lvl='bad';req='Faktor '+String(f).replace('.',',')+' liegt über dem Höchstsatz ('+String(t.h).replace('.',',')+'): vorab schriftliche Honorarvereinbarung nach § 2 GOÄ erforderlich.';}
+ else if(f>t.s){lvl='warn';req='Faktor '+String(f).replace('.',',')+' liegt über dem Schwellenwert ('+String(t.s).replace('.',',')+'): patienten- und leistungsbezogene schriftliche Begründung auf der Rechnung erforderlich (§ 12 Abs. 3 / § 5 Abs. 2 GOÄ).';}
+ else{lvl='ok';req='Faktor '+String(f).replace('.',',')+' liegt bis zum Schwellenwert ('+String(t.s).replace('.',',')+'): keine besondere Begründungspflicht nach § 12 Abs. 3 GOÄ.';}
+ return {t:t,pts:pts,f:f,e1:e1,b:b,sb:sb,hb:hb,req:req,lvl:lvl};
+}
+function render(){
+ var x=calc({punktzahl:$('pts').value,faktor:$('fk').value,leistungsart:$('la').value});
+ if(!x.pts){$('out').innerHTML='<p class="small">Bitte eine Punktzahl eingeben.</p>';return 'Bitte Punktzahl angeben.';}
+ $('out').innerHTML='<div class="res"><div class="small">'+esc(x.t.label)+' · '+x.pts+' Punkte × 5,82873 Cent × Faktor '+String(x.f).replace('.',',')+'</div><div class="big">'+eur(x.b)+'</div><p><span class="pill '+(x.lvl==='ok'?'':x.lvl)+'">'+(x.lvl==='ok'?'OK':x.lvl==='warn'?'Begründung nötig':'Vereinbarung nötig')+'</span>'+esc(x.req)+'</p></div><table class="t"><thead><tr><th>Stufe</th><th>Faktor</th><th>Betrag</th></tr></thead><tbody><tr><td>Einfachsatz</td><td>1,0</td><td>'+eur(x.e1)+'</td></tr><tr><td>Schwellenwert</td><td>'+String(x.t.s).replace('.',',')+'</td><td>'+eur(x.sb)+'</td></tr><tr><td>Höchstsatz</td><td>'+String(x.t.h).replace('.',',')+'</td><td>'+eur(x.hb)+'</td></tr><tr><td><b>Ihr Faktor</b></td><td><b>'+String(x.f).replace('.',',')+'</b></td><td><b>'+eur(x.b)+'</b></td></tr></tbody></table>';
+ return x.t.label+': '+x.pts+' Punkte, Faktor '+String(x.f).replace('.',',')+' = '+eur(x.b)+' | '+x.req;
+}
+function setTier(){var t=TIERS[$('la').value];$('fk').value=String(t.s).replace('.',',');render();}
+$('la').addEventListener('change',setTier);
+$('f').addEventListener('input',render);
+$('copyBtn').onclick=function(){copyText(render(),this);};
+$('printBtn').onclick=function(){render();window.print();};
+document.querySelectorAll('[data-f]').forEach(function(b){b.onclick=function(){$('fk').value=b.getAttribute('data-f');render();};});
+render();
+window.werkbankTool={name:'goae_faktor_rechner',description:'Compute a German GOÄ fee from points and multiplier (Punktwert 5.82873 cents) and say whether a written justification or fee agreement is needed. General information, no legal advice. Never enter patient data.',inputSchema:{type:'object',properties:{punktzahl:{type:'number'},faktor:{type:'number'},leistungsart:{type:'string',enum:['persoenlich','technisch','labor']}}},run:function(a){a=a||{};if(a.leistungsart&&TIERS[a.leistungsart])$('la').value=a.leistungsart;if(a.punktzahl!==undefined)$('pts').value=String(a.punktzahl);$('fk').value=a.faktor!==undefined?String(a.faktor).replace('.',','):String(TIERS[$('la').value].s).replace('.',',');return render();}};
+
+</script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
+<footer><div class="wrap">
+<div class="row"><a href="/startup-test-pages/de/impressum.html">Impressum</a><a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a><a href="/startup-test-pages/de/abrechnungslotse/index.html">AbrechnungsLotse</a><a href="/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html">GOÄ-Faktor-Rechner</a></div>
+<div>AbrechnungsLotse ist ein Arbeitstitel und ein Produkttest von Werkbank, einem Startup-Studio. Inhalte dienen der allgemeinen Information und ersetzen keine Rechts-, Steuer- oder Fachberatung.</div>
+</div></footer>
+<script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="used-event">(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/drucken|pdf|kopier|copy|herunterlad|download|teilen|erstell|generier|pr\u00fcf|check|berechn|build|print|vorlage/i.test(t))return;sent=true;function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-abrechnungslotse',title:'used abrechnungslotse',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
+</body></html>

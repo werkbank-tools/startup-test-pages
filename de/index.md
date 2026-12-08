@@ -19,7 +19,7 @@ WerkstattOS
 
 DE
 
-KVA-Generator
+KVA-Generator Kleinunternehmer-Rechner
 
 4
 
@@ -43,7 +43,7 @@ BelegBote
 
 DE
 
-Eigenbeleg-Generator
+Eigenbeleg-Generator E-Rechnung-Check Bewirtungsbeleg
 
 3
 
@@ -51,7 +51,7 @@ AbrechnungsLotse
 
 DE
 
-Kürzungs-Checkliste
+Kürzungs-Checkliste GOÄ-Faktor-Rechner
 
 3
 

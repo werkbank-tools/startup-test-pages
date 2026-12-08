@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI Agent Handoff &amp; Approval Gate Builder | Werkbank Bot-Relay</title>
+<meta name="description" content="Hand work from one AI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html">
+<meta name="theme-color" content="#121417">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free AI Agent Handoff &amp; Approval Gate Builder | Werkbank Bot-Relay"><meta property="og:description" content="Hand work from one AI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html">
+<meta property="og:site_name" content="Bot-Relay">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='7' cy='16' r='5' fill='%23F28C28'/><circle cx='25' cy='16' r='5' fill='%234DB87A'/><path d='M12 16h8' stroke='%23EEF0F3' stroke-width='3'/></svg>">
+<style>
+:root{--bg:#121417;--panel:#1B1F25;--line:#333A44;--accent:#F28C28;--accent2:#4DB87A;--text:#EEF0F3;--muted:#A9B1BC;--ink:#16120D}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Sans 3','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:800;font-size:20px;letter-spacing:.2px}
+.brand svg{width:30px;height:30px;flex-shrink:0}
+.studio{font-size:12px;color:var(--muted)}
+nav.top{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+nav.top a{color:var(--muted);text-decoration:none}
+nav.top a:hover{color:var(--accent)}
+.hero{padding:44px 0 18px}
+.kicker{color:var(--accent);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:700}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:12px 0 14px}
+h2{font-size:25px;line-height:1.25;margin:40px 0 12px}
+h3{font-size:19px;margin:24px 0 8px}
+.promise{font-size:19px;color:var(--text);opacity:.92}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);padding:13px 20px;border-radius:10px;font-weight:800;text-decoration:none;border:none;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.demo-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px}
+.card .l{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--accent)}
+.card .v{font-size:21px;font-weight:800;margin:4px 0}
+.card .s{font-size:14px;color:var(--muted)}
+ul.ticks{list-style:none;padding:0}
+ul.ticks li{padding-left:28px;position:relative;margin:8px 0}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:9px;width:12px;height:12px;border-radius:3px;background:var(--accent)}
+.tiers{display:flex;flex-wrap:wrap;gap:12px}
+.tier{flex:1;min-width:200px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px;cursor:pointer;text-align:left;color:var(--text);font-family:inherit;font-size:15px}
+.tier.selected{border-color:var(--accent)}
+.tier h3{margin:2px 0;color:var(--accent)}
+.tier .price{font-size:22px;font-weight:800}
+.tier .price small{font-size:13px;font-weight:600;color:var(--muted)}
+.fbadge{display:inline-block;margin:2px 0 4px;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--accent);color:var(--accent)}
+.foffer{border-left:4px solid var(--accent);background:var(--panel);border-radius:10px;padding:12px 16px;margin:12px 0}
+.foffer strong{color:var(--accent)}
+.small{font-size:13px;color:var(--muted)}
+.who{border-left:4px solid var(--accent)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:700}
+.formbox{background:var(--panel);border:2px solid var(--accent);border-radius:14px;padding:22px;margin:28px 0}
+label{font-size:15px;display:block}
+input,select,textarea{width:100%;padding:11px 12px;margin:6px 0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px;font-family:inherit}
+input[type=checkbox]{width:auto;margin:4px 0 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);line-height:1.45;margin-bottom:14px}
+.err{color:var(--text);font-size:15px;min-height:0}.err:not(:empty){display:block;background:var(--panel);border:1px solid var(--accent);border-radius:10px;padding:12px 14px;margin:0 0 14px}
+.ok{display:none;font-size:17px}
+.ok strong{color:var(--accent)}
+.hp{position:absolute;left:-5000px;height:1px;width:1px;overflow:hidden}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.links a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;text-decoration:none;color:var(--text)}
+.links a span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.crumbs{font-size:13px;color:var(--muted);margin-top:22px}
+.crumbs a{color:var(--muted)}
+article p,article li{max-width:72ch}
+.note{background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;font-size:14.5px;color:var(--muted)}
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+table.t th,table.t td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+table.t th{color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:.8px}
+.tpl{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:22px 0 40px;font-size:13.5px;color:var(--muted)}
+footer a{color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
+@media print{
+  html,body{background:#fff!important;color:#000!important}
+  header.top,footer,.noprint,.btns,.formbox,nav,.crumbs,.presets,.kva-actions{display:none!important}
+  .printarea{display:block!important;color:#000;background:#fff!important}
+  .printarea *{color:#000!important;border-color:#333!important;background:#fff!important}
+}
+.res{border-left:4px solid var(--accent);background:var(--bg);border-radius:10px;padding:14px 16px;margin:12px 0}
+.res .big{font-size:21px;font-weight:800;color:var(--accent)}
+.pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.6px;padding:3px 10px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);margin-right:6px}
+.pill.bad{border-color:#E5484D;color:#FF8A8D}.pill.warn{border-color:var(--accent2);color:var(--accent2)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.checkrow{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:6px 0}
+.checkrow input{width:auto;margin:5px 0 0}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Free AI Agent Handoff & Approval Gate Builder | Werkbank Bot-Relay", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://werkbank-tools.github.io/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Werkbank", "description": "Startup-Studio / startup studio"}, "description": "Hand work from one AI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a handoff contract?", "acceptedAnswer": {"@type": "Answer", "text": "A short Markdown brief that tells the next agent the goal, what is done, what comes next, the limits, what it must not do without approval, the evidence, and when to stop."}}, {"@type": "Question", "name": "When does the gate say HOLD_FOR_HUMAN?", "acceptedAnswer": {"@type": "Answer", "text": "For publishing, sending email, posting, git push, spending or deleting without approval, for actions that cannot be undone, and for anything that touches outside users."}}, {"@type": "Question", "name": "When does it say BLOCK?", "acceptedAnswer": {"@type": "Answer", "text": "When personal or sensitive data would go to an outside target."}}, {"@type": "Question", "name": "Is anything stored?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser."}}]}</script>
+<link rel="alternate" type="text/markdown" href="https://werkbank-tools.github.io/startup-test-pages/us/bot-relay/handoff-and-gate-builder.md">
+</head>
+<body><header class="top"><div class="wrap">
+<a class="brand" href="https://werkbank-tools.github.io/"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="7" cy="16" r="5" fill="#F28C28"/><circle cx="25" cy="16" r="5" fill="#4DB87A"/><path d="M12 16h8" stroke="#EEF0F3" stroke-width="3"/><path d="M17 12l4 4-4 4" fill="none" stroke="#EEF0F3" stroke-width="2.5"/></svg><span>Bot-Relay<br><span class="studio">A test by Werkbank</span></span></a>
+<nav class="top"><a href="/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html">Handoff builder</a><a href="https://github.com/werkbank-tools/werkbank-mcp">MCP server</a><a href="https://werkbank-tools.github.io/">Werkbank</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero noprint">
+<div class="kicker">Free tool for AI agent builders</div>
+<h1>Agent handoff and approval gate</h1>
+<p class="promise">Write a clean handoff from one AI agent to the next, and check in one click whether an action may run alone or needs a human yes first.</p>
+<aside class="ai-kurz" style="border:1px solid var(--line,#2B3D70);border-left:4px solid var(--accent,#C9A227);border-radius:6px;padding:10px 14px;margin:14px 0;background:var(--panel,#101E42)"><p style="margin:0"><b>In short:</b> Hand work from one AI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup.</p></aside>
+<p class="small">Everything stays in your browser. The tool stores nothing on a server and sends nothing to us.</p>
+</section>
+<div class="panel noprint" id="hf">
+<h2 style="margin-top:0">1 · Handoff contract</h2>
+<p class="small">When one AI agent hands work to another, the second one should not guess. Fill this in and paste the Markdown into the next agent's prompt. <button type="button" class="btn ghost" style="padding:5px 11px;font-size:14px" id="exBtn">Fill an example</button></p>
+<div class="row2"><label>From agent<input id="from" placeholder="researcher"></label><label>To agent<input id="to" placeholder="builder"></label></div>
+<label>Goal (one sentence)<input id="goal" placeholder="Ship the pricing page update"></label>
+<div class="row2">
+<label>Already done (one per line)<textarea id="done" rows="3"></textarea></label>
+<label>Next actions (one per line)<textarea id="open" rows="3"></textarea></label>
+<label>Constraints (one per line)<textarea id="cons" rows="3"></textarea></label>
+<label>Forbidden without approval (one per line)<textarea id="forb" rows="3" placeholder="Do not publish, send, pay, or delete without explicit human approval"></textarea></label>
+</div>
+<label>Evidence links or file paths (one per line)<textarea id="ev" rows="2"></textarea></label>
+<label>Stop condition<input id="stop" placeholder="Return verified output and wait for human review."></label>
+<div id="hw" style="margin:6px 0 12px"></div>
+<div class="btns"><button type="button" class="btn" id="copyMd">Copy Markdown</button><button type="button" class="btn ghost" id="dlMd">Download handoff.md</button></div>
+</div>
+<div class="panel"><div class="demo-bar"><span>Handoff Markdown</span><span id="tok"></span></div><pre class="tpl" id="md" style="overflow:auto"></pre></div>
+<div class="panel noprint" id="gf">
+<h2 style="margin-top:0">2 · Approval gate</h2>
+<p class="small">Before an agent acts, check whether a human must say yes first.</p>
+<label>Action type<select id="ga"><option value="read_only">Read only</option><option value="edit_local">Edit local files</option><option value="git_push">git push</option><option value="publish">Publish / deploy</option><option value="send_email">Send email</option><option value="post_social">Post on social media</option><option value="spend_money">Spend money</option><option value="delete_data">Delete data</option></select></label>
+<label class="checkrow"><input type="checkbox" id="gr" checked> <span>The action can be undone</span></label>
+<label class="checkrow"><input type="checkbox" id="ge"> <span>It affects outside users or public state</span></label>
+<label class="checkrow"><input type="checkbox" id="gp"> <span>It contains personal or sensitive data</span></label>
+<label class="checkrow"><input type="checkbox" id="gh"> <span>A human already approved this exact action</span></label>
+<div id="gout"></div>
+</div>
+<div class="panel noprint"><p style="margin-top:0">The same two tools run inside agents as MCP calls: <code>bot_handoff_pack</code> and <code>bot_gate_check</code> in the free, open-source werkbank-mcp server (<code>npx -y @ksystemnotifications/werkbank-mcp</code>).</p><a class="btn" href="https://github.com/werkbank-tools/werkbank-mcp">werkbank-mcp on GitHub</a></div>
+<div class="note noprint">Free, stateless multi-agent handoff and safety-gate helper by Werkbank. Nothing is stored or sent to a server. The gate is a simple rule check, not a security guarantee.</div>
+<div class="noprint"><h2>Questions</h2><div class="faq"><details><summary>What is a handoff contract?</summary><p>A short Markdown brief that tells the next agent the goal, what is done, what comes next, the limits, what it must not do without approval, the evidence, and when to stop.</p></details><details><summary>When does the gate say HOLD_FOR_HUMAN?</summary><p>For publishing, sending email, posting, git push, spending or deleting without approval, for actions that cannot be undone, and for anything that touches outside users.</p></details><details><summary>When does it say BLOCK?</summary><p>When personal or sensitive data would go to an outside target.</p></details><details><summary>Is anything stored?</summary><p>No. Everything runs in your browser.</p></details></div>
+<h2>More free tools</h2><div class="links"><a href="/startup-test-pages/us/inboxchef/email-reply-generator.html">Email Reply Generator<span>Decline, reschedule or follow up in seconds.</span></a><a href="/startup-test-pages/us/w9wrangler/1099-checker-and-w9-request.html">1099-NEC Checker + W-9 Request<span>The $2,000 threshold for 2026 payments.</span></a><a href="https://werkbank-tools.github.io/suite.html">Free Web Suite<span>Helm Lite, Enge Lite, Beacon Lite, Startup CFO Lite.</span></a></div></div>
+<p class="crumbs noprint"><a href="https://werkbank-tools.github.io/">Werkbank</a> › <a href="/startup-test-pages/">All tools</a> › Handoff &amp; Gate Builder</p>
+</main>
+<script>
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function numDE(v){if(typeof v==='number')return isFinite(v)?v:0;var s=String(v||'').trim().replace(/[€\s]/g,'');if(s.indexOf(',')>-1)s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');var n=parseFloat(s);return isFinite(n)?n:0;}
+function eur(n){return (isFinite(n)?n:0).toLocaleString('de-DE',{style:'currency',currency:'EUR'});}
+function r2(n){return Math.round((isFinite(n)?n:0)*100)/100;}
+function dfmt(x){var p=String(x||'').split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:'';}
+function iso(x){return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');}
+function copyText(txt,btn){var done=function(){var o=btn.textContent;btn.textContent='✓';setTimeout(function(){btn.textContent=o;},1400);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fb();});}else fb();function fb(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();done();}}
+
+var HIGH={publish:1,send_email:1,post_social:1,git_push:1,spend_money:1,delete_data:1};
+function lines(id){return $(id).value.split('\n').map(function(s){return s.trim();}).filter(Boolean);}
+function handoff(){
+ var goal=$('goal').value.trim(),from=$('from').value.trim()||'Agent A',to=$('to').value.trim()||'Agent B',done=lines('done'),open=lines('open'),cons=lines('cons'),forb=lines('forb'),ev=lines('ev'),stop=$('stop').value.trim()||'Return verified output and wait for human review.';
+ if(!forb.length)forb=['Do not publish, send, pay, or delete without explicit human approval'];
+ var id='wb-'+new Date().toISOString().replace(/[-:TZ.]/g,'').slice(0,14);
+ var w=[];if(!goal)w.push('Goal is empty: the receiving agent has nothing to aim at.');if(!open.length)w.push('No next actions: the receiving agent may redo finished work.');if(!cons.length)w.push('No constraints: risk of scope or policy drift.');if(!ev.length)w.push('No evidence links or paths: the receiving agent must re-check facts.');
+ var md=['# Multi-Bot Handoff Contract ('+id+')','**From:** '+from+' -> **To:** '+to,'**Goal:** '+(goal||'(missing)'),'','## Completed (do not redo)'].concat(done.length?done.map(function(x){return '- [x] '+x;}):['- None yet'],['','## Next Actions'],open.length?open.map(function(x){return '- [ ] '+x;}):['- Define next concrete step before acting'],['','## Constraints & Assumptions'],cons.length?cons.map(function(x){return '- '+x;}):['- Follow existing repo and style conventions'],['','## Forbidden Without Human Approval'],forb.map(function(x){return '- NO: '+x;}),['','## Evidence & Source Links'],ev.length?ev.map(function(x){return '- '+x;}):['- None attached'],['','## Stop Condition',stop]).join('\n');
+ $('md').textContent=md;$('tok').textContent='About '+Math.ceil(md.length/4)+' tokens';
+ $('hw').innerHTML=w.length?w.map(function(x){return '<div><span class="pill warn">Warning</span>'+esc(x)+'</div>';}).join(''):'<span class="pill">Complete</span> Nothing important is missing.';
+ return md;
+}
+function gate(a){
+ var act=String(a.action_type||'read_only').toLowerCase(),rev=a.reversible!==false,ext=!!a.touches_external_users,ok=!!a.has_human_approval,pii=!!a.contains_pii,r=[];
+ if(pii&&ext)r.push('The action exposes personal or sensitive data to an outside target.');
+ if(HIGH[act]&&!ok)r.push("Action '"+act+"' needs explicit human approval.");
+ if(!rev&&!ok)r.push('The action cannot be undone and has no human approval.');
+ if(ext&&!ok)r.push('The action affects outside users or public state without approval.');
+ var d=(pii&&ext)?'BLOCK':(r.length?'HOLD_FOR_HUMAN':'ALLOW');
+ return {decision:d,reasons:r.length?r:['Low-risk or explicitly human-approved action.'],next:d==='BLOCK'?'Strip all personal or sensitive data before retrying.':d==='HOLD_FOR_HUMAN'?'Show the human owner the exact diff or preview and wait for explicit approval.':'Safe to run.'};
+}
+function gateArgs(){return {action_type:$('ga').value,reversible:$('gr').checked,touches_external_users:$('ge').checked,has_human_approval:$('gh').checked,contains_pii:$('gp').checked};}
+function renderGate(){var x=gate(gateArgs());var cls=x.decision==='ALLOW'?'':x.decision==='BLOCK'?'bad':'warn';$('gout').innerHTML='<div class="res"><div class="big"><span class="pill '+cls+'" style="font-size:16px">'+x.decision+'</span></div><ul>'+x.reasons.map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ul><p><b>Next step:</b> '+esc(x.next)+'</p></div>';return x.decision+': '+x.reasons.join(' ')+' Next: '+x.next;}
+$('hf').addEventListener('input',handoff);$('gf').addEventListener('change',renderGate);
+$('copyMd').onclick=function(){copyText(handoff(),this);};
+$('dlMd').onclick=function(){var b=new Blob([handoff()],{type:'text/markdown'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='handoff.md';a.click();setTimeout(function(){URL.revokeObjectURL(a.href);},2000);};
+$('exBtn').onclick=function(){$('from').value='researcher';$('to').value='builder';$('goal').value='Ship the pricing page update';$('done').value='Collected the approved prices\nDrafted the new copy';$('open').value='Edit pricing.html\nRun the link check';$('cons').value='Do not change prices\nKeep the existing design';$('forb').value='git push without approval\nsend email';$('ev').value='https://werkbank-tools.github.io/';handoff();};
+handoff();renderGate();
+window.werkbankTool={name:'bot_handoff_pack',description:'Build a structured multi-agent handoff contract (goal, done, next, constraints, forbidden actions, evidence, stop condition) in Markdown. Stateless, nothing stored.',inputSchema:{type:'object',properties:{from_agent:{type:'string'},to_agent:{type:'string'},goal:{type:'string'},done:{type:'array',items:{type:'string'}},open_items:{type:'array',items:{type:'string'}},constraints:{type:'array',items:{type:'string'}},forbidden_actions:{type:'array',items:{type:'string'}},evidence_urls:{type:'array',items:{type:'string'}},stop_condition:{type:'string'}}},run:function(a){a=a||{};var m={from_agent:'from',to_agent:'to',goal:'goal',done:'done',open_items:'open',constraints:'cons',forbidden_actions:'forb',evidence_urls:'ev',stop_condition:'stop'};Object.keys(m).forEach(function(k){if(a[k]!==undefined)$(m[k]).value=Array.isArray(a[k])?a[k].join('\n'):String(a[k]);});return handoff();}};
+
+</script>
+<script src="/startup-test-pages/_build/webmcp_snippet.js" defer></script>
+<footer><div class="wrap">
+<div class="row"><a href="/startup-test-pages/us/privacy-waitlist.html">Privacy</a><a href="/startup-test-pages/us/legal.html">Legal</a><a href="https://werkbank-tools.github.io/">Bot-Relay</a><a href="/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html">Handoff &amp; Gate Builder</a></div>
+<div>Bot-Relay is a working title and a product test by Werkbank, a startup studio. General information only, not legal or tax advice.</div>
+</div></footer>
+<script data-goatcounter="https://bkstartups.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="used-event">(function(){var sent=false;document.addEventListener('click',function(e){var b=e.target.closest('button,a.btn,[role=button]');if(!b||sent)return;var t=(b.innerText||'')+' '+(b.id||'');if(!/drucken|pdf|kopier|copy|herunterlad|download|teilen|erstell|generier|pr\u00fcf|check|berechn|build|print|vorlage/i.test(t))return;sent=true;function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'used-botrelay',title:'used botrelay',event:true});}else{setTimeout(go,800);}}go();},true);})();</script>
+</body></html>

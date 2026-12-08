@@ -9,6 +9,8 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Situation wählen, Namen und Termin eintragen, kopieren. Formell (Sie) oder locker (du).
 
+The right reply in 20 seconds. Pick the situation, add names and times, copy. Formal (Sie) or casual (du). English version: Email Reply Generator.
+
 Kurz erklärt: Termin höflich per E-Mail absagen oder verschieben — kurz, klar, mit Alternativtermin. Beispiel (Sie, Absage): „Guten Tag Frau Schneider, leider muss ich unseren Termin ‚Abstimmung Angebot‘ absagen, da ein kurzfristiger Kundentermin dazwischengekommen ist. Passt Ihnen alternativ Di 10:00 oder Mi 14:30? Mit freundlichen Grüßen“ — Kostenlos für 5 Situationen (Sie/du), ohne Anmeldung. Zuletzt geprüft: 06.12.2026.
 
 Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und sendet keine Eingaben an uns.
