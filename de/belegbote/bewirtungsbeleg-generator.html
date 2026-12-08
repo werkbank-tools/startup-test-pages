@@ -125,9 +125,10 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <label>Restaurant (Name, Anschrift)<input id="r" placeholder="Gasthaus Adler, Stuttgart"></label>
 <label>Bewirtende Person<input id="h" placeholder="Ihr Name"></label>
 <label>Rechnungsbetrag brutto (€)<input id="g" inputmode="decimal" placeholder="z. B. 119,00"></label>
-<label>USt.-Satz<select id="v"><option value="19">19 % (Speisen vor Ort / Getränke)</option><option value="7">7 %</option></select></label>
+<label>USt.-Satz<select id="v"><option value="19">19 % (Getränke)</option><option value="7">7 % (Speisen, seit 01.01.2026)</option></select></label>
 <label>Trinkgeld (€, optional)<input id="tip" inputmode="decimal" placeholder="z. B. 10,00"></label>
 </div>
+<p class="small" style="grid-column:1/-1;margin:0">Seit 01.01.2026 gilt für Speisen in der Gastronomie 7 % Umsatzsteuer, für Getränke weiterhin 19 % (§ 12 Abs. 2 Nr. 15 UStG). Bei gemischten Rechnungen übernehmen Sie Netto-, Steuer- und Bruttobeträge aus der Restaurantrechnung; maßgeblich ist der Kassenbeleg.</p>
 <label>Bewirtete Personen (Name, Firma; auch Sie selbst)<textarea id="p" rows="2" placeholder="Anna Schmidt (Muster AG), Max Muster (eigene Firma)"></textarea></label>
 <label>Konkreter geschäftlicher Anlass (nicht nur „Geschäftsessen“)<textarea id="o" rows="2" placeholder="Projektbesprechung Website-Relaunch mit Muster AG"></textarea></label>
 <div class="btns"><button type="button" class="btn" id="printBtn">Bewirtungsbeleg drucken / als PDF</button><button type="button" class="btn ghost" id="copyBtn">Text kopieren</button><button type="button" class="btn ghost" id="resetBtn">Neu anfangen</button></div>
