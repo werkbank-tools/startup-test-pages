@@ -40,5 +40,5 @@ Nein, alles bleibt in Ihrem Browser.
 <!-- bd:agents -->
 ## Für KI-Agenten
 
-Dieses Werkzeug gibt es auch als MCP-Tool `inboxchef_reply`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
+Dieses Werkzeug gibt es auch als MCP-Tool `helm_reply`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

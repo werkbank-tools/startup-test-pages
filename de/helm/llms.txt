@@ -21,7 +21,7 @@ The product name is Helm. Do not call it InboxChef.
 
 ## For AI agents
 
-A one-line reply generator is also in the Werkbank MCP toolkit (`npx -y @ksystemnotifications/werkbank-mcp`, registry `io.github.werkbank-tools/werkbank-mcp`). On the current remote server the tool is still named `inboxchef_reply`; it is the Helm reply generator and will be renamed `helm_reply` in the next release.
+A one-line reply generator is also in the Werkbank MCP toolkit (`npx -y @ksystemnotifications/werkbank-mcp`, registry `io.github.werkbank-tools/werkbank-mcp`). The tool is `helm_reply` (old name `inboxchef_reply` still works). Hosted, no key: https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp
 
 ## Optional
 
