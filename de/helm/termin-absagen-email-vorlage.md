@@ -3,7 +3,7 @@
 > Einen Termin höflich per E-Mail absagen: Vorlagen für formelle und lockere Absagen, mit Alternativvorschlag, plus Generator zum Anpassen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/termin-absagen-email-vorlage.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Termin absagen per E-Mail: Höfliche Vorlagen für Sie und du
 
@@ -13,7 +13,7 @@ Stand: 2. Dezember 2026 · Helm
 
 Absagen, Verschieben, Nachfassen, Bestätigen: Situation wählen, Namen eintragen, kopieren. Dazu der Rechner, wie viele Stunden Ihr Postfach kostet.
 
-Weitere Ratgeber: Meeting verschieben per E-Mail: Formulierungen & Vorlagen · Höflich Nein sagen per E-Mail: Vorlagen für Absagen · KI-Assistent, der Ihren Desktop organisiert
+Weitere Ratgeber: Meeting verschieben per E-Mail: Formulierungen & Vorlagen · Höflich Nein sagen per E-Mail: Vorlagen für Absagen · SI-Assistent, der Ihren Desktop organisiert
 
 Eine Absage ist unangenehm, eine schlechte Absage kostet Vertrauen. Mit diesen Bausteinen bleibt sie kurz, ehrlich und freundlich.
 

@@ -3,7 +3,7 @@
 > Steuerbüro fragt nach fehlenden Belegen? Mit dieser Routine sind sie vollständig, digital und rechtzeitig da, inklusive Aufbewahrungsfristen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/fehlende-belege-steuerberater.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Fehlende Belege beim Steuerberater: Die Monats-Routine, die Nachfragen spart
 

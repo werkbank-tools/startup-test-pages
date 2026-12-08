@@ -3,7 +3,7 @@
 > Formular 1099-NEC für US-Zahlungen aus 2026 ist am 1. Februar 2027 fällig. Die 2.000-Dollar-Schwelle und ein kostenloser Check in fünf Fragen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkbank/wer-wartet-das-1099-nec.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Wer wartet das? Die US-Frist für Formular 1099-NEC, in fünf Fragen geprüft
 

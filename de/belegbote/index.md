@@ -3,7 +3,7 @@
 > BelegBote erinnert pro fehlendem Beleg, sammelt Rechnungen und liefert alles bereit für Ihr Steuerbüro und DATEV. Jetzt kostenlos auf die Warteliste.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/index.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # „Es fehlen noch 14 Belege.“ Nie wieder diese Mail.
 

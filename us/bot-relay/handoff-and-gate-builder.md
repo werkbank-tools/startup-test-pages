@@ -1,19 +1,19 @@
-# Free AI Agent Handoff & Approval Gate Builder | Werkbank Bot-Relay
+# Free SI Agent Handoff & Approval Gate Builder | Werkbank Bot-Relay
 
-> Hand work from one AI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup.
+> Hand work from one SI agent to another without lost context: build a Markdown handoff contract (goal, done, next, constraints, forbidden actions, evidence) and check whether an action needs human approval. Free, no signup.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/bot-relay/handoff-and-gate-builder.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Agent handoff and approval gate
 
-Write a clean handoff from one AI agent to the next, and check in one click whether an action may run alone or needs a human yes first.
+Write a clean handoff from one SI agent to the next, and check in one click whether an action may run alone or needs a human yes first.
 
 Everything stays in your browser. The tool stores nothing on a server and sends nothing to us.
 
 ## 1 · Handoff contract
 
-When one AI agent hands work to another, the second one should not guess. Fill this in and paste the Markdown into the next agent's prompt.
+When one SI agent hands work to another, the second one should not guess. Fill this in and paste the Markdown into the next agent's prompt.
 
 ## 2 · Approval gate
 
@@ -44,7 +44,7 @@ No. Everything runs in your browser.
 Werkbank › All tools › Handoff & Gate Builder
 
 <!-- bd:agents -->
-## For AI agents
+## For SI agents
 
 This tool is also available as the MCP tool `bot_handoff_pack`, `bot_gate_check`: hosted server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (no key, no account), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

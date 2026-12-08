@@ -3,7 +3,7 @@
 > Gewerbe, Registrierung bei der Lebensmittelüberwachung, IfSG-Belehrung, HACCP, Kennzeichnung, Verpackungsgesetz: Was Sie vor dem Start erledigen sollten.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/meal-prep-business-gruenden.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Meal-Prep-Business gründen: Die Checkliste für Deutschland
 

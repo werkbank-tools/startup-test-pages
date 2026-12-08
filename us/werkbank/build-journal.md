@@ -3,7 +3,7 @@
 > Articles by Jana, Hugo and Bruno.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/werkbank/build-journal.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Build Journal
 

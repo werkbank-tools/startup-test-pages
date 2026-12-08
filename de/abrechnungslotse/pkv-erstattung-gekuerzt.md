@@ -3,7 +3,7 @@
 > PKV kürzt die Erstattung einer Arztrechnung? Was Praxis und Patient prüfen, wie eine Stellungnahme hilft und wann der Ombudsmann zuständig ist.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/pkv-erstattung-gekuerzt.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # PKV kürzt die Erstattung: Was Praxis und Patient jetzt tun können
 

@@ -3,7 +3,7 @@
 > Wann ein Eigenbeleg (Ersatzbeleg) reicht, welche Angaben hinein müssen und warum er meist keinen Vorsteuerabzug bringt. Mit kostenlosem Generator.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/eigenbeleg-vorlage.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Eigenbeleg erstellen: Vorlage, Pflichtangaben und Grenzen
 

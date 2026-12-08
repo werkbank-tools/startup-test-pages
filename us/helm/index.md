@@ -1,9 +1,9 @@
-# Helm: AI chief of staff for your inbox and desktop (waitlist)
+# Helm: SI chief of staff for your inbox and desktop (waitlist)
 
-> A free email reply generator today. An AI chief of staff for your inbox (Tier 2) and desktop (Tier 3) is in development. You approve. Join the free waitlist.
+> A free email reply generator today. An SI chief of staff for your inbox (Tier 2) and desktop (Tier 3) is in development. You approve. Join the free waitlist.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/index.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Your inbox doesn't need another folder. It needs a chief of staff.
 
@@ -85,7 +85,7 @@ This is the planned design. Nothing is built yet, and details can change before 
 
 - No passwords, no payments. It is not meant to type your passwords or enter card details.
 
-- Data path disclosed. Before launch we'll say whether a step runs on your Mac or with a named cloud AI provider.
+- Data path disclosed. Before launch we'll say whether a step runs on your Mac or with a named cloud SI provider.
 
 ## What happens next
 

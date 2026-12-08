@@ -3,7 +3,7 @@
 > AbrechnungsLotse prüft GOÄ-Rechnungen vor dem Versand auf typische Kürzungsgründe und bereitet Stellungnahmen vor. Jetzt kostenlos auf die Warteliste.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/index.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Weniger Kürzungsbriefe. Weniger Rückfragen von Patienten.
 

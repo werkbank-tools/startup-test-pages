@@ -3,7 +3,7 @@
 > Form 1099-NEC for 2026 payments is due February 1, 2027, because January 31 falls on a Sunday. What changed: the $2,000 threshold. Checklist and free tool.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/1099-nec-deadline-2027.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # 1099-NEC Deadline for 2026 Payments: February 1, 2027 (and the New $2,000 Threshold)
 

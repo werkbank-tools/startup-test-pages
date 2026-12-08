@@ -3,7 +3,7 @@
 > How to follow up when someone doesn't reply: timing, tone and short templates for a first and second follow-up, plus a free reply generator.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/follow-up-email-no-response.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Follow-Up Email After No Response: Templates That Get Replies
 
@@ -13,7 +13,7 @@ Updated December 2, 2026 · Helm
 
 Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, copy. Plus a calculator for how many hours your inbox costs you.
 
-More guides: Polite Decline Email Templates (Copy & Paste) · How to Reschedule a Meeting by Email (Templates) · AI Chief of Staff for Founders: What to Delegate
+More guides: Polite Decline Email Templates (Copy & Paste) · How to Reschedule a Meeting by Email (Templates) · SI Chief of Staff for Founders: What to Delegate
 
 No reply usually means busy, not no. A short, friendly nudge gets things moving without sounding pushy.
 

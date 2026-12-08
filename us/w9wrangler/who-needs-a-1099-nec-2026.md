@@ -3,7 +3,7 @@
 > Which contractors get a Form 1099-NEC for 2026 payments: the four conditions, the $2,000 threshold, corporations, attorneys, and card or app payments.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/who-needs-a-1099-nec-2026.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Who Needs a 1099-NEC for 2026? A Plain-English Checklist
 

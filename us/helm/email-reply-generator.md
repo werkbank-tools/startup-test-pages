@@ -3,7 +3,7 @@
 > Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # The right reply in 20 seconds
 
@@ -38,7 +38,7 @@ No. Everything stays in your browser.
 ## Related guides
 
 <!-- bd:agents -->
-## For AI agents
+## For SI agents
 
 This tool is also available as the MCP tool `helm_reply`: hosted server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (no key, no account), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

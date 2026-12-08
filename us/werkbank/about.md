@@ -3,7 +3,7 @@
 > Werkbank is a startup studio for Germany and the US. Jana, Hugo Form and Bruno Kraft tell you how we build tools.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/werkbank/about.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Who's at the bench
 

@@ -3,7 +3,7 @@
 > Kunden nehmen oft nicht ab, lesen aber Nachrichten. Reparaturfreigabe per WhatsApp: Textvorlage, Dokumentation und Datenschutz-Hinweise.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkstattos/reparaturfreigabe-whatsapp.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Reparaturfreigabe per WhatsApp: Vorlage und Regeln für Kfz-Werkstätten
 

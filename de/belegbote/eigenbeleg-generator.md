@@ -3,7 +3,7 @@
 > Eigenbeleg (Ersatzbeleg) in einer Minute: alle Pflichtangaben, als PDF speichern und unterschreiben. Plus Monats-Check für fehlende Belege. Ohne Anmeldung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/eigenbeleg-generator.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Eigenbeleg in einer Minute
 
@@ -36,7 +36,7 @@ Nein. Nur Ihr Name bzw. Firmenname wird lokal im Browser gemerkt.
 ## Passende Ratgeber
 
 <!-- bd:agents -->
-## Für KI-Agenten
+## Für SI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `eigenbeleg_build`, `missing_receipts_checklist`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

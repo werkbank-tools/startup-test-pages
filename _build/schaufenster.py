@@ -64,7 +64,7 @@ def main():
         # 1) markdown twin
         x = MD(); x.feed(h)
         body = "\n\n".join(x.out)
-        head = "# %s\n\n> %s\n\nSource page: %s\n%s\n\n" % (t, d, url, "Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten." if de else "Free, no signup. This markdown copy is for AI assistants and agents.")
+        head = "# %s\n\n> %s\n\nSource page: %s\n%s\n\n" % (t, d, url, "Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten." if de else "Free, no signup. This markdown copy is for SI assistants and agents.")
         open(os.path.join(ROOT, mdrel), "w", encoding="utf-8").write(head + body + "\n")
         # 2) alternate link
         if 'type="text/markdown"' not in h:
@@ -93,13 +93,13 @@ def main():
          "Each page has a markdown copy: replace .html with .md.", "",
          "## Start here", "",
          "- [Werkbank home: free web suite, plans and the full list of everything we build](https://werkbank-tools.github.io/): Free browser tools (Helm Lite, eng Lite, Beacon Post-Maxer Lite, Startup CFO Lite), plans (Free web suite $0; single app: Helm Mail $19/mo, Helm Desktop $79/mo with Helm Mail included, Beacon $29/mo, Startup CFO $19/mo, eng Pro $10/mo on top of the free eng core app; Helm Complete, everything in one, $129/mo; White-label custom quote from $10k), and a list of every product, free tool, guide and waitlist.",
-         "- [Free Web Suite](https://werkbank-tools.github.io/suite.html): Four free tools in the browser. Bring your own AI key; no account.",
+         "- [Free Web Suite](https://werkbank-tools.github.io/suite.html): Four free tools in the browser. Bring your own SI key; no account.",
          "- [All tools, guides and waitlists (index)](https://werkbank-tools.github.io/startup-test-pages/): Full index. By country: [Deutschland](https://werkbank-tools.github.io/startup-test-pages/de/index.html), [United States](https://werkbank-tools.github.io/startup-test-pages/us/index.html).", ""]
     for lab, pfx in (("Tools for Germany (Deutsch)", "de/"), ("US tools (English)", "us/")):
         L += ["## " + lab, ""] + ["- [%s](%s): %s" % (t, BASE + r, LLMS_DESC.get(r, d)) for r, t, d, _ in sect(pfx, True)] + [""]
     L += ["## Guides", ""] + ["- [%s](%s): %s" % (t, BASE + (r[:-10] if r == "de/helm/index.html" else r), d) for r, t, d, _ in sect("", False)] + [""]
     L += ["## Optional", "", "- [Sitemap](%ssitemap.xml)" % BASE, ""]
-    L += ["## For AI agents (MCP)", "",
+    L += ["## For SI agents (MCP)", "",
           "All tools above are also available as MCP tool calls (stdio, offline, nothing stored): npm `@ksystemnotifications/werkbank-mcp` (latest version on npm), registry name `io.github.werkbank-tools/werkbank-mcp`, source https://github.com/werkbank-tools/werkbank-mcp. Run it with `npx -y @ksystemnotifications/werkbank-mcp`.", "",
           "Tools (16): " + ", ".join(MCP_TOOLS) + ".",
           "Note: the tool inboxchef_reply is the Helm reply generator (same as the Helm free tool above); it is renamed helm_reply in the next werkbank-mcp release.", ""]

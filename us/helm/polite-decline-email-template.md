@@ -3,7 +3,7 @@
 > Copy-and-paste templates to politely decline a request, offer, meeting or invitation by email, plus a free generator that fills in names for you.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/polite-decline-email-template.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Polite Decline Email Templates: How to Say No Without Burning Bridges
 
@@ -13,7 +13,7 @@ Updated December 2, 2026 · Helm
 
 Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, copy. Plus a calculator for how many hours your inbox costs you.
 
-More guides: How to Reschedule a Meeting by Email (Templates) · Follow-Up Email After No Response: Templates · AI Chief of Staff for Founders: What to Delegate
+More guides: How to Reschedule a Meeting by Email (Templates) · Follow-Up Email After No Response: Templates · SI Chief of Staff for Founders: What to Delegate
 
 Saying no well is a skill. A short, warm decline keeps the relationship and protects your calendar.
 

@@ -3,7 +3,7 @@
 > Form 1099-NEC for 2026 payments is due Feb 1, 2027. The $2,000 threshold, what goes on 1099-K and 1099-MISC, and a free five-question checker.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/werkbank/who-maintains-that-1099-nec.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Who maintains that? The 1099-NEC deadline, checked in five questions
 

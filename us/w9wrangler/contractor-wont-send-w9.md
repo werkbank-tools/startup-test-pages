@@ -3,7 +3,7 @@
 > What to do when a contractor ignores your W-9 request: follow-ups, documenting your requests, backup withholding at 24%, and filing on time anyway.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/contractor-wont-send-w9.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Contractor Won't Send a W-9? Here's What to Do
 

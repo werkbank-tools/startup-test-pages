@@ -3,7 +3,7 @@
 > Eine Privatrechnung wird erst fällig, wenn sie § 12 GOÄ entspricht. Checkliste: Datum, Nummer, Bezeichnung, Faktor, Begründung, Analog, Auslagen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-rechnung-pflichtangaben.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # GOÄ-Rechnung: Die Pflichtangaben nach § 12 GOÄ als Checkliste
 

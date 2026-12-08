@@ -3,7 +3,7 @@
 > W9 Wrangler chases contractors for W-9s, tracks who crosses the $2,000 threshold and gets you 1099-ready by February 1, 2027. Join the free waitlist.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/index.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Stop chasing W-9s in January.
 

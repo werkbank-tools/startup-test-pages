@@ -3,7 +3,7 @@
 > Welche 14 Allergene nach LMIV gekennzeichnet werden müssen, wie die Hervorhebung im Zutatenverzeichnis funktioniert und was beim Online-Verkauf gilt.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/14-allergene-kennzeichnung-meal-prep.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Die 14 Allergene: So kennzeichnen Meal-Prep-Anbieter richtig
 

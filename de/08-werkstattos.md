@@ -3,7 +3,7 @@
 > Digitale Fahrzeugannahme, Kostenvoranschlag mit Foto per WhatsApp, 1-Klick-Freigabe und DATEV-Export. Jetzt kostenlos auf die Warteliste.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/08-werkstattos.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # 3 verpasste Anrufe, 2 Zettel, 0 Zeit für die Bühne?
 

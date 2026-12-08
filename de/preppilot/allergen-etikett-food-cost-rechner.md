@@ -3,7 +3,7 @@
 > Kostenloser Rechner: Wareneinsatz pro Portion, Food-Cost-Quote und druckfertiges Etikett mit hervorgehobenen Allergenen nach LMIV. Ohne Anmeldung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/allergen-etikett-food-cost-rechner.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Allergen-Etikett und Food Cost in einem Schritt
 
@@ -38,7 +38,7 @@ Nein. Alles bleibt in Ihrem Browser und ist nach dem Schließen weg.
 ## Passende Ratgeber
 
 <!-- bd:agents -->
-## Für KI-Agenten
+## Für SI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `food_cost_calc`, `allergen_label_text`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

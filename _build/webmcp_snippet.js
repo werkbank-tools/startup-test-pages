@@ -1,5 +1,5 @@
 /* WebMCP prep (Beacon Lane 3 · Schaufenster). NOT injected into pages yet — Helm reviews first.
-   Lets an in-browser AI agent call the page's own tool instead of clicking through the form.
+   Lets an in-browser SI agent call the page's own tool instead of clicking through the form.
    Feature-checked: does nothing unless the browser exposes navigator.modelContext.
    Usage per tool page: define window.werkbankTool = {name, description, inputSchema, run(args) -> text}
    using the page's existing generator function, then include this file. */

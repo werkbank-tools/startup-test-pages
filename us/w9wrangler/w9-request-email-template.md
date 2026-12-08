@@ -3,7 +3,7 @@
 > A ready-to-send W-9 request email for contractors, when to send it, and how to collect W-9s securely. Plus a free generator that fills in the details.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/w9-request-email-template.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # W-9 Request Email Template: Ask Contractors Without the Awkwardness
 

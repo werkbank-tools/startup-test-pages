@@ -3,7 +3,7 @@
 > Reschedule a meeting by email in one message: wording that works, formal and casual templates, and why two concrete time options beat a vague ask.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/reschedule-meeting-email.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # How to Reschedule a Meeting by Email (Without Five Replies)
 
@@ -13,7 +13,7 @@ Updated December 2, 2026 · Helm
 
 Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, copy. Plus a calculator for how many hours your inbox costs you.
 
-More guides: Polite Decline Email Templates (Copy & Paste) · Follow-Up Email After No Response: Templates · AI Chief of Staff for Founders: What to Delegate
+More guides: Polite Decline Email Templates (Copy & Paste) · Follow-Up Email After No Response: Templates · SI Chief of Staff for Founders: What to Delegate
 
 The pain of rescheduling isn't the cancel, it's the back-and-forth. Fix it by offering two specific times in your first message.
 

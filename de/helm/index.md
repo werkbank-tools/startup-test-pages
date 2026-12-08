@@ -1,9 +1,9 @@
-# Helm: Ihr KI-Stabschef fürs Postfach | Zugang anfragen
+# Helm: Ihr SI-Stabschef fürs Postfach | Zugang anfragen
 
 > Helm entwirft Antworten auf weitergeleitete E-Mails in Ihrem Ton, auf Deutsch und in der Sie-Form. Sie geben jede Antwort frei. Jetzt Zugang anfragen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/index.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Helm entwirft Ihre E-Mail-Antworten. Sie geben frei.
 
@@ -47,9 +47,9 @@ Mit der Buchung gelten unsere AGB und der Auftragsverarbeitungsvertrag.
 
 - Helm sieht nur, was Sie weiterleiten oder in CC setzen.
 
-- Die Entwürfe schreibt heute ein KI-Modell auf unserer eigenen Hardware, nicht ein externer KI-Anbieter.
+- Die Entwürfe schreibt heute ein SI-Modell auf unserer eigenen Hardware, nicht ein externer SI-Anbieter.
 
-- Ihre E-Mails werden nicht zum Training von KI-Modellen verwendet.
+- Ihre E-Mails werden nicht zum Training von SI-Modellen verwendet.
 
 - Vor dem Start: vollständige Liste der Dienstleister mit Standort, Ziel EU, und ein AVV nach Art. 28 DSGVO für Geschäftskunden.
 
@@ -77,13 +77,13 @@ Nichts. Es werden keine Zahlungsdaten erfragt und nichts abgebucht. Geplant ist 
 
 **Wo werden meine E-Mails verarbeitet?**
 
-Die Antwortentwürfe schreibt heute ein KI-Modell, das auf unserer eigenen Hardware läuft, nicht bei einem externen KI-Anbieter. Vor dem Start veröffentlichen wir die vollständige Liste aller Dienstleister mit Standort. Ziel ist die Verarbeitung in der EU. Details: Datenschutzhinweise zum Helm-Dienst.
+Die Antwortentwürfe schreibt heute ein SI-Modell, das auf unserer eigenen Hardware läuft, nicht bei einem externen SI-Anbieter. Vor dem Start veröffentlichen wir die vollständige Liste aller Dienstleister mit Standort. Ziel ist die Verarbeitung in der EU. Details: Datenschutzhinweise zum Helm-Dienst.
 
 **Bekomme ich einen Auftragsverarbeitungsvertrag (AVV)?**
 
 Ja. Geschäftskunden erhalten vor dem Start einen AVV nach Art. 28 DSGVO, weil Helm E-Mails mit personenbezogenen Daten Dritter verarbeitet.
 
-**Werden meine E-Mails zum KI-Training verwendet?**
+**Werden meine E-Mails zum SI-Training verwendet?**
 
 Nein. Ihre E-Mails dienen nur dazu, Ihre Antworten zu entwerfen.
 

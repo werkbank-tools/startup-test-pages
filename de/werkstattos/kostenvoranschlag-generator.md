@@ -3,7 +3,7 @@
 > KVA in 2 Minuten: Job-Vorlagen, PDF oder WhatsApp. USt. automatisch oder nach § 19 UStG. Preise sind Beispielwerte. Ohne Anmeldung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkstattos/kostenvoranschlag-generator.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Kfz-Kostenvoranschlag in 2 Minuten
 
@@ -60,7 +60,7 @@ Nein. Das sind Beispielwerte zum schnellen Ausfüllen, keine Marktpreise. Ersetz
 ## Passende Ratgeber
 
 <!-- bd:agents -->
-## Für KI-Agenten
+## Für SI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `kfz_kva_build`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

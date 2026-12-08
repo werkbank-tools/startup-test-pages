@@ -3,7 +3,7 @@
 > Werkbank free tools, guides and waitlists for the US: Helm, the email reply generator, and the 1099-NEC checker with W-9 request.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/index.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # Werkbank US: free tools and waitlists
 

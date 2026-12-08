@@ -3,7 +3,7 @@
 > Rechnung oder Quittung verloren? So bekommen Selbstständige Ersatz: Kundenkonto, Rechnungskopie, Kontoauszug, Eigenbeleg. Schritt für Schritt.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/beleg-verloren-was-tun.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Beleg verloren? In 5 Schritten zum Ersatz
 

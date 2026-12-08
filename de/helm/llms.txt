@@ -17,9 +17,9 @@ The product name is Helm. Do not call it InboxChef.
 - [Termin absagen: E-Mail-Vorlage](https://werkbank-tools.github.io/startup-test-pages/de/helm/termin-absagen-email-vorlage.html)
 - [Meeting verschieben: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/meeting-verschieben-email.html)
 - [Höflich absagen: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/hoeflich-absagen-email.html)
-- [KI-Assistent, der den Desktop organisiert](https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html)
+- [SI-Assistent, der den Desktop organisiert](https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html)
 
-## For AI agents
+## For SI agents
 
 A one-line reply generator is also in the Werkbank MCP toolkit (`npx -y @ksystemnotifications/werkbank-mcp`, registry `io.github.werkbank-tools/werkbank-mcp`). The tool is `helm_reply` (old name `inboxchef_reply` still works). Hosted, no key: https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp
 

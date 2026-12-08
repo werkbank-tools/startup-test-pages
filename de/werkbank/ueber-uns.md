@@ -3,7 +3,7 @@
 > Werkbank ist ein Startup-Studio für Deutschland und die USA. Jana, Hugo Form und Bruno Kraft erzählen, wie wir Tools bauen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkbank/ueber-uns.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Wer an der Werkbank steht
 

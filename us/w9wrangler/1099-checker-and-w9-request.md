@@ -3,7 +3,7 @@
 > Does a contractor need a 1099-NEC for 2026? Free checker with the new $2,000 threshold, your Feb 1, 2027 deadline, and a ready W-9 request email.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/w9wrangler/1099-checker-and-w9-request.html
-Free, no signup. This markdown copy is for AI assistants and agents.
+Free, no signup. This markdown copy is for SI assistants and agents.
 
 # 1099-NEC checker for 2026, plus a W-9 request email
 
@@ -38,7 +38,7 @@ No. Everything stays in your browser.
 ## Related guides
 
 <!-- bd:agents -->
-## For AI agents
+## For SI agents
 
 This tool is also available as the MCP tool `nec_1099_check`, `nec_1099_batch_check`, `w9_request_email`: hosted server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (no key, no account), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

@@ -3,7 +3,7 @@
 > Menüplanung, LMIV-Allergen-Etiketten, SEPA-Abos, Kochlisten und Liefer-Routen in einem System. Jetzt kostenlos auf die Warteliste.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/01-preppilot.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
 
 # Sonntagabend noch 5 Excel-Tabellen für Menüs und Abos?
 
