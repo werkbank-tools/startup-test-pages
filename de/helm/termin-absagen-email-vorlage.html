@@ -159,7 +159,25 @@ var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte 
 var TIERS={"tier2-mail": {"event": "signup-helm-tier2", "label": "Sie tragen sich für die Warteliste Stufe 2 · Mail ein. Regulärer Testpreis €19/Monat; Gründerpreis €14,25/Monat (25 % Rabatt auf die ersten 12 Monate für die ersten 100 Kunden). Es wird nichts abgebucht; ein Kauf ist auf diesen Seiten nicht möglich."}, "tier3-desktop": {"event": "signup-helm-tier3", "label": "Sie tragen sich für die Warteliste Stufe 3 · Desktop ein. Regulärer Testpreis €49/Monat; Gründerpreis €36,75/Monat (25 % Rabatt auf die ersten 12 Monate für die ersten 100 Kunden). Es wird nichts abgebucht; ein Kauf ist auf diesen Seiten nicht möglich."}};
 var LANG="de";
 window.pickTier=function(name){document.querySelectorAll('[data-tier]').forEach(function(t){t.classList.toggle('selected',t.dataset.tier===name);t.setAttribute('aria-pressed',t.dataset.tier===name?'true':'false');});document.getElementById('tierField').value=name;var n=document.getElementById('tierNote');if(n&&TIERS[name]){n.textContent=TIERS[name].label;}var of=document.getElementById('offerField');if(of){of.value=TIERS[name]?'founder':'';}var on=document.getElementById('offerNote');if(on){on.style.display=TIERS[name]?'block':'none';}};
-document.getElementById('wl').addEventListener('submit',function(e){
+  /* Backup when the form service is down: a pre-filled email from the visitor's own mail app (no new service, nothing stored here). */
+  var btn, label;
+  function showMailFallback(rec){
+    var en=(LANG==='en'); var email=(rec&&rec.email)||''; var err=document.getElementById('err');
+    var tier=(rec&&rec.tier)||'';
+    var lines=en?['Please add me to the Helm waitlist.','','Email: '+email,'Tier: '+tier,'Consent: yes (double opt-in), I agree to receive the confirmation email and launch updates.','Page: '+location.href]
+                :['Bitte nehmen Sie mich in die Helm-Warteliste auf.','','E-Mail: '+email,'Tarif: '+tier,'Einwilligung: ja (Double-Opt-in), ich bin mit der Best\u00e4tigungs-E-Mail und Start-Updates einverstanden.','Seite: '+location.href];
+    if(rec&&rec.task){lines.splice(4,0,(en?'Time-consuming emails: ':'Zeitraubende E-Mails: ')+rec.task);}
+    var a=document.createElement('a');
+    a.className='btn'; a.style.marginTop='8px'; a.id='wlMail';
+    a.href='mailto:ksystemnotifications@gmail.com?subject='+encodeURIComponent((en?'Helm waitlist ':'Helm Warteliste ')+IDEA+(tier?' ['+tier+']':''))+'&body='+encodeURIComponent(lines.join('\n'));
+    a.textContent=en?'Send my request by email':'Anfrage per E-Mail senden';
+    err.textContent='';
+    err.appendChild(document.createTextNode((en?'Sending did not work right now. ':'Das Senden hat gerade nicht geklappt. ')));
+    err.appendChild(a);
+    err.appendChild(document.createTextNode(en?' This opens a ready-made email to ksystemnotifications@gmail.com in your mail app. Press send there, and we reply with your confirmation link.':' Damit \u00f6ffnet sich in Ihrem E-Mail-Programm eine fertige E-Mail an ksystemnotifications@gmail.com. Dort auf Senden dr\u00fccken; wir antworten mit Ihrem Best\u00e4tigungslink.'));
+  }
+  function failWaitlist(rec){ btn.disabled=false; btn.textContent=label; showMailFallback(rec); }
+  document.getElementById('wl').addEventListener('submit',function(e){
   e.preventDefault();
   var err=document.getElementById('err'); err.textContent='';
   var email=document.getElementById('email').value.trim();
@@ -168,12 +186,12 @@ document.getElementById('wl').addEventListener('submit',function(e){
   if(document.getElementById('hpField').value){return;}
   var q=new URLSearchParams(location.search);
   var rec={_subject:'Warteliste '+IDEA+(document.getElementById('tierField').value?' ['+document.getElementById('tierField').value+']':'')+' (Bestätigung noch offen)',_replyto:email,_template:'table',idea:IDEA,status:'pending-double-opt-in',tier:document.getElementById('tierField').value,offer:document.getElementById('offerField').value,email:email,consent:CONSENT,page:location.pathname,ts:new Date().toISOString(),utm_source:q.get('utm_source')||'',utm_medium:q.get('utm_medium')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',ref:document.referrer||''};
-  var btn=document.getElementById('wlBtn'); var label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
+  btn=document.getElementById('wlBtn'); label=btn.textContent; btn.disabled=true; btn.textContent=MSG.wait;
   /* referrerPolicy "origin": FormSubmit rejects requests without a Referer; only our own origin (no path, no query) is sent. */
   fetch(CAPTURE_URL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(rec),referrerPolicy:'origin',credentials:'omit'})
    .then(function(r){return r.json().catch(function(){return {};});})
-   .then(function(j){ if(j && (j.success===true||j.success==='true')){document.getElementById('wl').style.display='none';document.getElementById('ok').style.display='block'; if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'signup-'+IDEA,title:'signup',event:true});var tv=document.getElementById('tierField').value;if(tv&&TIERS[tv]){window.goatcounter.count({path:TIERS[tv].event,title:'signup '+tv+' '+LANG,event:true});}} } else { btn.disabled=false; btn.textContent=label; err.textContent=MSG.net; } })
-   .catch(function(){ btn.disabled=false; btn.textContent=label; err.textContent=MSG.net; });
+   .then(function(j){ if(j && (j.success===true||j.success==='true')){document.getElementById('wl').style.display='none';document.getElementById('ok').style.display='block'; if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:'signup-'+IDEA,title:'signup',event:true});var tv=document.getElementById('tierField').value;if(tv&&TIERS[tv]){window.goatcounter.count({path:TIERS[tv].event,title:'signup '+tv+' '+LANG,event:true});}} } else { failWaitlist(rec); } })
+   .catch(function(){ failWaitlist(rec); });
 });
 })();
 </script>
