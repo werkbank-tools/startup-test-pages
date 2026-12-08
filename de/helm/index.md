@@ -35,7 +35,7 @@ Jetzt nutzen
 
 ### Helm Desktop
 
-Testpreise. Ein Kauf ist auf dieser Seite noch nicht möglich, es wird nichts abgebucht. Gründerpreis: 25 % Rabatt auf die ersten 12 Monate für die ersten 100 Kunden.
+Testpreise. Ein Kauf ist auf dieser Seite noch nicht möglich, es wird nichts abgebucht.
 
 ### Helm Mail buchen
 
@@ -87,6 +87,3 @@ Ja. Geschäftskunden erhalten vor dem Start einen AVV nach Art. 28 DSGVO, weil H
 
 Nein. Ihre E-Mails dienen nur dazu, Ihre Antworten zu entwerfen.
 
-**Was bedeutet der Gründerpreis?**
-
-Die ersten 100 zahlenden Kunden bekommen nach dem Start 25 % Rabatt auf die ersten 12 Monate ihres Abos, danach gilt der reguläre Preis. Die Anfrage ist unverbindlich; Sie sehen den endgültigen Preis und die Bedingungen vor dem Start.
