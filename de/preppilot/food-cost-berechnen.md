@@ -3,7 +3,7 @@
 > So berechnen Sie den Wareneinsatz pro Portion und die Food-Cost-Quote, mit Formel und Rechenbeispiel. Plus kostenloser Rechner für Meal-Prep-Betriebe.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/food-cost-berechnen.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Food Cost berechnen: Formel, Rechenbeispiel und Ihr eigener Zielwert
 

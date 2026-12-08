@@ -3,7 +3,7 @@
 > PKV hat gekürzt? Kürzungsgrund wählen und prüfen: Steigerungsfaktor, Analogbewertung, Ausschlüsse, Formfehler. Mit Baustein für den Patientenbrief.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-kuerzung-checkliste.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # PKV hat gekürzt: Was jetzt prüfen?
 
@@ -38,7 +38,7 @@ Die Checkliste bezieht sich auf die derzeit gültige GOÄ. Wenn eine neue Fassun
 ## Passende Ratgeber
 
 <!-- bd:agents -->
-## Für SI-Agenten
+## Für KI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `goae_kuerzung_check`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

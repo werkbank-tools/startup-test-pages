@@ -3,7 +3,7 @@
 > Die Fahrzeugannahme entscheidet, ob es später Streit gibt. Checkliste mit Fotos, Vorschäden, Freigabegrenze und Kontaktweg für freie Kfz-Werkstätten.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkstattos/fahrzeugannahme-checkliste.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Fahrzeugannahme: Checkliste für die Auftragsannahme in der Kfz-Werkstatt
 

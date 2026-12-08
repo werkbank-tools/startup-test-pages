@@ -3,7 +3,7 @@
 > Bewirtungsbeleg in einer Minute: alle Pflichtangaben nach § 4 Abs. 5 Nr. 2 EStG, 70/30-Aufteilung, Vorsteuer und Trinkgeld. Drucken, unterschreiben, Rechnung anheften. Ohne Anmeldung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/belegbote/bewirtungsbeleg-generator.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Bewirtungsbeleg in einer Minute
 
@@ -40,7 +40,7 @@ Nein. Nur der Name der bewirtenden Person wird lokal in Ihrem Browser gemerkt.
 Werkbank › Alle Werkzeuge › Bewirtungsbeleg-Generator
 
 <!-- bd:agents -->
-## Für SI-Agenten
+## Für KI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `bewirtungsbeleg_build`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

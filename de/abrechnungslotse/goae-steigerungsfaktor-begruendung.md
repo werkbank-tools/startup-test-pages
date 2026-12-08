@@ -3,7 +3,7 @@
 > Schwellenwerte 2,3 / 1,8 / 1,15, Höchstsätze, Begründungspflicht nach § 12 Abs. 3 GOÄ und Honorarvereinbarung nach § 2: Überblick für Privatpraxen.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-steigerungsfaktor-begruendung.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # GOÄ-Steigerungsfaktor über dem Schwellenwert: Wann und wie begründen?
 

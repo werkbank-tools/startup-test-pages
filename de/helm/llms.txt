@@ -17,7 +17,7 @@ The product name is Helm. Do not call it InboxChef.
 - [Termin absagen: E-Mail-Vorlage](https://werkbank-tools.github.io/startup-test-pages/de/helm/termin-absagen-email-vorlage.html)
 - [Meeting verschieben: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/meeting-verschieben-email.html)
 - [Höflich absagen: E-Mail](https://werkbank-tools.github.io/startup-test-pages/de/helm/hoeflich-absagen-email.html)
-- [SI-Assistent, der den Desktop organisiert](https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html)
+- [KI-Assistent, der den Desktop organisiert](https://werkbank-tools.github.io/startup-test-pages/de/helm/ki-assistent-desktop-organisieren.html)
 
 ## For SI agents
 

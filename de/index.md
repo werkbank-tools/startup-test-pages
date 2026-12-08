@@ -3,7 +3,7 @@
 > Kostenlose Werkzeuge, Ratgeber und Wartelisten von Werkbank für Deutschland: Helm, WerkstattOS, PrepPilot, BelegBote und AbrechnungsLotse.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/index.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Werkbank Deutschland: kostenlose Tools und Wartelisten
 

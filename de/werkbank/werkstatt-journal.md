@@ -3,7 +3,7 @@
 > Artikel von Jana, Hugo und Bruno.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkbank/werkstatt-journal.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Werkstatt-Journal
 

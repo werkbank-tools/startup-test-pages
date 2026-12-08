@@ -64,7 +64,7 @@ def main():
         # 1) markdown twin
         x = MD(); x.feed(h)
         body = "\n\n".join(x.out)
-        head = "# %s\n\n> %s\n\nSource page: %s\n%s\n\n" % (t, d, url, "Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten." if de else "Free, no signup. This markdown copy is for SI assistants and agents.")
+        head = "# %s\n\n> %s\n\nSource page: %s\n%s\n\n" % (t, d, url, "Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten." if de else "Free, no signup. This markdown copy is for SI assistants and agents.")
         open(os.path.join(ROOT, mdrel), "w", encoding="utf-8").write(head + body + "\n")
         # 2) alternate link
         if 'type="text/markdown"' not in h:

@@ -3,7 +3,7 @@
 > Wie Sie Anfragen, Angebote und Einladungen per E-Mail höflich ablehnen, ohne Türen zu schließen. Mit Vorlagen und Formulierungen für Sie und du.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/hoeflich-absagen-email.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Höflich Nein sagen per E-Mail: Vorlagen für Anfragen, Angebote und Einladungen
 
@@ -13,7 +13,7 @@ Stand: 2. Dezember 2026 · Helm
 
 Absagen, Verschieben, Nachfassen, Bestätigen: Situation wählen, Namen eintragen, kopieren. Dazu der Rechner, wie viele Stunden Ihr Postfach kostet.
 
-Weitere Ratgeber: Termin absagen per E-Mail: Vorlagen (Sie & du) · Meeting verschieben per E-Mail: Formulierungen & Vorlagen · SI-Assistent, der Ihren Desktop organisiert
+Weitere Ratgeber: Termin absagen per E-Mail: Vorlagen (Sie & du) · Meeting verschieben per E-Mail: Formulierungen & Vorlagen · KI-Assistent, der Ihren Desktop organisiert
 
 Nein sagen gehört zum Geschäft. Gut formuliert bleibt die Beziehung intakt, und Sie gewinnen Zeit für das, was wirklich zählt.
 

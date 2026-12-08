@@ -3,7 +3,7 @@
 > Was gehört in einen Kfz-Kostenvoranschlag, wann ist er verbindlich, darf er etwas kosten? Checkliste und kostenloser KVA-Generator für freie Werkstätten.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkstattos/kostenvoranschlag-kfz-vorlage.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Kostenvoranschlag für die Kfz-Werkstatt: Was rein muss (mit kostenloser Vorlage)
 

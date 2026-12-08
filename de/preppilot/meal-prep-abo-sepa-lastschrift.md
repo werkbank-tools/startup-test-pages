@@ -3,7 +3,7 @@
 > Wiederkehrende Zahlungen für Meal-Prep-Abos per SEPA-Lastschrift: Gläubiger-ID, Mandat, Vorabankündigung, Erstattungsfristen und Pausen sauber regeln.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/meal-prep-abo-sepa-lastschrift.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Meal-Prep-Abos per SEPA-Lastschrift: Mandat, Vorabankündigung, Rücklastschrift
 

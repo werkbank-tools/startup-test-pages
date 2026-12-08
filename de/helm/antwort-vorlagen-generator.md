@@ -3,7 +3,7 @@
 > Kostenlose E-Mail-Vorlagen in Sekunden: Termin absagen, Meeting verschieben, höflich ablehnen, nachfassen, bestätigen. Für Sie und du. Ohne Anmeldung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Die passende Antwort in 20 Sekunden
 
@@ -38,7 +38,7 @@ Nein, alles bleibt in Ihrem Browser.
 ## Passende Ratgeber
 
 <!-- bd:agents -->
-## Für SI-Agenten
+## Für KI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `helm_reply`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

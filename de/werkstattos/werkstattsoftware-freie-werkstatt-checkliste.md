@@ -3,7 +3,7 @@
 > Vor dem Wechsel der Werkstattsoftware: 10 Fragen zu Annahme, Kostenvoranschlag, Teilekatalog, Rechnung, DATEV-Export, GoBD und Kündigung.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/werkstattos/werkstattsoftware-freie-werkstatt-checkliste.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Werkstattsoftware für freie Kfz-Werkstätten: 10 Fragen vor der Auswahl
 

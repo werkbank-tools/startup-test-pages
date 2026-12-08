@@ -3,7 +3,7 @@
 > GOÄ-Betrag aus Punktzahl und Steigerungsfaktor berechnen (Punktwert 5,82873 Cent). Zeigt Schwellenwert, Höchstsatz und ob eine Begründung oder Honorarvereinbarung nötig ist. Kostenlos, ohne Patientendaten.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-rechner.html
-Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für SI-Assistenten und Agenten.
+Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # GOÄ-Faktor-Rechner
 
@@ -44,7 +44,7 @@ Nein. Bitte geben Sie ohnehin keine Patientendaten ein; der Rechner braucht nur 
 Werkbank › Alle Werkzeuge › GOÄ-Faktor-Rechner
 
 <!-- bd:agents -->
-## Für SI-Agenten
+## Für KI-Agenten
 
 Dieses Werkzeug gibt es auch als MCP-Tool `goae_faktor_rechner`: gehosteter Server https://werkbank-mcp-remote.ksystemnotifications.workers.dev/mcp (ohne Schlüssel, ohne Konto), OpenAPI https://werkbank-mcp-remote.ksystemnotifications.workers.dev/openapi.json, npm `npx -y @ksystemnotifications/werkbank-mcp`.
 <!-- /bd:agents -->

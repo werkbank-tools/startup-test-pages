@@ -117,7 +117,7 @@
   }
   /* Paired bilingual content: a block with lang="de"/"en" whose parent also holds a block in the other
      language (side by side, e.g. character posts, About, links page). Both stay as written.
-     A block written in only one language (e.g. the "Für SI-Agenten" note) is translated with the page. */
+     A block written in only one language (e.g. the "Für KI-Agenten" note) is translated with the page. */
   var pairCache = typeof WeakMap === 'function' ? new WeakMap() : null;
   function subtreeLangs(n, set) {
     if (n.nodeType !== 1 || n === root) return set;
