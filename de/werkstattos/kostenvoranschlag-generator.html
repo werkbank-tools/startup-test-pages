@@ -332,7 +332,7 @@ var in14=new Date(today.getFullYear(),today.getMonth(),today.getDate()+14); $('k
 load(); addRow('Teil'); addRow('Arbeit');
 window.werkbankTool={name:'kfz_kva_build',description:'Build a German car-workshop cost estimate (Kfz-Kostenvoranschlag) with 19% VAT or § 19 UStG and WhatsApp approval text. Preset prices are example values.',inputSchema:{type:'object',properties:{workshop_name:{type:'string'},customer_name:{type:'string'},vehicle:{type:'string'},license_plate:{type:'string'},preset:{type:'string',enum:['bremsen','inspektion','reifen','huau','batterie','fehler']},kleinunternehmer_19:{type:'boolean'}}},run:function(a){a=a||{};if(a.workshop_name!==undefined)$('w_name').value=a.workshop_name;if(a.customer_name!==undefined)$('k_name').value=a.customer_name;if(a.vehicle!==undefined)$('f_mod').value=a.vehicle;if(a.license_plate!==undefined)$('f_kz').value=a.license_plate;if(a.kleinunternehmer_19!==undefined)$('klein19').checked=!!a.kleinunternehmer_19;if(a.preset&&PRESETS[a.preset])applyPreset(a.preset);else render();return $('doc').innerText+'\n\nWhatsApp:\n'+waText();}};
 
-var CAPTURE_URL="https://formsubmit.co/ajax/ksystemnotifications@gmail.com";
+var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA='werkstattos';
 var CONSENT='DOI-Einwilligung Warteliste werkstattos v2026-12-02';
 $('kvaWl').addEventListener('submit',function(e){

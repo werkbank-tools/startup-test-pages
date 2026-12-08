@@ -113,7 +113,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="ok" id="kontaktOk" role="status"><strong>Danke, Ihre Nachricht ist unterwegs.</strong> Wir antworten an die angegebene E-Mail-Adresse. Wenn etwas nicht ankommt, schreiben Sie uns bitte direkt an ksystemnotifications@gmail.com.</div>
 <script>
 (function(){
-var CAPTURE_URL="https://formsubmit.co/ajax/ksystemnotifications@gmail.com";
+var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 document.getElementById('cfKontakt').addEventListener('submit',function(ev){
   ev.preventDefault();
   var err=document.getElementById('kontaktErr'); err.textContent='';

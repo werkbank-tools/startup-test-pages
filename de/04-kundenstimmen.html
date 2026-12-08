@@ -61,7 +61,7 @@
 <script>const IDEA_ID = "04-kundenstimmen";</script>
 <script src="/startup-test-pages/waitlist-delivery-v1.js"></script>
 <script>
-const CAPTURE_URL = "https://formsubmit.co/ajax/ksystemnotifications@gmail.com";  // one-line setup: real form endpoint goes here
+const CAPTURE_URL = "https://werkbank-forms.ksystemnotifications.workers.dev/submit";  // one-line setup: real form endpoint goes here
 let chosenTier = null;
 function pickTier(name){ chosenTier = name;
   document.querySelectorAll('.tier').forEach(t=>t.classList.toggle('selected', t.dataset.tier===name));
