@@ -64,16 +64,16 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <script src="/startup-test-pages/assets/wb-lang.js"></script>
 </head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/startup-test-pages/de/helm/"><svg viewBox='0 0 32 32' aria-hidden='true'><circle cx='16' cy='16' r='8.5' fill='none' stroke='#C9A227' stroke-width='3'/><circle cx='16' cy='16' r='3' fill='#E8C66A'/><g stroke='#C9A227' stroke-width='2.6' stroke-linecap='round'><path d='M16 2v8M16 22v8M2 16h8M22 16h8M6.1 6.1l5.6 5.6M20.3 20.3l5.6 5.6M25.9 6.1l-5.6 5.6M11.7 20.3l-5.6 5.6'/></g></svg><span>Helm <span class="studio">von Werkbank</span></span></a>
-<nav class="top"><a href="/startup-test-pages/de/helm/#so-gehts">So geht's</a><a href="/startup-test-pages/de/helm/#preise">Preise</a><a href="/startup-test-pages/de/helm/#datenschutz">Datenschutz</a><a href="/startup-test-pages/de/helm/#zugang">Zugang anfragen</a></nav></div></header>
+<nav class="top"><a href="/startup-test-pages/de/helm/#so-gehts">So geht's</a><a href="/startup-test-pages/de/helm/#preise">Preise</a><a href="/startup-test-pages/de/helm/#datenschutz">Datenschutz</a><a href="/startup-test-pages/de/helm/#zugang">Auf die Warteliste</a></nav></div></header>
 <main class="wrap">
 <section class="hero">
 <div class="kicker">Für Gründer, Selbstständige und kleine Teams</div>
 <h1>Helm entwirft Ihre E-Mail-Antworten. Sie geben frei.</h1>
 <p class="promise">Leiten Sie eine E-Mail an Ihre Helm-Adresse weiter oder setzen Sie Helm in CC. Helm erkennt, worum es geht, und legt Ihnen einen Antwortentwurf in Ihrem Ton vor, auf Deutsch und in der Sie-Form. Erst nach Ihrem Klick geht die Antwort raus.</p>
-<div class="btns"><a class="btn" href="#zugang">Zugang anfragen</a><a class="btn ghost" href="/startup-test-pages/de/helm/antwort-vorlagen-generator.html">Kostenlosen Antwort-Generator testen</a></div>
+<div class="btns"><a class="btn" href="#zugang">Auf die Warteliste</a><a class="btn ghost" href="/startup-test-pages/de/helm/antwort-vorlagen-generator.html">Kostenlosen Antwort-Generator testen</a></div>
 </section>
 
-<div class="panel status"><strong>Stand heute:</strong> Der Kern von Helm läuft bei uns im Test: E-Mail-Eingang per Weiterleitung, Erkennen der Anfrage, Antwortentwurf, Freigabe per Klick, STOP-Befehl und Schutz vor Endlosschleifen. Als Nächstes stellen wir Kundenkonten, den Betrieb auf Servern in der EU und die Abrechnung fertig. Wir öffnen den Zugang schrittweise, zuerst für die Warteliste.</div>
+<div class="panel status"><strong>Stand heute:</strong> Im Test laufen Weiterleitung, Entwurf und Freigabe per Klick. Der Zugang öffnet schrittweise, zuerst für die Warteliste.</div>
 
 <h2 id="so-gehts">So funktioniert Helm</h2>
 <div class="grid3">
@@ -100,10 +100,6 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 </div>
 <p class="small">Nur Warteliste. Es wird noch nichts abgebucht. Ein Kauf ist auf dieser Seite noch nicht möglich.</p>
 
-<!-- ZAHLUNGSLINK-PLATZHALTER (nur Ben): Sobald ein Stripe- oder PayPal-Zahlungslink, AGB, Widerrufsbelehrung (falls B2C) und der AVV freigegeben sind,
-     den Link unten eintragen, style="display:none" entfernen und die Hinweise "kein Kauf möglich" auf dieser Seite und im Impressum anpassen. -->
-<div class="panel" id="jetzt-buchen" style="display:none"><h3>Helm Mail buchen</h3><p><a class="btn" href="#ZAHLUNGSLINK-EINTRAGEN" rel="nofollow">Jetzt buchen</a></p><p class="small">Mit der Buchung gelten unsere AGB und der Auftragsverarbeitungsvertrag.</p></div>
-
 <h2 id="datenschutz">Datenschutz von Anfang an</h2>
 <ul class="ticks">
 <li>Helm sieht nur, was Sie weiterleiten oder in CC setzen.</li>
@@ -115,7 +111,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 
 <span id="warteliste"></span>
 <div class="formbox" id="zugang">
-<h2 style="margin-top:0">Zugang anfragen</h2>
+<h2 style="margin-top:0">Auf die Warteliste</h2>
 <form id="wl" novalidate>
 <input type="hidden" id="tierField" value="tier2-mail">
 <input type="hidden" id="offerField" value="founder">
@@ -127,9 +123,9 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <input id="email" type="email" autocomplete="email" placeholder="name@firma.de">
 <label for="task">Welche E-Mails kosten Sie am meisten Zeit? <span class="small">(optional)</span></label>
 <input id="task" type="text" maxlength="200" placeholder="z. B. Terminabsprachen, Kundenanfragen, Angebote">
-<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Informationen zum Start von Helm und gelegentliche Produkt-Updates erhalten. Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung. Die Einwilligung kann ich jederzeit widerrufen, z. B. per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
+<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Infos zum Start von Helm erhalten (höchstens eine Erinnerung). Widerruf jederzeit per Antwort. Gespeichert bei Cloudflare, ggf. Kopie über FormSubmit (USA). Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
 <p class="err" id="err" role="alert"></p>
-<button class="btn" type="submit" id="wlBtn">Zugang anfragen</button>
+<button class="btn" type="submit" id="wlBtn">Auf die Warteliste</button>
 </form>
 <div class="ok" id="ok" role="status"><strong>Sie stehen auf der Liste.</strong> Wir melden uns, sobald es losgeht.</div>
 </div>
@@ -138,7 +134,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="helm-de";
-var CONSENT="Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, helm-de v2026-12-07";
+var CONSENT="Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, helm-de v2026-12-14";
 var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben d\u00fcrfen.",net:"Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.",wait:"Wird gesendet \u2026"};
 var TIERS={"tier2-mail": {"event": "signup-helm-tier2", "label": "Sie fragen Zugang zum Stabschef (Helm Mail) an. 20 €/Monat, nur Warteliste. Es wird nichts abgebucht; ein Kauf ist auf dieser Seite noch nicht möglich."}, "tier3-desktop": {"event": "signup-helm-tier3", "label": "Sie fragen Zugang zu Essential (Helm Desktop) an. 79 €/Monat, Helm Mail inklusive, nur Warteliste. Es wird nichts abgebucht; ein Kauf ist auf dieser Seite noch nicht möglich."}};
 var LANG="de";

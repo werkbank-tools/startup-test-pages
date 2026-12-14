@@ -6,14 +6,14 @@
 <link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-erklaert.html">
 <link rel="alternate" hreflang="de" href="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-erklaert.html">
 <link rel="alternate" hreflang="x-default" href="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-erklaert.html">
-<meta name="theme-color" content="#0A1626">
+<meta name="theme-color" content="#121417">
 <meta property="og:type" content="article"><meta property="og:locale" content="de_DE">
 <meta property="og:title" content="GOÄ-Faktor erklärt: 1,0 bis 3,5, Schwellenwert 2,3 | AbrechnungsLotse"><meta property="og:description" content="GOÄ-Steigerungsfaktor einfach erklärt: Gebührenrahmen, Regelhöchstsatz 2,3 / 1,8 / 1,15, Höchstsatz, Begründung nach § 12 GOÄ und warum A, E, M, O keine Vereinbarung erlauben."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/abrechnungslotse/goae-faktor-erklaert.html">
 <meta property="og:site_name" content="AbrechnungsLotse">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' aria-hidden='true'>
 <style>
-:root{--bg:#0A1626;--panel:#102138;--line:#22395A;--accent:#62B8FF;--accent2:#C9A227;--text:#EDF3FA;--muted:#A6B7CC;--ink:#06121F}
+:root{--bg:#121417;--panel:#1B1F25;--line:#333A44;--accent:#62B8FF;--accent2:#A9D8FF;--text:#EEF0F3;--muted:#A9B1BC;--ink:#121417}
 *{box-sizing:border-box}
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
@@ -166,9 +166,9 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" id="hpField" tabindex="-1" autocomplete="off"></label></div>
 <label for="email">E-Mail-Adresse</label>
 <input id="email" type="email" autocomplete="email" placeholder="praxis@beispiel.de">
-<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Informationen zum Start von AbrechnungsLotse und gelegentliche Produkt-Updates erhalten. Wir schreiben Ihnen, wenn es losgeht, und höchstens einmal zur Erinnerung. Die Einwilligung kann ich jederzeit widerrufen, z. B. per Antwort auf jede E-Mail. Ihre Eintragung wird bei Cloudflare (Datenbank D1) gespeichert; wenn der Dienst FormSubmit (formsubmit.co) erreichbar ist, geht zusätzlich eine Kopie per E-Mail an unser Postfach. FormSubmit veröffentlicht derzeit keine DPF-Teilnahme und keine Standardvertragsklauseln, daher kann eine Übermittlung in die USA oder ein anderes Drittland mit den in der Datenschutzerklärung genannten Risiken stattfinden. Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
+<label class="consent"><input type="checkbox" id="consent"> <span>Ja, ich möchte per E-Mail Infos zum Start von AbrechnungsLotse erhalten (höchstens eine Erinnerung). Widerruf jederzeit per Antwort. Gespeichert bei Cloudflare, ggf. Kopie über FormSubmit (USA). Details: <a href="/startup-test-pages/de/datenschutz.html">Datenschutz</a>.</span></label>
 <p class="err" id="err" role="alert"></p>
-<button class="btn" type="submit" id="wlBtn">Kostenlos vormerken</button>
+<button class="btn" type="submit" id="wlBtn">Auf die Warteliste</button>
 </form>
 <div class="ok" id="ok" role="status"><strong>Sie stehen auf der Liste.</strong> Wir melden uns, sobald es losgeht.</div>
 </div>
@@ -177,7 +177,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:8px}
 (function(){
 var CAPTURE_URL="https://werkbank-forms.ksystemnotifications.workers.dev/submit";
 var IDEA="abrechnungslotse";
-var CONSENT="Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, abrechnungslotse v2026-12-02";
+var CONSENT="Einwilligung Warteliste: E-Mail zum Start und höchstens eine Erinnerung, abrechnungslotse v2026-12-14";
 var MSG={mail:"Bitte eine g\u00fcltige E-Mail-Adresse eingeben.",consent:"Bitte die Einwilligung ankreuzen, damit wir Ihnen schreiben d\u00fcrfen.",net:"Das Senden hat leider nicht geklappt. Bitte versuchen Sie es in einigen Minuten noch einmal oder schreiben Sie uns direkt per E-Mail an ksystemnotifications@gmail.com.",wait:"Wird gesendet \u2026"};
 window.pickTier=function(name){document.querySelectorAll('.tier').forEach(function(t){t.classList.toggle('selected',t.dataset.tier===name);t.setAttribute('aria-pressed',t.dataset.tier===name?'true':'false');});document.getElementById('tierField').value=name;};
 document.getElementById('wl').addEventListener('submit',function(e){
