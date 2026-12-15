@@ -25,7 +25,7 @@ A chief of staff keeps a busy founder's day from eating the founder. They filter
 
 - Follows up. Remembers who owes whom a reply.
 
-- Keeps the calendar honest. Proposes times and protects focus blocks.
+- Keeps the calendar on track. Proposes times and protects focus blocks.
 
 - Tidies. Files, notes, attachments, the desktop.
 

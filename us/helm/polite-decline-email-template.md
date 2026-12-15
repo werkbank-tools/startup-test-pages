@@ -49,7 +49,7 @@ Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, 
 
 **Should I give a reason when declining?**
 
-It's optional. One short, honest line is enough; long explanations invite back-and-forth.
+It's optional. One short, clear line is enough; long explanations invite back-and-forth.
 
 ## More guides
 

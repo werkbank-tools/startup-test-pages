@@ -15,7 +15,7 @@ Absagen, Verschieben, Nachfassen, Bestätigen: Situation wählen, Namen eintrage
 
 Weitere Ratgeber: Meeting verschieben per E-Mail: Formulierungen & Vorlagen · Höflich Nein sagen per E-Mail: Vorlagen für Absagen · KI-Assistent, der Ihren Desktop organisiert
 
-Eine Absage ist unangenehm, eine schlechte Absage kostet Vertrauen. Mit diesen Bausteinen bleibt sie kurz, ehrlich und freundlich.
+Eine Absage ist unangenehm, eine schlechte Absage kostet Vertrauen. Mit diesen Bausteinen bleibt sie kurz, klar und freundlich.
 
 ## Die drei Bausteine einer guten Absage
 
