@@ -17,7 +17,7 @@ Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und se
 
 Beispiele:
 
-### Pflichtfelder Ihrer Rechnung (abhaken, was vorhanden ist)
+### Pflichtfelder Ihrer Rechnung (ankreuzen, was vorhanden ist)
 
 BelegBote soll Belege und Rechnungen später automatisch einsammeln und prüfen.
 

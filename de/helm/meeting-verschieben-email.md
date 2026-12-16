@@ -19,7 +19,7 @@ Das Problem beim Verschieben ist selten die Absage, sondern das Hin und Her dana
 
 ## Gute Formulierungen
 
-- „Können wir unser Meeting verschieben? Ich könnte Dienstag 10:00 oder Mittwoch 14:30.“
+- „Können wir unser Meeting verschieben? Ich könnte am Dienstag um 10:00 Uhr oder am Mittwoch um 14:30 Uhr.“
 
 - „Wenn beides nicht passt, nennen Sie mir gern zwei Zeiten, die Ihnen besser liegen.“
 
@@ -31,7 +31,7 @@ Das Problem beim Verschieben ist selten die Absage, sondern das Hin und Her dana
 
 ## Noch weniger Hin und Her
 
-Ein Buchungslink hilft, wenn der andere sich gern selbst einen Slot sucht. Bei wichtigen Kontakten wirken zwei persönlich vorgeschlagene Zeiten meist freundlicher.
+Ein Buchungslink hilft, wenn der andere sich gern selbst einen Termin sucht. Bei wichtigen Kontakten wirken zwei persönlich vorgeschlagene Zeiten meist freundlicher.
 
 Eigene Verschiebe-Mail im Generator erstellen
 

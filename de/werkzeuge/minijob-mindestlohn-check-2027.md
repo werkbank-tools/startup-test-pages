@@ -55,7 +55,7 @@ General information on German Minijob rules, not legal or tax advice. Special ca
 
 ## Minijob-Check 2027: Mindestlohn und 633-€-Grenze
 
-Stundenlohn und Stunden eintragen. Sie sehen sofort, ob der Lohn den Mindestlohn 2027 erreicht, unter der Minijob-Grenze bleibt und wie viele Stunden hineinpassen.
+Stundenlohn und Stunden eintragen. Sie sehen sofort, ob der Lohn den Mindestlohn 2027 erreicht, unter der Minijob-Grenze bleibt und wie viele Stunden möglich sind.
 
 ## Häufige Fragen
 

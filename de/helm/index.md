@@ -51,7 +51,7 @@ Mit der Buchung gelten unsere AGB und der Auftragsverarbeitungsvertrag.
 
 - Ihre E-Mails werden nicht zum Training von KI-Modellen verwendet.
 
-- Vor dem Start: vollständige Liste der Dienstleister mit Standort, Ziel EU, und ein AVV nach Art. 28 DSGVO für Geschäftskunden.
+- Vor dem Start: vollständige Liste der Dienstleister mit Standort; Ziel ist die Verarbeitung in der EU; dazu ein AVV nach Art. 28 DSGVO für Geschäftskunden.
 
 Datenschutzhinweise zum Helm-Dienst lesen
 
@@ -69,7 +69,7 @@ Standard ist: Sie geben jede Antwort mit einem Klick frei. Nur wenn Sie es ausdr
 
 **Wann kann ich Helm nutzen?**
 
-Wir öffnen den Zugang schrittweise, zuerst für die Warteliste in der Reihenfolge der Anfragen. Einen festen Termin nennen wir erst, wenn er feststeht. Sie hören zuerst von uns.
+Wir öffnen den Zugang schrittweise, zuerst für die Warteliste in der Reihenfolge der Anfragen. Einen festen Termin nennen wir erst, wenn er feststeht. Sie erfahren es zuerst von uns.
 
 **Was kostet die Zugangsanfrage?**
 

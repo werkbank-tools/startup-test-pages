@@ -1,19 +1,19 @@
-# Meal-Prep-Business gründen: Checkliste für Deutschland | PrepPilot
+# Meal-Prep-Betrieb gründen: Checkliste für Deutschland | PrepPilot
 
 > Gewerbe, Registrierung bei der Lebensmittelüberwachung, IfSG-Belehrung, HACCP, Kennzeichnung, Verpackungsgesetz: Was Sie vor dem Start erledigen sollten.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/de/preppilot/meal-prep-business-gruenden.html
 Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
-# Meal-Prep-Business gründen: Die Checkliste für Deutschland
+# Meal-Prep-Betrieb gründen: Die Checkliste für Deutschland
 
 Stand: 2. Dezember 2026 · PrepPilot
 
-### Kostenloser Allergen-Etikett- & Food-Cost-Rechner
+### Kostenloser Allergen-Etikett- & Wareneinsatz-Rechner
 
-Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
+Zutaten eintragen, Allergene ankreuzen: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
 
-Weitere Ratgeber: Die 14 Allergene: Kennzeichnung nach LMIV für Meal-Prep · Food Cost berechnen: Formel & Beispiel für Meal-Prep · Meal-Prep-Abo mit SEPA-Lastschrift: So funktioniert's
+Weitere Ratgeber: Die 14 Allergene: Kennzeichnung nach LMIV für Meal-Prep · Wareneinsatz berechnen: Formel & Beispiel für Meal-Prep · Meal-Prep-Abo mit SEPA-Lastschrift: So funktioniert's
 
 Vorgekochte Mahlzeiten verkaufen klingt einfach. Vor dem ersten Abo stehen aber einige Pflichten. Diese Übersicht hilft beim Sortieren; die Details klären Sie mit den zuständigen Stellen vor Ort.
 
@@ -53,9 +53,9 @@ Betriebshaftpflicht, Produkthaftung und die richtige Umsatzsteuer: Das gehört i
 
 Allgemeine Information, keine Rechtsberatung. Anforderungen können je nach Bundesland und Kommune abweichen.
 
-### Kostenloser Allergen-Etikett- & Food-Cost-Rechner
+### Kostenloser Allergen-Etikett- & Wareneinsatz-Rechner
 
-Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
+Zutaten eintragen, Allergene ankreuzen: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
 
 ## Häufige Fragen
 

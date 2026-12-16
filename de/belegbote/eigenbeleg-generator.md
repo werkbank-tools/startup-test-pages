@@ -19,7 +19,7 @@ Alles bleibt in Ihrem Browser: Das Tool speichert nichts auf einem Server und se
 
 ## Monats-Check: Fehlen noch Belege?
 
-Haken Sie ab, was für den Monat erledigt ist. Nichts wird gespeichert.
+Kreuzen Sie an, was für den Monat erledigt ist. Nichts wird gespeichert.
 
 Gefällt Ihnen das Tool? BelegBote soll das später automatisch erledigen.
 

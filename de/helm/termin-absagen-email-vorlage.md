@@ -33,7 +33,7 @@ Eine Absage ist unangenehm, eine schlechte Absage kostet Vertrauen. Mit diesen B
 
 - So früh wie möglich absagen. Je kürzer vorher, desto wichtiger der Alternativvorschlag.
 
-- Im Kalender ebenfalls absagen, damit der Slot für alle frei wird.
+- Im Kalender ebenfalls absagen, damit der Termin für alle frei wird.
 
 - Zwei konkrete Alternativen sind besser als „Wann passt es Ihnen?“.
 

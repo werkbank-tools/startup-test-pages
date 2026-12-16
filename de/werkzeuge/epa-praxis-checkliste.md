@@ -50,7 +50,7 @@ General information on ePA duties in Germany, not legal advice. Your KV or KZV a
 
 ## ePA-Checkliste für Ihre Praxis
 
-Seit 01.10.2025 müssen Praxen die ePA nutzen und befüllen. Haken Sie ab, was steht, und erhalten Sie die offenen Punkte mit Rechtsgrundlage.
+Seit 01.10.2025 müssen Praxen die ePA nutzen und befüllen. Kreuzen Sie an, was schon vorhanden ist, und erhalten Sie die offenen Punkte mit Rechtsgrundlage.
 
 ## Häufige Fragen
 

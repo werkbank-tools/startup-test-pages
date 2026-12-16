@@ -11,7 +11,7 @@ Stand: 2. Dezember 2026 · PrepPilot
 
 ### Kostenloser Allergen-Etikett- & Food-Cost-Rechner
 
-Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
+Zutaten eintragen, Allergene ankreuzen: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
 
 Weitere Ratgeber: Die 14 Allergene: Kennzeichnung nach LMIV für Meal-Prep · Food Cost berechnen: Formel & Beispiel für Meal-Prep · Meal-Prep-Business gründen: Checkliste für Deutschland
 
@@ -25,7 +25,7 @@ Wer Lastschriften einzieht, braucht eine Gläubiger-ID. Sie wird online bei der 
 
 Ihr Kunde erteilt Ihnen ein Mandat. Darin stehen unter anderem Ihre Gläubiger-ID, eine Mandatsreferenz, Name und IBAN des Kunden sowie der Hinweis auf sein Erstattungsrecht. Viele Zahlungsanbieter bieten dafür fertige Online-Formulare an.
 
-## 3. Vorabankündigung (Pre-Notification)
+## 3. Vorabankündigung
 
 Vor jeder Abbuchung informieren Sie den Kunden über Betrag und Datum. Standard sind 14 Kalendertage vorher, eine kürzere Frist können Sie vereinbaren, z. B. in den AGB. Bei gleichbleibenden Abo-Beträgen genügt oft eine Ankündigung aller Termine auf einmal.
 
@@ -45,7 +45,7 @@ Allgemeine Information, keine Rechts- oder Bankberatung.
 
 ### Kostenloser Allergen-Etikett- & Food-Cost-Rechner
 
-Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
+Zutaten eintragen, Allergene ankreuzen: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
 
 ## Häufige Fragen
 

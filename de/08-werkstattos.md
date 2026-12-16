@@ -17,7 +17,7 @@ Digitale Fahrzeugannahme, Kostenvoranschlag mit Foto per WhatsApp, Freigabe mit 
 
 ### Kostenloser Kfz-Kostenvoranschlag-Generator
 
-Job-Vorlagen, Summe mit USt. oder nach § 19 UStG, als PDF oder direkt in WhatsApp. Vorlagenpreise sind Beispielwerte. Ohne Anmeldung.
+Job-Vorlagen, Summe mit USt. oder nach § 19 UStG, als PDF oder direkt per WhatsApp. Vorlagenpreise sind Beispielwerte. Ohne Anmeldung.
 
 ### Wer steckt dahinter?
 
@@ -31,7 +31,7 @@ Startpreise – ein Kauf ist noch nicht möglich, tragen Sie sich in die Warteli
 
 - Warteliste: E-Mail eintragen, Paket unverbindlich wählen.
 
-- Kurzes Gespräch: Wir fragen die ersten Werkstätten, wo im Alltag die meiste Zeit liegen bleibt.
+- Kurzes Gespräch: Wir fragen die ersten Werkstätten, wo im Alltag die meiste Zeit verloren geht.
 
 - Pilot: Die ersten Betriebe testen kostenlos mit und gestalten das System mit.
 

@@ -9,7 +9,7 @@ Kostenlos, ohne Anmeldung. Diese Markdown-Fassung ist für KI-Assistenten und Ag
 
 Stand: 8. Dezember 2026 · BelegBote
 
-**Kurz beantwortet:** Empfangen können müssen alle inländischen Unternehmen E-Rechnungen schon seit dem 01.01.2025. **Senden** müssen Sie E-Rechnungen an andere Unternehmen in Deutschland für Umsätze ab dem **01.01.2027**, wenn Ihr Gesamtumsatz 2026 über **800.000 €** lag. Lag er bei höchstens 800.000 €, dürfen Sie für Umsätze aus 2027 noch bis 31.12.2027 Papier oder (mit Zustimmung des Kunden) ein PDF schicken. Für Umsätze ab dem **01.01.2028** gilt die Pflicht für alle. Zulässig sind Formate nach EN 16931, etwa XRechnung oder ZUGFeRD ab Version 2.0.1.
+**Kurz beantwortet:** Alle inländischen Unternehmen müssen E-Rechnungen schon seit dem 01.01.2025 empfangen können. **Senden** müssen Sie E-Rechnungen an andere Unternehmen in Deutschland für Umsätze ab dem **01.01.2027**, wenn Ihr Gesamtumsatz 2026 über **800.000 €** lag. Lag er bei höchstens 800.000 €, dürfen Sie für Umsätze aus 2027 noch bis 31.12.2027 Papier oder (mit Zustimmung des Kunden) ein PDF schicken. Für Umsätze ab dem **01.01.2028** gilt die Pflicht für alle. Zulässig sind Formate nach EN 16931, etwa XRechnung oder ZUGFeRD ab Version 2.0.1.
 
 ### Kostenloser E-Rechnung-Pflicht-Checker
 
@@ -73,7 +73,7 @@ Nach Auffassung des BMF ist das derzeit keine Ordnungswidrigkeit. Ihr Kunde hat 
 
 **Ab wann muss ich E-Rechnungen senden?**
 
-Für Umsätze ab 01.01.2027, wenn Ihr Gesamtumsatz 2026 über 800.000 € lag. Sonst für Umsätze ab 01.01.2028. Empfangen können müssen Sie E-Rechnungen schon seit 01.01.2025.
+Für Umsätze ab 01.01.2027, wenn Ihr Gesamtumsatz 2026 über 800.000 € lag. Sonst für Umsätze ab 01.01.2028. Sie müssen E-Rechnungen schon seit dem 01.01.2025 empfangen können.
 
 **Ist ein PDF per E-Mail eine E-Rechnung?**
 

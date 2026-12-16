@@ -17,7 +17,7 @@ Menüplan, LMIV-Allergen-Etiketten, SEPA-Abos, Kochlisten und Liefer-Routen in e
 
 ### Kostenloser Allergen-Etikett- & Food-Cost-Rechner
 
-Zutaten eintragen, Allergene anhaken: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
+Zutaten eintragen, Allergene ankreuzen: Sie bekommen Wareneinsatz pro Portion und ein druckfertiges Etikett mit hervorgehobenen Allergenen.
 
 ### Wer steckt dahinter?
 
@@ -43,7 +43,7 @@ Startpreise – ein Kauf ist noch nicht möglich, tragen Sie sich in die Warteli
 
 **Gibt es PrepPilot schon?**
 
-Noch nicht. Wir bauen es mit den ersten Betrieben auf der Warteliste. Den Allergen-Etikett- und Food-Cost-Rechner können Sie heute schon nutzen.
+Noch nicht. Wir bauen es mit den ersten Betrieben auf der Warteliste. Den Allergen-Etikett- und Wareneinsatz-Rechner können Sie heute schon nutzen.
 
 **Was kostet die Warteliste?**
 
