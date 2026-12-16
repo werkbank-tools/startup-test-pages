@@ -13,15 +13,15 @@ Leiten Sie eine E-Mail an Ihre Helm-Adresse weiter oder setzen Sie Helm in CC. H
 
 ## Was Helm für Sie übernimmt
 
-- Antwortentwürfe auf weitergeleitete E-Mails, kurz und präzise, in Ihrem Ton im Test
+- Antwortentwürfe auf weitergeleitete E-Mails, kurz und präzise, in Ihrem Ton
 
-- Terminanfragen erkennen und einen Vorschlag mit Ihren Arbeitszeiten machen im Test
+- Terminanfragen erkennen und einen Vorschlag mit Ihren Arbeitszeiten machen
 
-- Offene Fragen aus langen E-Mails herausziehen, damit nichts untergeht im Test
+- Offene Fragen aus langen E-Mails herausziehen, damit nichts untergeht
 
-- Freigabe pro Antwort als Standard, auf Wunsch „immer erlauben“ für bestimmte Aufgaben im Test
+- Freigabe pro Antwort als Standard, auf Wunsch „immer erlauben“ für bestimmte Aufgaben
 
-- Schutz eingebaut: keine Antworten an noreply-Adressen, Newsletter oder automatische Mails, kein Ping-Pong mit sich selbst, STOP schaltet einen Verlauf stumm im Test
+- Schutz eingebaut: keine Antworten an noreply-Adressen, Newsletter oder automatische Mails, kein Ping-Pong mit sich selbst, STOP schaltet einen Verlauf stumm
 
 - Kundenkonto, EU-Betrieb, Abrechnung für den Start in Arbeit
 
@@ -35,7 +35,7 @@ Jetzt nutzen
 
 ### Helm Desktop
 
-Nur Warteliste. Es wird noch nichts abgebucht. Ein Kauf ist auf dieser Seite noch nicht möglich.
+Nur Warteliste. Es wird noch nichts abgebucht.
 
 ### Helm Mail buchen
 
