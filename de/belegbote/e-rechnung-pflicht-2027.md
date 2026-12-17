@@ -38,7 +38,7 @@ Keine E-Rechnung brauchen Sie in diesen Fällen:
 - **Privatkunden (B2C):** Hier bleibt alles wie bisher.
 - **Viele steuerfreie Umsätze** nach § 4 Nr. 8 bis 29 UStG, etwa steuerfreie Wohnungsvermietung oder Heilbehandlungen.
 - **Kleinbetragsrechnungen** bis 250 € brutto (§ 33 UStDV) und **Fahrausweise** (§ 34 UStDV).
-- **Kleinunternehmer** nach § 19 UStG dürfen weiter sonstige Rechnungen schreiben (§ 34a UStDV). Wechseln sie zur Regelbesteuerung, gilt die Pflicht ab diesem Zeitpunkt.
+- **Kleinunternehmer** nach § 19 UStG dürfen weiter sonstige Rechnungen schreiben (§ 34a UStDV). Wechseln Sie zur Regelbesteuerung, gilt die Pflicht ab diesem Zeitpunkt.
 - **Leistungen an juristische Personen, die keine Unternehmer sind**, etwa viele Vereine. Für Rechnungen an Behörden gelten eigene Vorschriften (z. B. die E-Rechnungsverordnung des Bundes).
 
 ## Welche 800.000 € zählen?

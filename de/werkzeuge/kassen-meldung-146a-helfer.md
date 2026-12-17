@@ -36,7 +36,7 @@ No. It only prepares the data in your browser. Submit it in Mein ELSTER.
 - [BMF: Ausfüllanleitung – Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO), Stand 02.12.2024 (Feldnamen, TSE-Seriennummer 64 Hex-Zeichen, BSI-Zertifizierungs-ID)](https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/FAQ-Ausfuellanleitung.pdf?__blob=publicationFile)
 - [BMF: FAQ zum Kassengesetz und zur Mitteilungspflicht](https://www.bundesfinanzministerium.de/Content/DE/FAQ/FAQ-steuergerechtigkeit-belegpflicht.html)
 - [ELSTER: Formular „Mitteilung über elektronische Aufzeichnungssysteme (§ 146a Absatz 4 AO)“ – eine Mitteilung je Betriebsstätte, stets alle Systeme (Bruttomethode), max. 1.000 Systeme](https://www.elster.de/eportal/formulare-leistungen/alleformulare/aufzeichnung146a)
-- [§ 108 Abs. 3 AO – Fristende an Samstag, Sonntag oder Feiertag](https://www.gesetze-im-internet.de/ao_1977/__108.html)
+- [§ 108 Abs. 3 AO – Fristende am Samstag, Sonntag oder Feiertag](https://www.gesetze-im-internet.de/ao_1977/__108.html)
 
 General information on § 146a (4) AO, not tax advice. This tool does not submit anything; only the ELSTER form or the ERiC interface counts as a valid notification. Check special cases (taximeters, several locations, cloud TSE) with your tax advisor.
 

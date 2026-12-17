@@ -35,7 +35,7 @@ Die Mitteilungspflicht trifft alle, die Geschäftsvorfälle mit einem **elektron
 | Kasse vor dem 01.07.2025 angeschafft und am 01.07.2025 noch im Einsatz | bis 31.07.2025 (abgelaufen; jetzt umgehend nachholen) |
 | Kasse ab dem 01.07.2025 angeschafft | innerhalb eines Monats nach Anschaffung |
 | Kasse außer Betrieb genommen | innerhalb eines Monats nach Außerbetriebnahme |
-| Fristende an Samstag, Sonntag oder Feiertag | nächster Werktag (§ 108 Abs. 3 AO) |
+| Fristende am Samstag, Sonntag oder Feiertag | nächster Werktag (§ 108 Abs. 3 AO) |
 
 Systeme, die am 01.07.2025 schon nicht mehr vorhanden waren, fallen nicht unter die Mitteilungspflicht. Bei geleasten oder gemieteten Kassen gilt der **Beginn der Überlassung** als Anschaffung. Reine Software-Updates müssen Sie nicht melden.
 
