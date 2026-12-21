@@ -1,4 +1,4 @@
-# Datenschutzhinweise zum Helm-Dienst (Vorabfassung)
+# Datenschutzhinweise zum Helm-Dienst
 
 > Wie Helm E-Mails verarbeitet, die Sie weiterleiten: Zwecke, Rechtsgrundlagen, Dienstleister, Speicherdauer und Ihre Rechte.
 
@@ -9,7 +9,7 @@ Diese Markdown-Fassung ist für KI-Assistenten und Agenten.
 
 # Datenschutzhinweise zum Helm-Dienst
 
-Vorabfassung, Stand 7. Dezember 2026. Diese Hinweise beschreiben, wie der Helm-Dienst E-Mails verarbeiten wird, sobald der Zugang öffnet. Bis dahin verarbeiten wir über die Helm-Seite nur Wartelisten-Anfragen; dafür gilt unsere allgemeine [Datenschutzerklärung](/startup-test-pages/de/datenschutz.html). Vor dem Start aktualisieren wir diese Hinweise, insbesondere die Liste der Dienstleister, und informieren alle Wartelisten-Mitglieder.
+Stand 7. Dezember 2026. Diese Hinweise beschreiben, wie der Helm-Dienst E-Mails verarbeiten wird, sobald der Zugang öffnet. Bis dahin verarbeiten wir über die Helm-Seite nur Wartelisten-Anfragen; dafür gilt unsere allgemeine [Datenschutzerklärung](/startup-test-pages/de/datenschutz.html). Vor dem Start aktualisieren wir diese Hinweise, insbesondere die Liste der Dienstleister, und informieren alle Wartelisten-Mitglieder.
 
 ## 1. Verantwortlicher
 
@@ -65,4 +65,4 @@ Verschlüsselte Übertragung (TLS), signierte Freigabe-Links, getrennte Kundenbe
 
 Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Einwilligungen können Sie jederzeit widerrufen (Art. 7 Abs. 3). Eine Nachricht an ksystemnotifications@gmail.com genügt. Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO).
 
-Stand: 7. Dezember 2026 (Vorabfassung)
+Stand: 7. Dezember 2026
