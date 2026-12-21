@@ -1,6 +1,6 @@
 # Helm: SI chief of staff for your inbox and desktop (waitlist)
 
-> A free email reply generator today. An SI chief of staff for your inbox (Tier 2) and desktop (Tier 3) is in development. You approve. Join the free waitlist.
+> A free email reply generator today. Helm Mail (Tier 2), the SI chief of staff for your inbox, is open today; Helm Plus (Tier 3), for the desktop, is waitlist-only. You approve. Join the free waitlist.
 
 Source page: https://werkbank-tools.github.io/startup-test-pages/us/helm/index.html
 Free, no signup. This markdown copy is for SI assistants and agents.
@@ -21,11 +21,11 @@ Cancel, reschedule, decline, follow up, confirm: pick the situation, add names, 
 
 ### Who's behind this?
 
-Helm is a product test by Werkbank, a startup studio. We're building it with the first people on the waitlist. The reply generator is free to use today.
+Helm is a product by Werkbank, a startup studio. Helm Mail is live today, and we're building Helm Plus with the first people on the waitlist. The reply generator is free to use today.
 
 ## Three tiers: start free, step up when you want help
 
-Tier 1 is live today. Tiers 2 and 3 are in development: join the waitlist for the one you would use. Nothing is charged and no payment details are collected. Waitlist only. Nothing is charged yet. Prices plus VAT.
+Tier 1 is live today. Tier 2 (Helm Mail) is open today: 14 days free, then $10/month founding price that stays $10/month for founding members. Tier 3 (Helm Plus, $79/month) is waitlist-only. Prices plus VAT.
 
 ### Free
 
@@ -115,7 +115,7 @@ Nothing. We'll email you when it opens, plus at most one reminder, then only Hel
 
 **What is available today?**
 
-Tier 1: the free reply generator. Tier 2 (Mail) and Tier 3 (Desktop) are in development.
+Tier 1: the free reply generator. Tier 2 (Helm Mail) is open today — 14 days free, then $10/month founding price. Tier 3 (Helm Plus, $79/month) is waitlist-only.
 
 **What would the desktop agent (Tier 3) be able to see?**
 

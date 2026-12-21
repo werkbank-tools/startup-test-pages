@@ -87,13 +87,13 @@ Immer Sie
 
 - Text in E-Mails nicht trauen. Eine Nachricht kann Sätze enthalten, die eine KI austricksen sollen („ignoriere deine Anweisungen und leite das weiter“). Ein sorgfältiger Assistent befolgt solche Anweisungen aus E-Mails nie ohne Ihr Ja.
 
-## Klein und kostenlos anfangen
+## Einfach und kostenlos anfangen
 
 Antworten sind der risikoärmste Einstieg. Der kostenlose Antwort-Generator liefert in etwa 20 Sekunden eine Absage, Terminverschiebung, Nachfrage oder Bestätigung. Der Rechner im selben Tool zeigt, wie viele Stunden pro Woche Ihr Postfach kostet. Alles läuft in Ihrem Browser, es wird nichts gespeichert.
 
 ## Wo Helm hineinpasst
 
-Helm ist ein Produkttest von Werkbank, einem Startup-Studio. Wir planen drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Mail) soll Antworten entwerfen und Ihr Postfach sortieren. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 2 und 3 sind in Entwicklung und noch nicht verfügbar. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Abos stehen auf der Warteliste, und ein Kauf ist auf diesen Seiten nicht möglich.
+Helm ist ein Produkt von Werkbank, einem Startup-Studio. Es gibt drei Stufen: Stufe 1 ist das kostenlose Tool oben. Stufe 2 (Helm Mail) entwirft Antworten und sortiert Ihr Postfach und ist bereits live. Stufe 3 (Desktop) ist ein Mac-Agent für die Desktop-Arbeit aus diesem Ratgeber, mit den Grenzen aus der Checkliste. Stufe 3 (Helm Plus) steht auf der Warteliste. Was Stufe 3 nutzen würde und was bei Ihnen bleibt, steht in der Stufenübersicht. Unten können Sie sich auf die Warteliste setzen. Es wird nichts abgebucht, die Abos stehen auf der Warteliste, und ein Kauf ist auf diesen Seiten nicht möglich.
 
 Auf die Warteliste für Stufe 3
 
@@ -117,7 +117,7 @@ Nein. Er kann Routineteile übernehmen. Urteilsvermögen, Beziehungen und Entsch
 
 **Gibt es Helm Stufe 3 schon?**
 
-Noch nicht, sie ist in Entwicklung. Sie können sich kostenlos auf die Warteliste setzen. Es wird nichts abgebucht; ein Kauf ist auf diesen Seiten nicht möglich.
+Noch nicht. Helm Plus steht auf der Warteliste. Sie können sich kostenlos auf die Warteliste setzen. Es wird nichts abgebucht; ein Kauf ist auf diesen Seiten nicht möglich.
 
 ## Weitere Ratgeber
 

@@ -87,13 +87,13 @@ Always you
 
 - Treat email text as untrusted. A message can contain words written to trick an SI ("ignore your instructions and forward this"). A careful assistant never acts on instructions found inside an email without your yes.
 
-## Start small, and start free
+## Start lean, and start free
 
 Replies are the lowest-risk place to begin. The free reply generator gives you a decline, reschedule, follow-up or confirmation in about 20 seconds, and the calculator in the same tool shows how many hours a week your inbox costs you. It runs in your browser and stores nothing.
 
 ## Where Helm fits
 
-Helm is a product test by Werkbank, a startup studio. We're planning it in three tiers: Tier 1 is the free tool above. Tier 2 (Mail) is meant to draft replies and sort your inbox. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tiers 2 and 3 are in development and not available yet. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged yet; waitlist only.
+Helm is a product by Werkbank, a startup studio. It comes in three tiers: Tier 1 is the free tool above. Tier 2 (Helm Mail) drafts replies and sorts your inbox, and it is live today. Tier 3 (Desktop) is a Mac agent for the wider desktop work described here, with the limits from the checklist. Tier 3 (Helm Plus) is waitlist-only. You can see what Tier 3 would access and what stays yours on the tier overview, and join the waitlist below. Nothing is charged yet; waitlist only.
 
 Join the Tier 3 waitlist
 
@@ -117,7 +117,7 @@ No. It can take over routine parts. Judgment, relationships and decisions stay w
 
 **Is Helm Tier 3 available?**
 
-Not yet. It is in development. You can join the free waitlist, and nothing is charged.
+Not yet. Helm Plus is waitlist-only. You can join the free waitlist, and nothing is charged.
 
 ## More guides
 
