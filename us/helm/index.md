@@ -57,7 +57,7 @@ An assistant that takes care of anything you want done on your computer, within 
 
 - It asks before it sends, posts, pays or deletes
 
-- Mac first. In development after Tier 2
+- Mac first. Planned after Helm Mail
 
 Waitlist only. Nothing is charged yet. Prices are shown per month, plus VAT. This is a waitlist, not an offer to sell. If we launch a paid plan you'll see the final price and terms before you decide.
 
