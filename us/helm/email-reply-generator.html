@@ -4,12 +4,12 @@
 <title>Free Email Reply Generator: Decline, Reschedule, Follow Up | Helm</title>
 <meta name="description" content="Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup.">
 <meta name="robots" content="index,follow">
-<link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html">
+<link rel="canonical" href="https://werkbank-tools.github.io/helm-mail/tools/email-reply-generator/">
 <link rel="alternate" hreflang="de" href="https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html">
-<link rel="alternate" hreflang="en" href="https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html">
+<link rel="alternate" hreflang="en" href="https://werkbank-tools.github.io/helm-mail/tools/email-reply-generator/">
 <meta name="theme-color" content="#121417">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_US">
-<meta property="og:title" content="Free Email Reply Generator: Decline, Reschedule, Follow Up | Helm"><meta property="og:description" content="Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html">
+<meta property="og:title" content="Free Email Reply Generator: Decline, Reschedule, Follow Up | Helm"><meta property="og:description" content="Free email templates in seconds: cancel or reschedule a meeting, politely decline, follow up, confirm. Formal or casual. No signup."><meta property="og:url" content="https://werkbank-tools.github.io/helm-mail/tools/email-reply-generator/">
 <meta property="og:site_name" content="Helm">
 <link rel="icon" type="image/png" href="/helm-mail/assets/Helm-Champagne-Spokes.png">
 <link rel="apple-touch-icon" href="/helm-mail/assets/Helm-Champagne-Spokes.png">
@@ -154,7 +154,7 @@ function greeting(lang, name, tone) {
         "((?:von\\s+und\\s+zu|von|van|zu|de)\\s+" + N +
         "(?:-" + N + ")?|" + N + "(?:\\s+" + N + ")+|" +
         N + "(?:-" + N + ")?)"));
-      if (!m) return tone === "casual" ? "Hallo," : "Guten Tag,";
+      if (!m) return tone === "casual" ? "Hallo," : (tone === "formal" && name && !name.includes("@") ? "Guten Tag, " + name + "," : "Guten Tag,");
       title = m[1].indexOf("Herr") === 0 ? "Herr" : "Frau";
       academic = (m[2] || "").trim();
       last = m[3].trim();
@@ -180,8 +180,11 @@ function greeting(lang, name, tone) {
     var etitle = e[1] + (e[1] === "Miss" ? "" : ".");
     return head + " " + etitle + " " + e[2].split(/\s+/).pop() + ",";
   }
+  if (tone === "formal" && name && !name.includes("@")) {
+    return "Dear " + name.replace(/^Dear\s+/i, "").replace(/[,!:]+$/, "") + ",";
+  }
   if (!name || name.indexOf("@") >= 0)
-    return tone === "casual" ? "Hi there," : "Hello,";
+    return tone === "casual" ? "Hi there," : tone === "formal" ? "Dear Sir or Madam," : "Hello,";
   if (tone === "casual") return "Hi " + name.split(/\s+/)[0] + ",";
   if (tone === "short") return "Hello " + name + ",";
   return "Dear " + name + ",";

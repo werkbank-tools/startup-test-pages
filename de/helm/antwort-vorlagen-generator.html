@@ -6,7 +6,7 @@
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html">
 <link rel="alternate" hreflang="de" href="https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html">
-<link rel="alternate" hreflang="en" href="https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html">
+<link rel="alternate" hreflang="en" href="https://werkbank-tools.github.io/helm-mail/tools/email-reply-generator/">
 <meta name="theme-color" content="#121417">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
 <meta property="og:title" content="E-Mail-Antwort-Generator: Absage, Verschieben, Nachfassen | Helm"><meta property="og:description" content="Kostenlose E-Mail-Vorlagen in Sekunden: Termin absagen, Meeting verschieben, höflich ablehnen, nachfassen, bestätigen. Für Sie und du. Ohne Anmeldung."><meta property="og:url" content="https://werkbank-tools.github.io/startup-test-pages/de/helm/antwort-vorlagen-generator.html">
@@ -54,7 +54,7 @@ color:var(--muted);font-size:14px}
 <body>
 <main class="wrap">
 <div class="brand">Werkbank · Helm Mail
-<span class="lang"><a href="https://werkbank-tools.github.io/startup-test-pages/us/helm/email-reply-generator.html">English</a>
+<span class="lang"><a href="https://werkbank-tools.github.io/helm-mail/tools/email-reply-generator/">English</a>
 </span></div>
 <h1>Antwortentwurf in einer Minute — kostenlos, ohne Anmeldung.</h1>
 <p class="lead">Wählen Sie den Fall und den Ton. Der Entwurf entsteht direkt in Ihrem Browser: Nichts wird gesendet, nichts gespeichert. Fehlende Angaben bleiben als Platzhalter in eckigen Klammern stehen — Helm Mail erfindet keine Preise, Termine oder Tatsachen. Tragen Sie die echten Werte ein, bevor Sie senden.</p>
@@ -154,7 +154,7 @@ function greeting(lang, name, tone) {
         "((?:von\\s+und\\s+zu|von|van|zu|de)\\s+" + N +
         "(?:-" + N + ")?|" + N + "(?:\\s+" + N + ")+|" +
         N + "(?:-" + N + ")?)"));
-      if (!m) return tone === "casual" ? "Hallo," : "Guten Tag,";
+      if (!m) return tone === "casual" ? "Hallo," : (tone === "formal" && name && !name.includes("@") ? "Guten Tag, " + name + "," : "Guten Tag,");
       title = m[1].indexOf("Herr") === 0 ? "Herr" : "Frau";
       academic = (m[2] || "").trim();
       last = m[3].trim();
@@ -180,8 +180,11 @@ function greeting(lang, name, tone) {
     var etitle = e[1] + (e[1] === "Miss" ? "" : ".");
     return head + " " + etitle + " " + e[2].split(/\s+/).pop() + ",";
   }
+  if (tone === "formal" && name && !name.includes("@")) {
+    return "Dear " + name.replace(/^Dear\s+/i, "").replace(/[,!:]+$/, "") + ",";
+  }
   if (!name || name.indexOf("@") >= 0)
-    return tone === "casual" ? "Hi there," : "Hello,";
+    return tone === "casual" ? "Hi there," : tone === "formal" ? "Dear Sir or Madam," : "Hello,";
   if (tone === "casual") return "Hi " + name.split(/\s+/)[0] + ",";
   if (tone === "short") return "Hello " + name + ",";
   return "Dear " + name + ",";
